@@ -121,47 +121,9 @@ SCENES.store = (() => {
     toon(x, blob([250, 240, 320, 300, 350, 430, 300, 470, 230, 430, 215, 320], 3, 9), { base: '#e8dcc0', shade: shadeOf('#e8dcc0', 0.4), so: 30, L, rim: '#fff0d0', ro: 7, R, line: 6, ink: INK });
     x.restore();
     // head
-    const hb = b * 4, rot = -0.05 * look + 0.02 * Math.sin(t * 1.1); const fx = -12 * look;
-    x.save(); x.translate(0, hb); x.rotate(rot);
-    [-1, 1].forEach(s => toon(x, ellipse(s * 150 + fx * 0.3, 12, 30, 44, 3, s + 5), { base: SK, shade: SKS, so: 14, L, rim: SKR, ro: 6, R, line: 5, ink: INK, after: q => brush(q, [s * 150, -10, s * 158, 10, s * 150, 30], 5, 'rgba(120,50,40,0.6)', 3) }));
-    const head = blob([0, -150, 92, -140, 140, -80, 152, 0, 142, 72, 112, 122, 56, 152, 0, 160, -56, 152, -112, 122, -142, 72, -152, 0, -140, -80, -92, -140], 2.5, 4);
-    toon(x, head, { base: SK, shade: SKS, so: 40, L, rim: SKR, ro: 9, R, line: 6, ink: INK, after: q => {
-      q.fillStyle = 'rgba(255,255,255,0.35)'; q.fill(ellipse(-48 + fx * 0.3, -112, 46, 20, 3, 9)); // bald shine
-      glow(q, -80 + fx, 52, 50, 'rgba(240,90,90,0.45)', 1, 'source-over'); glow(q, 80 + fx, 52, 50, 'rgba(240,90,90,0.4)', 1, 'source-over');
-      [-1, 0, 1].forEach(k => brush(q, [-60 + fx, -95 + k * 16, 0 + fx, -100 + k * 16 - 4, 60 + fx, -95 + k * 16], 4, 'rgba(140,60,50,0.45)', k + 20)); // forehead lines
-    } });
-    // white side hair
-    [-1, 1].forEach(s => toon(x, blob([s * 138, -78, s * 168, -60, s * 186, -20, s * 178, 30, s * 158, 52, s * 146, 20, s * 150, -30], 3, s + 30), { base: '#f2eee8', shade: '#a79ab8', so: 12, L, rim: '#fff', ro: 4, R, line: 4.5, ink: INK }));
-    x.save(); x.translate(fx, 0);
-    // eyes
-    [-1, 1].forEach(s => {
-      const ex = s * 58, ey = -8; const gx = -7 * look, gy = 3 * look;
-      if (!blink) {
-        toon(x, ellipse(ex, ey, 21, 15, 1.5, s + 40), { base: '#fbf6ee', shade: '#c8b8c8', so: 6, L: [0, 1], line: 3.5, ink: INK });
-        x.fillStyle = '#4a2c1c'; x.fill(ellipse(ex + gx, ey + gy + 1, 10.5, 11, 0.5, 3, 10)); x.fillStyle = '#120806'; x.fill(ellipse(ex + gx, ey + gy + 1, 5.5, 6, 0, 3, 10));
-        x.fillStyle = '#fff'; x.fill(ellipse(ex + gx - 4, ey + gy - 3, 3.5, 3.5, 0, 1, 8));
-        brush(x, [ex - 24, ey - 6, ex, ey - 17 + smile * 2, ex + 24, ey - 6], 7, INK, s + 50); // upper lid
-      } else brush(x, [ex - 24, ey + 2, ex, ey + 8, ex + 24, ey + 2], 7, INK, s + 51);
-      brush(x, [ex - 18, ey + 24 - smile * 4, ex, ey + 30 - smile * 4, ex + 18, ey + 24 - smile * 4], 4, 'rgba(130,60,50,0.55)', s + 52); // bags
-      brush(x, [ex + s * 34, ey - 4, ex + s * 46, ey + 2, ex + s * 52, ey + 6], 3.5, 'rgba(130,60,50,0.6)', s + 53); // crow's feet
-      brush(x, [ex + s * 34, ey + 8, ex + s * 46, ey + 14, ex + s * 50, ey + 22], 3.5, 'rgba(130,60,50,0.6)', s + 54);
-      // bushy eyebrows
-      toon(x, blob([ex - s * 32, ey - 38, ex - s * 10, ey - 52, ex + s * 22, ey - 50, ex + s * 40, ey - 36, ex + s * 20, ey - 38, ex - s * 8, ey - 36], 3, s + 60), { base: '#f4f0ea', shade: '#a99ab8', so: 6, L, line: 4, ink: INK });
-      // glasses
-      const gl = ellipse(ex, ey + 2, 44, 40, 1, s + 70, 14);
-      x.save(); x.globalAlpha = 0.16; x.fillStyle = '#fff8e0'; x.fill(gl); x.restore();
-      x.save(); x.clip(gl); x.strokeStyle = 'rgba(255,255,255,0.6)'; x.lineWidth = 6; x.beginPath(); x.arc(ex, ey + 2, 34, Math.PI * 1.05, Math.PI * 1.35); x.stroke(); x.restore();
-      ink(x, gl, 5.5, '#3a2416');
-    });
-    brush(x, [-18, -6, 0, -14, 18, -6], 5, '#3a2416', 4);
-    // nose
-    toon(x, blob([0, -8, 26, 18, 34, 48, 14, 62, -14, 62, -34, 48, -26, 18], 2, 8), { base: '#efa587', shade: '#b0606a', so: 14, L, rim: SKR, ro: 4, R, line: 5, ink: INK, after: q => { q.fillStyle = 'rgba(255,255,255,0.5)'; q.fill(ellipse(-8, 34, 8, 6, 1, 2, 8)); } });
-    // mouth + mustache
-    brush(x, [-30, 116 - smile * 4, 0, 124 + smile * 3, 30, 116 - smile * 4], 6, '#6a2a22', 9);
-    toon(x, blob([-98, 82 - smile * 4, -66, 58, -20, 60, 0, 70, 20, 60, 66, 58, 98, 82 - smile * 4, 104, 106, 72, 96, 40, 104, 0, 94, -40, 104, -72, 96, -104, 106], 2.5, 10), { base: '#f6f2ec', shade: '#a99ab8', so: 12, L, rim: '#fff', ro: 4, R, line: 5, ink: INK,
-      after: q => { for (let k = -3; k <= 3; k++) brush(q, [k * 24, 70, k * 26, 85, k * 28, 98], 3, 'rgba(150,140,175,0.6)', k + 80); } });
-    brush(x, [-26, 140, 0, 146, 26, 140], 4, 'rgba(140,60,50,0.5)', 11); // chin crease
-    x.restore(); x.restore();
+    const hb = b * 4, rot = -0.05 * look + 0.02 * Math.sin(t * 1.1);
+    const E = exprMix(EXPR.neutral, EXPR.warm, 0.15 + smile * 0.85); E.gaze = [-0.9 * look, 0.45 * look]; E.blinkK = blinkAt(t, [0.85, 3.0]);
+    drawHead(x, CHARS.walt({ L, R, catch: '#ffd08a' }), E, t, 0, hb, 1, rot);
     x.restore();
   }
 

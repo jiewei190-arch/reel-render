@@ -1,0 +1,1 @@
+{ "shots": [ { "scene": "rigsheet", "dur": 1, "cam": { "from": { "x": 0, "y": 0, "z": 1 }, "to": { "x": 0, "y": 0, "z": 1 } }, "captions": [] } ] }

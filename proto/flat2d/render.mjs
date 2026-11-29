@@ -20,7 +20,7 @@ const server = http.createServer((req, res) => {
   if (!p.startsWith(ROOT) || !fs.existsSync(p) || fs.statSync(p).isDirectory()) { res.writeHead(404); return res.end(); }
   res.writeHead(200, { 'Content-Type': TYPES[path.extname(p)] || 'application/octet-stream' }); fs.createReadStream(p).pipe(res);
 }).listen(0);
-const URL_ = `http://127.0.0.1:${server.address().port}/index.html`;
+const URL_ = `http://127.0.0.1:${server.address().port}/index.html` + (args.recipe ? `?recipe=${args.recipe}` : '');
 const LAUNCH = process.env.CHROMIUM_PATH ? { executablePath: process.env.CHROMIUM_PATH } : {};
 
 async function open(browser) {
@@ -40,7 +40,7 @@ if (args.stills || args.sheet) {
   const browser = await chromium.launch(LAUNCH); const page = await open(browser);
   const total = await page.evaluate('window.TOTAL_FRAMES');
   const frames = args.sheet ? [...Array(12)].map((_, i) => Math.round((i + 0.5) * total / 12)) : String(args.stills).split(',').map(s => Math.min(total - 1, Math.round(+s * 24)));
-  const dir = path.join(OUT, args.sheet ? 'sheet' : 'stills'); fs.mkdirSync(dir, { recursive: true });
+  const dir = path.join(OUT, args.sheet ? 'sheet' : (args.recipe ? 'rig' : 'stills')); fs.mkdirSync(dir, { recursive: true });
   const files = [];
   for (const f of frames) { const p = path.join(dir, `f${String(f).padStart(4, '0')}.png`); fs.writeFileSync(p, await grab(page, f)); files.push(p); console.log('wrote', path.relative(ROOT, p)); }
   await browser.close();

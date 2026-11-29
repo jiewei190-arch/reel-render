@@ -2,7 +2,7 @@
 'use strict';
 (async () => {
   try {
-    const recipe = await (await fetch('shots.json')).json();
+    const recipe = await (await fetch(new URLSearchParams(location.search).get('recipe') || 'shots.json')).json();
     await document.fonts.load('120px Luckiest');
     makeTextures();
     const ctx = document.getElementById('c').getContext('2d');
@@ -13,7 +13,7 @@
       const lf = f - s.f0, t = lf / FPS, u = lf / Math.max(1, s.nf - 1);
       const e = s.cam.ease === 'linear' ? u : ease(u);
       const cam = { x: lerp(s.cam.from.x, s.cam.to.x, e), y: lerp(s.cam.from.y, s.cam.to.y, e), z: lerp(s.cam.from.z, s.cam.to.z, e), rot: 0 };
-      const sc = SCENES[s.scene];
+      const sc = SCENES[s.scene]; BOIL.k = Math.floor(f / 3);
       ctx.save(); ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.globalAlpha = 1; ctx.globalCompositeOperation = 'source-over'; ctx.filter = 'none';
       ctx.fillStyle = '#000'; ctx.fillRect(0, 0, W, H);
       sc.draw(ctx, t, cam, f);

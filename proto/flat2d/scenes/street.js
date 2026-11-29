@@ -12,11 +12,12 @@ SCENES.street = (() => {
     glow(x, VX, VY - 30, 700, 'rgba(255,190,110,0.55)'); glow(x, VX, VY - 30, 220, 'rgba(255,240,200,0.9)');
     x.fillStyle = '#fff4d0'; x.fill(ellipse(VX, VY - 40, 64, 64, 0, 1, 20));
     const r = rng(3); // streaky clouds lit from below
-    for (let i = 0; i < 11; i++) {
-      const cy = -250 + r() * 1050, cx = -300 + r() * 1700, w = 160 + r() * 300, h = 45 + r() * 50; const k = clamp((cy + 200) / 1100);
-      const n = 7, pts = []; for (let k = 0; k <= n; k++) { const a = k / n; pts.push(cx - w + 2 * w * a, cy - h * (0.35 + 0.65 * Math.sin(Math.PI * a)) * (0.75 + 0.45 * r())); }
-      pts.push(cx + w * 0.8, cy + h * 0.18, cx, cy + h * 0.26, cx - w * 0.8, cy + h * 0.18); const P = blob(pts, 8, i);
-      toon(x, P, { base: mixh('#5a2f6a', '#e0607a', k), shade: mixh('#3a2050', '#a04070', k), so: 22, L: [0, -1], rim: mixh('#ff9a7a', '#ffd090', k), ro: 9, R: [0, 1], line: 0 });
+    for (let i = 0; i < 9; i++) { // cumulus = union of puffs, lit from below by the set sun
+      const cy = -250 + r() * 1000, cx = -300 + r() * 1700, w = 160 + r() * 260; const k = clamp((cy + 250) / 1100);
+      const puffs = []; const n = 5 + (r() * 3 | 0); for (let p = 0; p < n; p++) { const a = p / (n - 1); const pr = (0.35 + 0.65 * Math.sin(Math.PI * a)) * (50 + r() * 50); puffs.push([cx - w + 2 * w * a, cy - pr * 0.5, pr * (1.1 + r() * 0.4), pr]); }
+      const U = dy => { const P = new Path2D(); puffs.forEach(([px, py, rx, ry], pi) => P.addPath(ellipse(px, Math.min(py + dy, cy + dy - 6) , rx, ry, 6, i * 10 + pi))); return P; };
+      x.fillStyle = mixh('#ffb07a', '#ffd690', k); x.fill(U(0));
+      x.fillStyle = lin(x, 0, cy - 120, 0, cy + 20, [[0, mixh('#4a2a62', '#a04476', k)], [1, mixh('#7a3a7a', '#e0607a', k)]]); x.fill(U(-11));
     }
     // far hills + treeline
     [[VY - 10, '#c46a7c', 7], [VY + 10, '#9a4a72', 9]].forEach(([y, c, s]) => {
@@ -127,20 +128,11 @@ SCENES.street = (() => {
     [-1, 1].forEach(s => toon(x, wpoly([s * 20, -950, s * 130, -940, s * 110, -880, s * 8, -850], 2, s + 15), { ...T, base: mk('#b8382e'), shade: mk('#4a1820'), so: 12, inner: q => plaid(q, mk), line: 6 }));
     // neck + head (small head on a huge body reads "intimidating")
     toon(x, blob([-74, -1000, 74, -1000, 92, -935, -92, -935], 2, 7), { ...T, base: mk('#c98a6a'), shade: mk('#6a3a48'), so: 30 });
-    x.save(); x.translate(0, -1050); x.rotate(Math.sin(t * 0.7) * 0.03);
-    [-1, 1].forEach(s => toon(x, ellipse(s * 82, 8, 18, 28, 2, s + 20), { ...T, base: mk('#c98a6a'), shade: mk('#6a3a48'), so: 8, line: 5 }));
-    toon(x, blob([0, -110, 72, -96, 92, -20, 90, 50, 64, 100, 0, 116, -64, 100, -90, 50, -92, -20, -72, -96], 2, 8), { ...T, base: mk('#d4967a'), shade: mk('#6a3a48'), so: 30, line: 6 });
-    // eyes in cap shadow: just two cold glints under a heavy brow
-    x.fillStyle = 'rgba(20,10,30,0.55)'; x.fill(blob([-92, -40, 92, -40, 88, 12, 0, 4, -88, 12], 1, 9));
-    [-1, 1].forEach(s => { x.fillStyle = '#f4e6d0'; x.fill(ellipse(s * 34, -8, 11, 5.5, 0, s, 8)); x.fillStyle = '#1a0c10'; x.fill(ellipse(s * 33, -8, 4.5, 4.5, 0, s, 8)); brush(x, [s * 60, -28, s * 34, -18, s * 10, -12], 9, INK, s + 30); });
-    toon(x, blob([-14, -6, 14, -6, 22, 36, 0, 44, -22, 36], 1, 10), { ...T, base: mk('#c07a62'), shade: mk('#6a3a48'), so: 8, line: 4.5 });
-    // beard
-    toon(x, blob([-92, 10, -70, 40, -40, 50, 0, 46, 40, 50, 70, 40, 92, 10, 90, 80, 50, 140, 0, 156, -50, 140, -90, 80], 3, 11), { ...T, base: mk('#4a2c1e'), shade: mk('#1e1014'), so: 16, line: 6, after: q => { for (let k = 0; k < 14; k++) brush(q, [-80 + k * 12, 70 + (k % 3) * 8, -78 + k * 12, 110 + (k % 4) * 8], 3, 'rgba(10,4,8,0.45)', k); } });
-    brush(x, [-30, 78, 0, 72, 30, 78], 7, '#1a0a0c', 12); // scowl
-    // trucker cap
-    toon(x, blob([-96, -36, -98, -86, -60, -128, 0, -140, 60, -128, 98, -86, 96, -36], 2, 13), { ...T, base: mk('#2f3a4a'), shade: mk('#141a26'), so: 20, line: 6, after: q => { q.fillStyle = mk('#e8dcc0'); q.fill(wrect(-40, -116, 80, 44, 2, 3)); } });
-    toon(x, blob([-110, -40, 110, -40, 120, -18, 0, -8, -120, -18], 2, 14), { ...T, base: mk('#232c3a'), shade: mk('#0e121a'), so: 8, line: 6 });
-    x.restore();
+    { const sk = mk('#d9997a'); const C = CHARS.hank({ skin: sk, skinS: mixh(sk, '#2a1040', 0.45), skinR: '#ffb070', L: [0, -1], R: [1, -0.3], catch: '#ffb070' });
+      const E = { ...EXPR.angry, open: 0 }; E.blinkK = blinkAt(t, [1.3]); E.gaze = [Math.sin(t * 0.8) * 0.15, 0];
+      drawHead(x, C, E, t, 0, -1070, 0.7, Math.sin(t * 0.7) * 0.03);
+      // second rim (sun spills around both sides of the head)
+      x.save(); x.globalCompositeOperation = 'screen'; glow(x, -70, -1100, 90, 'rgba(255,150,90,0.35)', 1, 'screen'); x.restore(); }
     x.restore(); x.restore();
   }
   function plaid(q, mk) {

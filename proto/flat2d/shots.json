@@ -5,7 +5,7 @@
       "cam": { "from": { "x": -20, "y": 40, "z": 1.0 }, "to": { "x": 40, "y": -40, "z": 1.13 }, "ease": "inout" },
       "captions": [[0.0, "EVERY SUNDAY"], [1.1, "OLD WALT"], [2.15, "GAVE CANDY"], [2.85, "AWAY"]] },
     { "scene": "street", "dur": 3.5,
-      "cam": { "from": { "x": 30, "y": 60, "z": 1.0 }, "to": { "x": -20, "y": 0, "z": 1.09 }, "ease": "inout" },
+      "cam": { "from": { "x": 20, "y": 40, "z": 1.0 }, "to": { "x": 0, "y": -30, "z": 1.3 }, "ease": "inout" },
       "captions": [[0.0, "UNTIL ONE"], [0.8, "EVENING"], [1.6, "A STRANGER"], [2.6, "CAME TO TOWN"]] },
     { "scene": "fire", "dur": 3.5,
       "cam": { "from": { "x": -30, "y": 80, "z": 1.0 }, "to": { "x": 20, "y": -30, "z": 1.12 }, "ease": "inout" },
