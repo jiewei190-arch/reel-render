@@ -1,6 +1,6 @@
 # UPLOAD — The Gimli Glider: A Jet With No Fuel
 
-**File:** `video.mp4` (1080×1920, 24 fps, ~34.8 s, -14 LUFS / TP ≤ -1) · checksum in `video.sha256`
+**File:** `video.mp4` (1080×1920, 24 fps, 34.8 s, -14 LUFS / TP ≤ -1) · checksum in `video.sha256`
 **Channel:** Justin clips (YouTube) · **Short** · nothing has been posted or uploaded.
 
 ## Title (≤ 60 chars, 1 emoji)
