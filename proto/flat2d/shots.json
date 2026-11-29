@@ -1,0 +1,17 @@
+{
+  "fps": 24, "width": 1080, "height": 1920,
+  "shots": [
+    { "scene": "store", "dur": 3.5,
+      "cam": { "from": { "x": -20, "y": 40, "z": 1.0 }, "to": { "x": 40, "y": -40, "z": 1.13 }, "ease": "inout" },
+      "captions": [[0.0, "EVERY SUNDAY"], [1.1, "OLD WALT"], [2.15, "GAVE CANDY"], [2.85, "AWAY"]] },
+    { "scene": "street", "dur": 3.5,
+      "cam": { "from": { "x": 30, "y": 60, "z": 1.0 }, "to": { "x": -20, "y": 0, "z": 1.09 }, "ease": "inout" },
+      "captions": [[0.0, "UNTIL ONE"], [0.8, "EVENING"], [1.6, "A STRANGER"], [2.6, "CAME TO TOWN"]] },
+    { "scene": "fire", "dur": 3.5,
+      "cam": { "from": { "x": -30, "y": 80, "z": 1.0 }, "to": { "x": 20, "y": -30, "z": 1.12 }, "ease": "inout" },
+      "captions": [[0.0, "THAT NIGHT"], [1.0, "THE FARM"], [2.0, "WENT UP"], [2.7, "IN FLAMES"]] },
+    { "scene": "witness", "dur": 3.5,
+      "cam": { "from": { "x": 0, "y": 30, "z": 1.0 }, "to": { "x": 0, "y": -70, "z": 1.16 }, "ease": "inout" },
+      "captions": [[0.0, "AND ONE"], [0.75, "NEIGHBOR"], [1.6, "SAW"], [2.3, "EVERYTHING."]] }
+  ]
+}
