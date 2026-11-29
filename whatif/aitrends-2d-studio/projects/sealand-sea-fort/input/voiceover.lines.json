@@ -1,0 +1,219 @@
+{
+ "voice": "chatterbox default (built-in, no cloning)",
+ "exaggeration": 0.3,
+ "cfg_weight": 0.3,
+ "seeds_tried": [
+  7,
+  11,
+  23
+ ],
+ "gap": 0.3,
+ "section": 1.4,
+ "lead": 0.15,
+ "beat": 0.7,
+ "sr": 24000,
+ "duration": 35.022,
+ "render_s": 439.0,
+ "qa_fail_lines": [
+  1,
+  2,
+  3
+ ],
+ "lines": [
+  {
+   "n": 1,
+   "text": "In 1967, a man declared a disused sea fort his own country.",
+   "start": 0.12,
+   "parts": [
+    {
+     "tts": "In nineteen sixty-seven, a man declared a disused sea fort his own country.",
+     "seed": 7,
+     "heard": "In 1967, a man declared a disused seafoort his own country.",
+     "wrong_words": 2,
+     "qa": "QA FAIL"
+    }
+   ],
+   "end": 4.426
+  },
+  {
+   "n": 2,
+   "text": "Paddy Roy Bates seized the old World War Two platform from pirate radio broadcasters.",
+   "start": 4.646,
+   "parts": [
+    {
+     "tts": "Paddy Roy Bates seized the old World War Two platform from pirate radio broadcasters.",
+     "seed": 5,
+     "heard": "Patti Roy Bates seized the old World War II platform from pirate radio broadcasters.",
+     "wrong_words": 2,
+     "qa": "QA FAIL"
+    }
+   ],
+   "end": 9.05,
+   "spliced_from": "fix2.wav"
+  },
+  {
+   "n": 3,
+   "text": "It is called Sea Land. It is unrecognized... but it does not care.",
+   "start": 9.27,
+   "parts": [
+    {
+     "tts": "It is called Sea Land. It is unrecognized...",
+     "seed": 7,
+     "heard": "It is called Sealand. It is unrecognized.",
+     "wrong_words": 2,
+     "qa": "QA FAIL"
+    },
+    {
+     "tts": "but it does not care.",
+     "seed": 7,
+     "heard": "But it does not care.",
+     "wrong_words": 0,
+     "qa": "ok"
+    }
+   ],
+   "end": 13.305,
+   "spliced_from": "fix3.wav"
+  },
+  {
+   "n": 4,
+   "text": "His son fired warning shots at British workmen. That ended up in court.",
+   "start": 13.525,
+   "parts": [
+    {
+     "tts": "His son fired warning shots at British workmen. That ended up in court.",
+     "seed": 7,
+     "heard": "his son fired warning shots at British workmen. That ended up in court.",
+     "wrong_words": 0,
+     "qa": "ok"
+    }
+   ],
+   "end": 16.58
+  },
+  {
+   "n": 5,
+   "text": "Then came a constitution, a flag, an anthem and passports.",
+   "start": 16.8,
+   "parts": [
+    {
+     "tts": "Then came a constitution, a flag, an anthem and passports.",
+     "seed": 7,
+     "heard": "Then came a constitution, a flag, an anthem, and passports.",
+     "wrong_words": 0,
+     "qa": "ok"
+    }
+   ],
+   "end": 20.202
+  },
+  {
+   "n": 6,
+   "text": "In 1978, German and Dutch mercenaries tried a coup.",
+   "start": 20.422,
+   "parts": [
+    {
+     "tts": "In nineteen seventy-eight, German and Dutch mercenaries tried a coup.",
+     "seed": 7,
+     "heard": "In 1978, German and Dutch mercenaries tried a coup.",
+     "wrong_words": 0,
+     "qa": "ok"
+    }
+   ],
+   "end": 23.492
+  },
+  {
+   "n": 7,
+   "text": "Today, it sells noble titles.",
+   "start": 23.712,
+   "parts": [
+    {
+     "tts": "Today, it sells noble titles.",
+     "seed": 7,
+     "heard": "Today, it sells noble titles.",
+     "wrong_words": 0,
+     "qa": "ok"
+    }
+   ],
+   "end": 25.435
+  },
+  {
+   "n": 8,
+   "text": "As of 2024, it has one permanent resident.",
+   "start": 25.655,
+   "parts": [
+    {
+     "tts": "As of twenty twenty-four, it has one permanent resident.",
+     "seed": 7,
+     "heard": "As of 2024, it has one permanent resident.",
+     "wrong_words": 0,
+     "qa": "ok"
+    }
+   ],
+   "end": 28.124
+  },
+  {
+   "n": 9,
+   "text": "A country with a coup, a flag... and one resident.",
+   "start": 28.344,
+   "parts": [
+    {
+     "tts": "A country with a coup, a flag...",
+     "seed": 7,
+     "heard": "A country with a coup, a flag?",
+     "wrong_words": 0,
+     "qa": "ok"
+    },
+    {
+     "tts": "and one resident.",
+     "seed": 7,
+     "heard": "and one resident",
+     "wrong_words": 0,
+     "qa": "ok"
+    }
+   ],
+   "end": 31.267
+  },
+  {
+   "n": 10,
+   "text": "It all started with a rusty fort.",
+   "start": 31.687,
+   "parts": [
+    {
+     "tts": "It all started with a rusty fort.",
+     "seed": 7,
+     "heard": "It all started with a rusty fort.",
+     "wrong_words": 0,
+     "qa": "ok"
+    }
+   ],
+   "end": 33.478
+  },
+  {
+   "n": 11,
+   "text": "Subscribe for more.",
+   "start": 33.818,
+   "parts": [
+    {
+     "tts": "Subscribe for more.",
+     "seed": 7,
+     "heard": "Subscribe for more.",
+     "wrong_words": 0,
+     "qa": "ok"
+    }
+   ],
+   "end": 34.922
+  }
+ ],
+ "post": {
+  "from": "voiceover_raw.wav",
+  "atempo": 1.12,
+  "gap": 0.22,
+  "max_internal_silence": 0.24,
+  "beats": {
+   "10": 0.2,
+   "11": 0.12
+  },
+  "maxq_line": {
+   "3": 0.4,
+   "9": 0.4
+  }
+ }
+}

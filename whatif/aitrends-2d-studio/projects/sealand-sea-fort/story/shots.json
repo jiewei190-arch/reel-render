@@ -1,0 +1,409 @@
+{
+ "duration": 35.15,
+ "generated_from": "make_shots.py + shots_def.py + timeline/words.json",
+ "shots": [
+  {
+   "id": "s01",
+   "start": 0.0,
+   "end": 2.72,
+   "line": "In 1967, a man declared a disused",
+   "scene": "FRAME 1: crowned man plants a homemade flag on a rusty two-tower sea fort; HIS OWN 'COUNTRY'",
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "toon3d:wind",
+     "gain": -20
+    },
+    {
+     "at": 0.15,
+     "name": "toon3d:thud",
+     "gain": -10
+    },
+    {
+     "at": 0.5,
+     "name": "toon3d:sparkle",
+     "gain": -18
+    }
+   ]
+  },
+  {
+   "id": "s01b",
+   "start": 2.72,
+   "end": 4.24,
+   "line": "sea fort his own country.",
+   "scene": "close: proud by his flag; 1967",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "toon3d:stamp",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "start": 4.24,
+   "end": 7.14,
+   "line": "Paddy Roy Bates seized the old World War Two platform",
+   "scene": "a little boat chugs up to the fort; PADDY ROY BATES; WWII SEA FORT",
+   "in": {
+    "type": "whipBlur",
+    "dir": 1
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "toon3d:swoosh",
+     "gain": -14
+    },
+    {
+     "at": 0.1,
+     "name": "toon3d:engine",
+     "gain": -20
+    },
+    {
+     "at": 0.1,
+     "name": "toon3d:water",
+     "gain": -20
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "start": 7.14,
+   "end": 9.22,
+   "line": "from pirate radio broadcasters.",
+   "scene": "pirate DJs look up from their mics as he climbs the ladder; PIRATE RADIO",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "word": "pirate",
+     "name": "toon3d:stamp",
+     "gain": -12
+    },
+    {
+     "word": "pirate",
+     "name": "toon3d:gasp",
+     "gain": -14,
+     "offset": 0.1
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "start": 9.22,
+   "end": 10.62,
+   "line": "It is called Sealand.",
+   "scene": "handmade SEALAND sign",
+   "in": {
+    "type": "whipBlur",
+    "dir": -1
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "toon3d:swoosh",
+     "gain": -14
+    },
+    {
+     "word": "sealand",
+     "name": "toon3d:stamp",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "start": 10.62,
+   "end": 13.44,
+   "line": "It is unrecognised... but it does not care.",
+   "scene": "UNRECOGNISED slams; he shrugs and sips his tea",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "word": "unrecognised",
+     "name": "toon3d:stamp",
+     "gain": -8,
+     "offset": 0.1
+    },
+    {
+     "word": "but",
+     "name": "toon3d:slide",
+     "gain": -16,
+     "offset": 0.4
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "start": 13.44,
+   "end": 15.58,
+   "line": "His son fired warning shots at British workmen.",
+   "scene": "workmen in a boat, a tiny puff from the deck, they duck; WARNING SHOTS",
+   "in": {
+    "type": "iris"
+   },
+   "sfx": [
+    {
+     "word": "warning",
+     "name": "toon3d:pop",
+     "gain": -10
+    },
+    {
+     "word": "warning",
+     "name": "toon3d:stamp",
+     "gain": -14,
+     "offset": 0.1
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "start": 15.58,
+   "end": 16.78,
+   "line": "That ended up in court.",
+   "scene": "judge stamps a case file; tiny homemade flag; COURT",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "word": "court",
+     "name": "toon3d:knock",
+     "gain": -6,
+     "offset": 0.08
+    },
+    {
+     "word": "court",
+     "name": "toon3d:stamp",
+     "gain": -14,
+     "offset": 0.1
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "start": 16.78,
+   "end": 18.91,
+   "line": "Then came a constitution, a flag,",
+   "scene": "constitution, flag, anthem, passport pop on; FLAG. ANTHEM. PASSPORTS.",
+   "in": {
+    "type": "whipBlur",
+    "dir": 1
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "toon3d:swoosh",
+     "gain": -14
+    },
+    {
+     "word": "constitution",
+     "name": "toon3d:pop",
+     "gain": -12
+    },
+    {
+     "word": "flag",
+     "name": "toon3d:pop",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "s08b",
+   "start": 18.91,
+   "end": 20.33,
+   "line": "an anthem and passports.",
+   "scene": "punch-in: anthem + passports pop",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "word": "anthem",
+     "name": "toon3d:pop",
+     "gain": -12
+    },
+    {
+     "word": "passports",
+     "name": "toon3d:pop",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "start": 20.33,
+   "end": 22.57,
+   "line": "In 1978, German and Dutch mercenaries",
+   "scene": "helicopter + masked men on a rope vs the king with a mop; 1978 COUP",
+   "in": {
+    "type": "flash"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "toon3d:impact",
+     "gain": -10
+    },
+    {
+     "at": 0.05,
+     "name": "toon3d:stamp",
+     "gain": -12
+    },
+    {
+     "at": 0.1,
+     "name": "toon3d:engine",
+     "gain": -16
+    }
+   ]
+  },
+  {
+   "id": "s09b",
+   "start": 22.57,
+   "end": 23.7,
+   "line": "tried a coup.",
+   "scene": "punch-in: the king and his mop vs the rope men; TRIED",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "toon3d:boing",
+     "gain": -14
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "start": 23.7,
+   "end": 25.6,
+   "line": "Today, it sells noble titles.",
+   "scene": "stall: LORD certificate + price tag; NOBLE TITLES",
+   "in": {
+    "type": "whipBlur",
+    "dir": -1
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "toon3d:swoosh",
+     "gain": -14
+    },
+    {
+     "word": "noble",
+     "name": "toon3d:cash",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "start": 25.6,
+   "end": 28.2,
+   "line": "As of 2024, it has one permanent resident.",
+   "scene": "one resident waving at nobody; AS OF 2024 / 1 PERMANENT RESIDENT",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "toon3d:wind",
+     "gain": -18
+    },
+    {
+     "word": "one",
+     "name": "toon3d:ding",
+     "gain": -14
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "start": 28.2,
+   "end": 30.23,
+   "line": "A 'country' with a coup, a flag...",
+   "scene": "checklist: 'COUNTRY' / COUP / FLAG / RESIDENTS: 1",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "word": "coup",
+     "name": "toon3d:pop",
+     "gain": -14
+    },
+    {
+     "word": "flag",
+     "name": "toon3d:pop",
+     "gain": -14
+    }
+   ]
+  },
+  {
+   "id": "s12b",
+   "start": 30.23,
+   "end": 31.64,
+   "line": "and one resident.",
+   "scene": "close: deadpan stare; RESIDENTS: 1",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "word": "resident",
+     "name": "toon3d:fail",
+     "gain": -16
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "start": 31.64,
+   "end": 33.82,
+   "line": "It all started with a rusty fort.",
+   "scene": "pull back to the lonely rusty fort from shot 1; UNRECOGNISED",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "toon3d:wind",
+     "gain": -18
+    },
+    {
+     "word": "rusty",
+     "name": "toon3d:stamp",
+     "gain": -14
+    }
+   ]
+  },
+  {
+   "id": "s14",
+   "start": 33.82,
+   "end": 35.15,
+   "line": "Subscribe for more.",
+   "scene": "closer: dolly into frame 1 framing (loop)",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "toon3d:sparkle",
+     "gain": -18
+    }
+   ]
+  }
+ ]
+}

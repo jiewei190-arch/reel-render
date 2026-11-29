@@ -1,0 +1,520 @@
+{
+ "source": "whisper:small.en+script",
+ "words": [
+  {
+   "word": "In",
+   "start": 0.0,
+   "end": 0.26
+  },
+  {
+   "word": "1967,",
+   "start": 0.26,
+   "end": 0.9
+  },
+  {
+   "word": "a",
+   "start": 1.56,
+   "end": 1.56
+  },
+  {
+   "word": "man",
+   "start": 1.56,
+   "end": 1.74
+  },
+  {
+   "word": "declared",
+   "start": 1.74,
+   "end": 2.1
+  },
+  {
+   "word": "a",
+   "start": 2.1,
+   "end": 2.32
+  },
+  {
+   "word": "disused",
+   "start": 2.32,
+   "end": 2.78
+  },
+  {
+   "word": "sea",
+   "start": 2.78,
+   "end": 3.14
+  },
+  {
+   "word": "fort",
+   "start": 3.14,
+   "end": 3.5
+  },
+  {
+   "word": "his",
+   "start": 3.5,
+   "end": 3.62
+  },
+  {
+   "word": "own",
+   "start": 3.62,
+   "end": 3.84
+  },
+  {
+   "word": "country.",
+   "start": 3.84,
+   "end": 4.3
+  },
+  {
+   "word": "Paddy",
+   "start": 4.3,
+   "end": 4.94
+  },
+  {
+   "word": "Roy",
+   "start": 4.94,
+   "end": 5.1
+  },
+  {
+   "word": "Bates",
+   "start": 5.1,
+   "end": 5.42
+  },
+  {
+   "word": "seized",
+   "start": 5.42,
+   "end": 5.74
+  },
+  {
+   "word": "the",
+   "start": 5.74,
+   "end": 6.0
+  },
+  {
+   "word": "old",
+   "start": 6.0,
+   "end": 6.22
+  },
+  {
+   "word": "World",
+   "start": 6.22,
+   "end": 6.4
+  },
+  {
+   "word": "War",
+   "start": 6.4,
+   "end": 6.62
+  },
+  {
+   "word": "Two",
+   "start": 6.62,
+   "end": 6.82
+  },
+  {
+   "word": "platform",
+   "start": 6.82,
+   "end": 7.2
+  },
+  {
+   "word": "from",
+   "start": 7.2,
+   "end": 7.52
+  },
+  {
+   "word": "pirate",
+   "start": 7.52,
+   "end": 7.8
+  },
+  {
+   "word": "radio",
+   "start": 7.8,
+   "end": 8.14
+  },
+  {
+   "word": "broadcasters.",
+   "start": 8.14,
+   "end": 8.62
+  },
+  {
+   "word": "It",
+   "start": 9.28,
+   "end": 9.36
+  },
+  {
+   "word": "is",
+   "start": 9.36,
+   "end": 9.48
+  },
+  {
+   "word": "called",
+   "start": 9.48,
+   "end": 9.72
+  },
+  {
+   "word": "Sealand.",
+   "start": 9.72,
+   "end": 10.28
+  },
+  {
+   "word": "It",
+   "start": 10.68,
+   "end": 10.82
+  },
+  {
+   "word": "is",
+   "start": 10.82,
+   "end": 10.94
+  },
+  {
+   "word": "unrecognised...",
+   "start": 10.94,
+   "end": 12.16
+  },
+  {
+   "word": "but",
+   "start": 12.16,
+   "end": 12.4
+  },
+  {
+   "word": "it",
+   "start": 12.4,
+   "end": 12.58
+  },
+  {
+   "word": "does",
+   "start": 12.58,
+   "end": 12.7
+  },
+  {
+   "word": "not",
+   "start": 12.7,
+   "end": 12.9
+  },
+  {
+   "word": "care.",
+   "start": 12.9,
+   "end": 13.14
+  },
+  {
+   "word": "His",
+   "start": 13.5,
+   "end": 13.66
+  },
+  {
+   "word": "son",
+   "start": 13.66,
+   "end": 13.88
+  },
+  {
+   "word": "fired",
+   "start": 13.88,
+   "end": 14.12
+  },
+  {
+   "word": "warning",
+   "start": 14.12,
+   "end": 14.38
+  },
+  {
+   "word": "shots",
+   "start": 14.38,
+   "end": 14.64
+  },
+  {
+   "word": "at",
+   "start": 14.64,
+   "end": 14.78
+  },
+  {
+   "word": "British",
+   "start": 14.78,
+   "end": 14.96
+  },
+  {
+   "word": "workmen.",
+   "start": 14.96,
+   "end": 15.34
+  },
+  {
+   "word": "That",
+   "start": 15.64,
+   "end": 15.8
+  },
+  {
+   "word": "ended",
+   "start": 15.8,
+   "end": 15.94
+  },
+  {
+   "word": "up",
+   "start": 15.94,
+   "end": 16.14
+  },
+  {
+   "word": "in",
+   "start": 16.14,
+   "end": 16.26
+  },
+  {
+   "word": "court.",
+   "start": 16.26,
+   "end": 16.46
+  },
+  {
+   "word": "Then",
+   "start": 16.84,
+   "end": 16.96
+  },
+  {
+   "word": "came",
+   "start": 16.96,
+   "end": 17.14
+  },
+  {
+   "word": "a",
+   "start": 17.14,
+   "end": 17.3
+  },
+  {
+   "word": "constitution,",
+   "start": 17.3,
+   "end": 17.72
+  },
+  {
+   "word": "a",
+   "start": 18.26,
+   "end": 18.34
+  },
+  {
+   "word": "flag,",
+   "start": 18.34,
+   "end": 18.62
+  },
+  {
+   "word": "an",
+   "start": 18.92,
+   "end": 19.02
+  },
+  {
+   "word": "anthem",
+   "start": 19.02,
+   "end": 19.26
+  },
+  {
+   "word": "and",
+   "start": 19.44,
+   "end": 19.56
+  },
+  {
+   "word": "passports.",
+   "start": 19.56,
+   "end": 19.88
+  },
+  {
+   "word": "In",
+   "start": 20.42,
+   "end": 20.54
+  },
+  {
+   "word": "1978,",
+   "start": 20.54,
+   "end": 21.28
+  },
+  {
+   "word": "German",
+   "start": 21.72,
+   "end": 21.82
+  },
+  {
+   "word": "and",
+   "start": 21.82,
+   "end": 22.08
+  },
+  {
+   "word": "Dutch",
+   "start": 22.08,
+   "end": 22.26
+  },
+  {
+   "word": "mercenaries",
+   "start": 22.26,
+   "end": 22.68
+  },
+  {
+   "word": "tried",
+   "start": 22.68,
+   "end": 23.04
+  },
+  {
+   "word": "a",
+   "start": 23.04,
+   "end": 23.14
+  },
+  {
+   "word": "coup.",
+   "start": 23.14,
+   "end": 23.28
+  },
+  {
+   "word": "Today,",
+   "start": 23.76,
+   "end": 24.02
+  },
+  {
+   "word": "it",
+   "start": 24.22,
+   "end": 24.32
+  },
+  {
+   "word": "sells",
+   "start": 24.32,
+   "end": 24.54
+  },
+  {
+   "word": "noble",
+   "start": 24.54,
+   "end": 24.8
+  },
+  {
+   "word": "titles.",
+   "start": 24.8,
+   "end": 25.14
+  },
+  {
+   "word": "As",
+   "start": 25.66,
+   "end": 25.8
+  },
+  {
+   "word": "of",
+   "start": 25.8,
+   "end": 25.92
+  },
+  {
+   "word": "2024,",
+   "start": 25.92,
+   "end": 26.38
+  },
+  {
+   "word": "it",
+   "start": 26.72,
+   "end": 26.8
+  },
+  {
+   "word": "has",
+   "start": 26.8,
+   "end": 26.92
+  },
+  {
+   "word": "one",
+   "start": 26.92,
+   "end": 27.16
+  },
+  {
+   "word": "permanent",
+   "start": 27.16,
+   "end": 27.54
+  },
+  {
+   "word": "resident.",
+   "start": 27.54,
+   "end": 27.94
+  },
+  {
+   "word": "A",
+   "start": 28.26,
+   "end": 28.48
+  },
+  {
+   "word": "'country'",
+   "start": 28.48,
+   "end": 28.72
+  },
+  {
+   "word": "with",
+   "start": 28.72,
+   "end": 28.94
+  },
+  {
+   "word": "a",
+   "start": 28.94,
+   "end": 29.08
+  },
+  {
+   "word": "coup,",
+   "start": 29.08,
+   "end": 29.26
+  },
+  {
+   "word": "a",
+   "start": 29.26,
+   "end": 29.64
+  },
+  {
+   "word": "flag...",
+   "start": 29.64,
+   "end": 29.98
+  },
+  {
+   "word": "and",
+   "start": 30.34,
+   "end": 30.54
+  },
+  {
+   "word": "one",
+   "start": 30.54,
+   "end": 30.78
+  },
+  {
+   "word": "resident.",
+   "start": 30.78,
+   "end": 31.1
+  },
+  {
+   "word": "It",
+   "start": 31.7,
+   "end": 31.8
+  },
+  {
+   "word": "all",
+   "start": 31.8,
+   "end": 31.96
+  },
+  {
+   "word": "started",
+   "start": 31.96,
+   "end": 32.26
+  },
+  {
+   "word": "with",
+   "start": 32.26,
+   "end": 32.58
+  },
+  {
+   "word": "a",
+   "start": 32.58,
+   "end": 32.66
+  },
+  {
+   "word": "rusty",
+   "start": 32.66,
+   "end": 32.9
+  },
+  {
+   "word": "fort.",
+   "start": 32.9,
+   "end": 33.22
+  },
+  {
+   "word": "Subscribe",
+   "start": 33.88,
+   "end": 34.24
+  },
+  {
+   "word": "for",
+   "start": 34.24,
+   "end": 34.54
+  },
+  {
+   "word": "more.",
+   "start": 34.54,
+   "end": 34.8
+  }
+ ]
+}

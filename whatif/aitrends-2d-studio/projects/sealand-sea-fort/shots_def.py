@@ -1,0 +1,21 @@
+# (id, start word, nth, extra offset, scene note, transition, sfx)   word "=x" = exact match; None = 0 s
+SHOTS = [
+    ('s01', None, 1, 0, "FRAME 1: crowned man plants a homemade flag on a rusty two-tower sea fort; HIS OWN 'COUNTRY'", None, [S(0.0, 'wind', -20), S(0.15, 'thud', -10), S(0.5, 'sparkle', -18)]),
+    ('s01b', 'sea', 1, 0, 'close: proud by his flag; 1967', {'type': 'cut'}, [S(0.05, 'stamp', -12)]),
+    ('s02', 'paddy', 1, 0, 'a little boat chugs up to the fort; PADDY ROY BATES; WWII SEA FORT', {'type': 'whipBlur', 'dir': 1}, [S(0, 'swoosh', -14), S(0.1, 'engine', -20), S(0.1, 'water', -20)]),
+    ('s03', 'from', 1, 0, 'pirate DJs look up from their mics as he climbs the ladder; PIRATE RADIO', {'type': 'cut'}, [Wd('pirate', 'stamp', -12), Wd('pirate', 'gasp', -14, offset=0.1)]),
+    ('s04', '=it', 1, 0, 'handmade SEALAND sign', {'type': 'whipBlur', 'dir': -1}, [S(0, 'swoosh', -14), Wd('sealand', 'stamp', -12)]),
+    ('s05', '=it', 1, 0, 'UNRECOGNISED slams; he shrugs and sips his tea', {'type': 'cut'}, [Wd('unrecognised', 'stamp', -8, offset=0.1), Wd('but', 'slide', -16, offset=0.4)]),
+    ('s06', 'his', 1, 0, 'workmen in a boat, a tiny puff from the deck, they duck; WARNING SHOTS', {'type': 'iris'}, [Wd('warning', 'pop', -10), Wd('warning', 'stamp', -14, offset=0.1)]),
+    ('s07', 'that', 1, 0, 'judge stamps a case file; tiny homemade flag; COURT', {'type': 'cut'}, [Wd('court', 'knock', -6, offset=0.08), Wd('court', 'stamp', -14, offset=0.1)]),
+    ('s08', 'then', 1, 0, 'constitution, flag, anthem, passport pop on; FLAG. ANTHEM. PASSPORTS.', {'type': 'whipBlur', 'dir': 1}, [S(0, 'swoosh', -14), Wd('constitution', 'pop', -12), Wd('flag', 'pop', -12)]),
+    ('s08b', 'anthem', 1, -0.05, 'punch-in: anthem + passports pop', {'type': 'cut'}, [Wd('anthem', 'pop', -12), Wd('passports', 'pop', -12)]),
+    ('s09', '1978', 1, -0.15, 'helicopter + masked men on a rope vs the king with a mop; 1978 COUP', {'type': 'flash'}, [S(0, 'impact', -10), S(0.05, 'stamp', -12), S(0.1, 'engine', -16)]),
+    ('s09b', 'tried', 1, -0.05, 'punch-in: the king and his mop vs the rope men; TRIED', {'type': 'cut'}, [S(0.1, 'boing', -14)]),
+    ('s10', 'today', 1, 0, 'stall: LORD certificate + price tag; NOBLE TITLES', {'type': 'whipBlur', 'dir': -1}, [S(0, 'swoosh', -14), Wd('noble', 'cash', -12)]),
+    ('s11', 'as', 1, 0, 'one resident waving at nobody; AS OF 2024 / 1 PERMANENT RESIDENT', {'type': 'cut'}, [S(0.3, 'wind', -18), Wd('one', 'ding', -14)]),
+    ('s12', '=a', 1, 0, "checklist: 'COUNTRY' / COUP / FLAG / RESIDENTS: 1", {'type': 'cut'}, [Wd('coup', 'pop', -14), Wd('flag', 'pop', -14)]),
+    ('s12b', 'and', 1, -0.05, 'close: deadpan stare; RESIDENTS: 1', {'type': 'cut'}, [Wd('resident', 'fail', -16)]),
+    ('s13', '=it', 1, 0, 'pull back to the lonely rusty fort from shot 1; UNRECOGNISED', {'type': 'cut'}, [S(0.1, 'wind', -18), Wd('rusty', 'stamp', -14)]),
+    ('s14', 'subscribe', 1, 0, 'closer: dolly into frame 1 framing (loop)', {'type': 'cut'}, [S(0.05, 'sparkle', -18)]),
+]

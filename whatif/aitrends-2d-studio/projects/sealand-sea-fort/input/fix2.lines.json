@@ -1,0 +1,38 @@
+{
+ "voice": "chatterbox default (built-in, no cloning)",
+ "exaggeration": 0.3,
+ "cfg_weight": 0.3,
+ "seeds_tried": [
+  5,
+  13,
+  29,
+  41
+ ],
+ "gap": 0.3,
+ "section": 1.4,
+ "lead": 0.0,
+ "beat": 0.7,
+ "sr": 24000,
+ "duration": 4.858,
+ "render_s": 113.5,
+ "qa_fail_lines": [
+  1
+ ],
+ "lines": [
+  {
+   "n": 1,
+   "text": "Paddy Roy Bates seized the old World War Two platform from pirate radio broadcasters.",
+   "start": 0.0,
+   "parts": [
+    {
+     "tts": "Paddy Roy Bates seized the old World War Two platform from pirate radio broadcasters.",
+     "seed": 5,
+     "heard": "Patti Roy Bates seized the old World War II platform from pirate radio broadcasters.",
+     "wrong_words": 2,
+     "qa": "QA FAIL"
+    }
+   ],
+   "end": 4.558
+  }
+ ]
+}

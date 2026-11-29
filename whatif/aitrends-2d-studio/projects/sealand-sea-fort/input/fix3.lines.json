@@ -1,0 +1,44 @@
+{
+ "voice": "chatterbox default (built-in, no cloning)",
+ "exaggeration": 0.3,
+ "cfg_weight": 0.3,
+ "seeds_tried": [
+  7,
+  11,
+  23
+ ],
+ "gap": 0.3,
+ "section": 1.4,
+ "lead": 0.0,
+ "beat": 0.7,
+ "sr": 24000,
+ "duration": 5.055,
+ "render_s": 71.1,
+ "qa_fail_lines": [
+  1
+ ],
+ "lines": [
+  {
+   "n": 1,
+   "text": "It is called Sea Land. It is unrecognized... but it does not care.",
+   "start": 0.0,
+   "parts": [
+    {
+     "tts": "It is called Sea Land. It is unrecognized...",
+     "seed": 7,
+     "heard": "It is called Sealand. It is unrecognized.",
+     "wrong_words": 2,
+     "qa": "QA FAIL"
+    },
+    {
+     "tts": "but it does not care.",
+     "seed": 7,
+     "heard": "But it does not care.",
+     "wrong_words": 0,
+     "qa": "ok"
+    }
+   ],
+   "end": 4.755
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "title": "Sealand: The 'Country' on a Sea Fort",
+ "aspect": "9:16",
+ "resolution": "1080p",
+ "fps": 24,
+ "style": "toon",
+ "voiceover": "input/voiceover.wav",
+ "script": "input/script.txt",
+ "duration": 35.15,
+ "captions": true,
+ "captionStyle": {
+  "y": 0.72,
+  "gold": [
+   "1967",
+   "country",
+   "paddy",
+   "roy",
+   "bates",
+   "sealand",
+   "unrecognised",
+   "care",
+   "warning",
+   "shots",
+   "court",
+   "constitution",
+   "flag",
+   "anthem",
+   "passports",
+   "1978",
+   "coup",
+   "noble",
+   "titles",
+   "2024",
+   "one",
+   "resident",
+   "rusty",
+   "fort"
+  ]
+ },
+ "bars": null,
+ "fadeIn": 0,
+ "fadeOut": 0,
+ "music": {
+  "enabled": true,
+  "file": "toon3d:mystery",
+  "gainDb": -21
+ },
+ "sfx": {
+  "enabled": true,
+  "gainDb": -6
+ },
+ "loudness": -14
+}
