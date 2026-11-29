@@ -1,0 +1,470 @@
+{
+ "source": "whisper:small.en+script",
+ "words": [
+  {
+   "word": "In",
+   "start": 0.0,
+   "end": 0.26
+  },
+  {
+   "word": "1983,",
+   "start": 0.26,
+   "end": 0.8
+  },
+  {
+   "word": "a",
+   "start": 1.48,
+   "end": 1.48
+  },
+  {
+   "word": "passenger",
+   "start": 1.48,
+   "end": 1.84
+  },
+  {
+   "word": "jet",
+   "start": 1.84,
+   "end": 2.08
+  },
+  {
+   "word": "ran",
+   "start": 2.08,
+   "end": 2.26
+  },
+  {
+   "word": "out",
+   "start": 2.26,
+   "end": 2.44
+  },
+  {
+   "word": "of",
+   "start": 2.44,
+   "end": 2.5
+  },
+  {
+   "word": "fuel...",
+   "start": 2.5,
+   "end": 2.72
+  },
+  {
+   "word": "in",
+   "start": 3.26,
+   "end": 3.44
+  },
+  {
+   "word": "mid-air.",
+   "start": 3.44,
+   "end": 4.58
+  },
+  {
+   "word": "Air",
+   "start": 4.58,
+   "end": 4.7
+  },
+  {
+   "word": "Canada",
+   "start": 4.7,
+   "end": 5.06
+  },
+  {
+   "word": "Flight",
+   "start": 5.06,
+   "end": 5.42
+  },
+  {
+   "word": "143,",
+   "start": 5.42,
+   "end": 6.06
+  },
+  {
+   "word": "a",
+   "start": 6.68,
+   "end": 6.7
+  },
+  {
+   "word": "Boeing",
+   "start": 6.7,
+   "end": 6.86
+  },
+  {
+   "word": "767,",
+   "start": 6.86,
+   "end": 7.68
+  },
+  {
+   "word": "at",
+   "start": 7.68,
+   "end": 8.24
+  },
+  {
+   "word": "about",
+   "start": 8.24,
+   "end": 8.44
+  },
+  {
+   "word": "41,000",
+   "start": 8.44,
+   "end": 9.2
+  },
+  {
+   "word": "feet.",
+   "start": 9.2,
+   "end": 9.38
+  },
+  {
+   "word": "The",
+   "start": 9.78,
+   "end": 9.88
+  },
+  {
+   "word": "cause:",
+   "start": 9.88,
+   "end": 10.12
+  },
+  {
+   "word": "a",
+   "start": 10.68,
+   "end": 10.78
+  },
+  {
+   "word": "pounds-versus-kilograms",
+   "start": 10.78,
+   "end": 11.6
+  },
+  {
+   "word": "mix-up,",
+   "start": 11.6,
+   "end": 12.42
+  },
+  {
+   "word": "plus",
+   "start": 12.42,
+   "end": 12.6
+  },
+  {
+   "word": "a",
+   "start": 12.6,
+   "end": 12.84
+  },
+  {
+   "word": "faulty",
+   "start": 12.84,
+   "end": 13.02
+  },
+  {
+   "word": "fuel",
+   "start": 13.02,
+   "end": 13.28
+  },
+  {
+   "word": "gauge.",
+   "start": 13.28,
+   "end": 13.56
+  },
+  {
+   "word": "Both",
+   "start": 14.04,
+   "end": 14.22
+  },
+  {
+   "word": "engines",
+   "start": 14.22,
+   "end": 14.52
+  },
+  {
+   "word": "quit.",
+   "start": 14.52,
+   "end": 14.8
+  },
+  {
+   "word": "Captain",
+   "start": 15.7,
+   "end": 15.7
+  },
+  {
+   "word": "Bob",
+   "start": 15.7,
+   "end": 15.88
+  },
+  {
+   "word": "Pearson",
+   "start": 15.88,
+   "end": 16.2
+  },
+  {
+   "word": "glided",
+   "start": 16.2,
+   "end": 16.58
+  },
+  {
+   "word": "the",
+   "start": 16.58,
+   "end": 16.76
+  },
+  {
+   "word": "plane",
+   "start": 16.76,
+   "end": 16.96
+  },
+  {
+   "word": "toward",
+   "start": 16.96,
+   "end": 17.28
+  },
+  {
+   "word": "Gimli.",
+   "start": 17.28,
+   "end": 17.58
+  },
+  {
+   "word": "Gimli",
+   "start": 18.06,
+   "end": 18.34
+  },
+  {
+   "word": "was",
+   "start": 18.34,
+   "end": 18.5
+  },
+  {
+   "word": "a",
+   "start": 18.5,
+   "end": 18.6
+  },
+  {
+   "word": "former",
+   "start": 18.6,
+   "end": 18.84
+  },
+  {
+   "word": "air",
+   "start": 18.84,
+   "end": 19.02
+  },
+  {
+   "word": "base...",
+   "start": 19.02,
+   "end": 19.34
+  },
+  {
+   "word": "now",
+   "start": 19.82,
+   "end": 20.06
+  },
+  {
+   "word": "a",
+   "start": 20.06,
+   "end": 20.3
+  },
+  {
+   "word": "racetrack.",
+   "start": 20.3,
+   "end": 20.76
+  },
+  {
+   "word": "The",
+   "start": 21.14,
+   "end": 21.28
+  },
+  {
+   "word": "nose",
+   "start": 21.28,
+   "end": 21.48
+  },
+  {
+   "word": "gear",
+   "start": 21.48,
+   "end": 21.66
+  },
+  {
+   "word": "would",
+   "start": 21.66,
+   "end": 21.84
+  },
+  {
+   "word": "not",
+   "start": 21.84,
+   "end": 22.02
+  },
+  {
+   "word": "lock.",
+   "start": 22.02,
+   "end": 22.28
+  },
+  {
+   "word": "A",
+   "start": 22.56,
+   "end": 22.7
+  },
+  {
+   "word": "guardrail",
+   "start": 22.7,
+   "end": 23.1
+  },
+  {
+   "word": "helped",
+   "start": 23.1,
+   "end": 23.38
+  },
+  {
+   "word": "stop",
+   "start": 23.38,
+   "end": 23.66
+  },
+  {
+   "word": "the",
+   "start": 23.66,
+   "end": 23.82
+  },
+  {
+   "word": "plane.",
+   "start": 23.82,
+   "end": 24.1
+  },
+  {
+   "word": "69",
+   "start": 24.1,
+   "end": 25.26
+  },
+  {
+   "word": "people",
+   "start": 25.26,
+   "end": 25.46
+  },
+  {
+   "word": "on",
+   "start": 25.46,
+   "end": 25.68
+  },
+  {
+   "word": "board.",
+   "start": 25.68,
+   "end": 25.94
+  },
+  {
+   "word": "Nobody",
+   "start": 26.32,
+   "end": 26.52
+  },
+  {
+   "word": "died.",
+   "start": 26.52,
+   "end": 26.82
+  },
+  {
+   "word": "The",
+   "start": 27.32,
+   "end": 27.42
+  },
+  {
+   "word": "jet",
+   "start": 27.42,
+   "end": 27.58
+  },
+  {
+   "word": "was",
+   "start": 27.58,
+   "end": 27.76
+  },
+  {
+   "word": "repaired",
+   "start": 27.76,
+   "end": 28.08
+  },
+  {
+   "word": "and",
+   "start": 28.08,
+   "end": 28.36
+  },
+  {
+   "word": "flew",
+   "start": 28.36,
+   "end": 28.54
+  },
+  {
+   "word": "25",
+   "start": 28.54,
+   "end": 29.1
+  },
+  {
+   "word": "more",
+   "start": 29.1,
+   "end": 29.34
+  },
+  {
+   "word": "years.",
+   "start": 29.34,
+   "end": 29.68
+  },
+  {
+   "word": "A",
+   "start": 30.44,
+   "end": 30.56
+  },
+  {
+   "word": "jet",
+   "start": 30.56,
+   "end": 30.7
+  },
+  {
+   "word": "with",
+   "start": 30.7,
+   "end": 30.88
+  },
+  {
+   "word": "no",
+   "start": 30.88,
+   "end": 31.06
+  },
+  {
+   "word": "fuel,",
+   "start": 31.06,
+   "end": 31.32
+  },
+  {
+   "word": "and",
+   "start": 31.7,
+   "end": 31.76
+  },
+  {
+   "word": "a",
+   "start": 31.76,
+   "end": 31.86
+  },
+  {
+   "word": "landing",
+   "start": 31.86,
+   "end": 32.06
+  },
+  {
+   "word": "on",
+   "start": 32.06,
+   "end": 32.32
+  },
+  {
+   "word": "a",
+   "start": 32.32,
+   "end": 32.4
+  },
+  {
+   "word": "racetrack.",
+   "start": 32.4,
+   "end": 32.94
+  },
+  {
+   "word": "Subscribe",
+   "start": 33.46,
+   "end": 33.78
+  },
+  {
+   "word": "for",
+   "start": 33.78,
+   "end": 34.12
+  },
+  {
+   "word": "more.",
+   "start": 34.12,
+   "end": 34.36
+  }
+ ]
+}

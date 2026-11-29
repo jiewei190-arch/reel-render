@@ -1,0 +1,56 @@
+{
+ "title": "The Gimli Glider: A Jet With No Fuel",
+ "aspect": "9:16",
+ "resolution": "1080p",
+ "fps": 24,
+ "style": "toon",
+ "voiceover": "input/voiceover.wav",
+ "script": "input/script.txt",
+ "duration": 34.81,
+ "captions": true,
+ "captionStyle": {
+  "y": 0.72,
+  "gold": [
+   "1983",
+   "fuel",
+   "mid-air",
+   "143",
+   "767",
+   "41,000",
+   "feet",
+   "pounds",
+   "kilograms",
+   "faulty",
+   "gauge",
+   "engines",
+   "quit",
+   "glided",
+   "gimli",
+   "air",
+   "base",
+   "racetrack",
+   "nose",
+   "gear",
+   "guardrail",
+   "69",
+   "nobody",
+   "died",
+   "repaired",
+   "25",
+   "years"
+  ]
+ },
+ "bars": null,
+ "fadeIn": 0,
+ "fadeOut": 0,
+ "music": {
+  "enabled": true,
+  "file": "toon3d:tense",
+  "gainDb": -23
+ },
+ "sfx": {
+  "enabled": true,
+  "gainDb": -6
+ },
+ "loudness": -14
+}

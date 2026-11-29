@@ -1,0 +1,207 @@
+{
+ "voice": "chatterbox default (built-in, no cloning)",
+ "exaggeration": 0.3,
+ "cfg_weight": 0.3,
+ "seeds_tried": [
+  7,
+  11,
+  23
+ ],
+ "gap": 0.3,
+ "section": 1.4,
+ "lead": 0.15,
+ "beat": 0.7,
+ "sr": 24000,
+ "duration": 34.61,
+ "render_s": 872.4,
+ "qa_fail_lines": [
+  2
+ ],
+ "lines": [
+  {
+   "n": 1,
+   "text": "In 1983, a passenger jet ran out of fuel... in mid-air.",
+   "start": 0.12,
+   "parts": [
+    {
+     "tts": "In nineteen eighty-three, a passenger jet ran out of fuel...",
+     "seed": 7,
+     "heard": "In 1983, a passenger jet ran out of fuel",
+     "wrong_words": 0,
+     "qa": "ok"
+    },
+    {
+     "tts": "in mid-air.",
+     "seed": 7,
+     "heard": "in mid-air.",
+     "wrong_words": 0,
+     "qa": "ok"
+    }
+   ],
+   "end": 4.258
+  },
+  {
+   "n": 2,
+   "text": "Air Canada Flight one forty-three, a Boeing seven sixty-seven, at about forty-one thousand feet.",
+   "start": 4.538,
+   "parts": [
+    {
+     "tts": "Air Canada Flight one forty-three, a Boeing seven sixty-seven, at about forty-one thousand feet.",
+     "seed": 7,
+     "heard": "Air Canada Flight 143, a Boeing 767, at about 41,000 feet.",
+     "wrong_words": 2,
+     "qa": "QA FAIL"
+    }
+   ],
+   "end": 9.47
+  },
+  {
+   "n": 3,
+   "text": "The cause: a pounds-versus-kilograms mix-up, plus a faulty fuel gauge.",
+   "start": 9.75,
+   "parts": [
+    {
+     "tts": "The cause: a pounds-versus-kilograms mix-up, plus a faulty fuel gauge.",
+     "seed": 7,
+     "heard": "the cause, a pounds versus kilograms mix-up, plus a faulty fuel gauge.",
+     "wrong_words": 0,
+     "qa": "ok"
+    }
+   ],
+   "end": 13.721
+  },
+  {
+   "n": 4,
+   "text": "Both engines quit.",
+   "start": 14.001,
+   "parts": [
+    {
+     "tts": "Both engines quit.",
+     "seed": 7,
+     "heard": "Both engines quit.",
+     "wrong_words": 0,
+     "qa": "ok"
+    }
+   ],
+   "end": 14.939
+  },
+  {
+   "n": 5,
+   "text": "Captain Bob Pearson glided the plane toward Gimli.",
+   "start": 15.369,
+   "parts": [
+    {
+     "tts": "Captain Bob Pearson glided the plane toward Gimli.",
+     "seed": 7,
+     "heard": "Captain Bob Pearson glided the plane toward Gimli.",
+     "wrong_words": 0,
+     "qa": "ok"
+    }
+   ],
+   "end": 17.786
+  },
+  {
+   "n": 6,
+   "text": "Gimli was a former air base... now a racetrack.",
+   "start": 18.066,
+   "parts": [
+    {
+     "tts": "Gimli was a former air base...",
+     "seed": 11,
+     "heard": "Gimli was a former air base.",
+     "wrong_words": 0,
+     "qa": "ok"
+    },
+    {
+     "tts": "now a racetrack.",
+     "seed": 7,
+     "heard": "Now a racetrack.",
+     "wrong_words": 0,
+     "qa": "ok"
+    }
+   ],
+   "end": 20.865
+  },
+  {
+   "n": 7,
+   "text": "The nose gear would not lock. A guardrail helped stop the plane.",
+   "start": 21.145,
+   "parts": [
+    {
+     "tts": "The nose gear would not lock. A guardrail helped stop the plane.",
+     "seed": 7,
+     "heard": "the nose gear would not lock. A guardrail helped stop the plane.",
+     "wrong_words": 0,
+     "qa": "ok"
+    }
+   ],
+   "end": 24.26
+  },
+  {
+   "n": 8,
+   "text": "69 people on board. Nobody died.",
+   "start": 24.69,
+   "parts": [
+    {
+     "tts": "sixty-nine people on board. Nobody died.",
+     "seed": 7,
+     "heard": "69 people on board. Nobody died.",
+     "wrong_words": 0,
+     "qa": "ok"
+    }
+   ],
+   "end": 26.996
+  },
+  {
+   "n": 9,
+   "text": "The jet was repaired and flew 25 more years.",
+   "start": 27.276,
+   "parts": [
+    {
+     "tts": "The jet was repaired and flew twenty-five more years.",
+     "seed": 7,
+     "heard": "The jet was repaired and flew 25 more years.",
+     "wrong_words": 0,
+     "qa": "ok"
+    }
+   ],
+   "end": 29.94
+  },
+  {
+   "n": 10,
+   "text": "A jet with no fuel, and a landing on a racetrack.",
+   "start": 30.42,
+   "parts": [
+    {
+     "tts": "A jet with no fuel, and a landing on a racetrack.",
+     "seed": 7,
+     "heard": "a jet with no fuel, and a landing on a racetrack.",
+     "wrong_words": 0,
+     "qa": "ok"
+    }
+   ],
+   "end": 32.933
+  },
+  {
+   "n": 11,
+   "text": "Subscribe for more.",
+   "start": 33.363,
+   "parts": [
+    {
+     "tts": "Subscribe for more.",
+     "seed": 7,
+     "heard": "Subscribe for more.",
+     "wrong_words": 0,
+     "qa": "ok"
+    }
+   ],
+   "end": 34.51
+  }
+ ],
+ "post": {
+  "from": "voiceover_raw.wav",
+  "atempo": 1.08,
+  "gap": 0.28,
+  "max_internal_silence": 0.26
+ }
+}
