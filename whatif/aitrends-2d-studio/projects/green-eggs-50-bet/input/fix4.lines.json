@@ -1,0 +1,35 @@
+{
+ "voice": "chatterbox default (built-in, no cloning)",
+ "exaggeration": 0.3,
+ "cfg_weight": 0.3,
+ "seeds_tried": [
+  31,
+  47,
+  59
+ ],
+ "gap": 0.3,
+ "section": 1.4,
+ "lead": 0.15,
+ "beat": 0.7,
+ "sr": 24000,
+ "duration": 1.458,
+ "render_s": 38.6,
+ "qa_fail_lines": [],
+ "lines": [
+  {
+   "n": 1,
+   "text": "Seuss took the bet.",
+   "start": 0.15,
+   "parts": [
+    {
+     "tts": "Seuss took the bet.",
+     "seed": 59,
+     "heard": "Seuss took the bet.",
+     "wrong_words": 0,
+     "qa": "ok"
+    }
+   ],
+   "end": 1.158
+  }
+ ]
+}

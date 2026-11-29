@@ -1,0 +1,440 @@
+{
+ "source": "whisper:small.en+script",
+ "words": [
+  {
+   "word": "Green",
+   "start": 0.0,
+   "end": 0.46
+  },
+  {
+   "word": "Eggs",
+   "start": 0.46,
+   "end": 0.64
+  },
+  {
+   "word": "and",
+   "start": 0.64,
+   "end": 0.8
+  },
+  {
+   "word": "Ham",
+   "start": 0.8,
+   "end": 1.04
+  },
+  {
+   "word": "only",
+   "start": 1.04,
+   "end": 1.38
+  },
+  {
+   "word": "uses",
+   "start": 1.38,
+   "end": 1.66
+  },
+  {
+   "word": "50",
+   "start": 1.66,
+   "end": 1.98
+  },
+  {
+   "word": "different",
+   "start": 1.98,
+   "end": 2.26
+  },
+  {
+   "word": "words.",
+   "start": 2.26,
+   "end": 2.66
+  },
+  {
+   "word": "That",
+   "start": 3.16,
+   "end": 3.34
+  },
+  {
+   "word": "is",
+   "start": 3.34,
+   "end": 3.62
+  },
+  {
+   "word": "because",
+   "start": 3.82,
+   "end": 4.06
+  },
+  {
+   "word": "of",
+   "start": 4.06,
+   "end": 4.24
+  },
+  {
+   "word": "a",
+   "start": 4.24,
+   "end": 4.36
+  },
+  {
+   "word": "$50",
+   "start": 4.36,
+   "end": 4.72
+  },
+  {
+   "word": "bet.",
+   "start": 4.72,
+   "end": 5.14
+  },
+  {
+   "word": "Dr.",
+   "start": 5.66,
+   "end": 5.9
+  },
+  {
+   "word": "Seuss's",
+   "start": 6.08,
+   "end": 6.34
+  },
+  {
+   "word": "publisher,",
+   "start": 6.34,
+   "end": 6.78
+  },
+  {
+   "word": "Bennett",
+   "start": 7.02,
+   "end": 7.12
+  },
+  {
+   "word": "Cerf,",
+   "start": 7.12,
+   "end": 7.6
+  },
+  {
+   "word": "bet",
+   "start": 7.9,
+   "end": 7.92
+  },
+  {
+   "word": "him",
+   "start": 7.92,
+   "end": 8.14
+  },
+  {
+   "word": "he",
+   "start": 8.14,
+   "end": 8.28
+  },
+  {
+   "word": "could",
+   "start": 8.28,
+   "end": 8.44
+  },
+  {
+   "word": "not",
+   "start": 8.44,
+   "end": 8.64
+  },
+  {
+   "word": "write",
+   "start": 8.64,
+   "end": 8.84
+  },
+  {
+   "word": "an",
+   "start": 8.84,
+   "end": 9.0
+  },
+  {
+   "word": "engaging",
+   "start": 9.0,
+   "end": 9.34
+  },
+  {
+   "word": "book",
+   "start": 9.34,
+   "end": 9.7
+  },
+  {
+   "word": "with",
+   "start": 9.7,
+   "end": 9.9
+  },
+  {
+   "word": "just",
+   "start": 9.9,
+   "end": 10.12
+  },
+  {
+   "word": "50",
+   "start": 10.12,
+   "end": 10.42
+  },
+  {
+   "word": "words.",
+   "start": 10.42,
+   "end": 10.76
+  },
+  {
+   "word": "Seuss",
+   "start": 11.32,
+   "end": 11.5
+  },
+  {
+   "word": "took",
+   "start": 11.5,
+   "end": 11.64
+  },
+  {
+   "word": "the",
+   "start": 11.64,
+   "end": 11.8
+  },
+  {
+   "word": "bet.",
+   "start": 11.8,
+   "end": 12.0
+  },
+  {
+   "word": "It",
+   "start": 13.2,
+   "end": 13.4
+  },
+  {
+   "word": "came",
+   "start": 13.4,
+   "end": 13.56
+  },
+  {
+   "word": "out",
+   "start": 13.56,
+   "end": 13.74
+  },
+  {
+   "word": "in",
+   "start": 13.74,
+   "end": 13.84
+  },
+  {
+   "word": "1960.",
+   "start": 13.84,
+   "end": 14.3
+  },
+  {
+   "word": "By",
+   "start": 14.86,
+   "end": 14.96
+  },
+  {
+   "word": "the",
+   "start": 14.96,
+   "end": 15.06
+  },
+  {
+   "word": "end",
+   "start": 15.06,
+   "end": 15.18
+  },
+  {
+   "word": "of",
+   "start": 15.18,
+   "end": 15.32
+  },
+  {
+   "word": "2000,",
+   "start": 15.32,
+   "end": 15.8
+  },
+  {
+   "word": "it",
+   "start": 16.1,
+   "end": 16.14
+  },
+  {
+   "word": "had",
+   "start": 16.14,
+   "end": 16.28
+  },
+  {
+   "word": "sold",
+   "start": 16.28,
+   "end": 16.56
+  },
+  {
+   "word": "over",
+   "start": 16.56,
+   "end": 16.96
+  },
+  {
+   "word": "8",
+   "start": 16.96,
+   "end": 17.2
+  },
+  {
+   "word": "million",
+   "start": 17.2,
+   "end": 17.4
+  },
+  {
+   "word": "copies.",
+   "start": 17.4,
+   "end": 17.9
+  },
+  {
+   "word": "Seuss",
+   "start": 18.78,
+   "end": 18.88
+  },
+  {
+   "word": "said",
+   "start": 18.88,
+   "end": 19.1
+  },
+  {
+   "word": "the",
+   "start": 19.1,
+   "end": 19.24
+  },
+  {
+   "word": "book",
+   "start": 19.24,
+   "end": 19.38
+  },
+  {
+   "word": "had",
+   "start": 19.38,
+   "end": 19.58
+  },
+  {
+   "word": "no",
+   "start": 19.58,
+   "end": 19.76
+  },
+  {
+   "word": "deeper",
+   "start": 19.76,
+   "end": 20.02
+  },
+  {
+   "word": "meaning.",
+   "start": 20.02,
+   "end": 20.32
+  },
+  {
+   "word": "The",
+   "start": 20.82,
+   "end": 20.92
+  },
+  {
+   "word": "only",
+   "start": 20.92,
+   "end": 21.12
+  },
+  {
+   "word": "meaning",
+   "start": 21.12,
+   "end": 21.42
+  },
+  {
+   "word": "was",
+   "start": 21.42,
+   "end": 21.64
+  },
+  {
+   "word": "that",
+   "start": 21.64,
+   "end": 21.8
+  },
+  {
+   "word": "his",
+   "start": 21.8,
+   "end": 21.94
+  },
+  {
+   "word": "publisher",
+   "start": 21.94,
+   "end": 22.3
+  },
+  {
+   "word": "bet",
+   "start": 22.3,
+   "end": 22.5
+  },
+  {
+   "word": "him...",
+   "start": 22.5,
+   "end": 22.78
+  },
+  {
+   "word": "fifty",
+   "start": 22.78,
+   "end": 23.5
+  },
+  {
+   "word": "bucks.",
+   "start": 23.5,
+   "end": 23.74
+  },
+  {
+   "word": "50",
+   "start": 24.22,
+   "end": 24.62
+  },
+  {
+   "word": "words.",
+   "start": 24.62,
+   "end": 25.04
+  },
+  {
+   "word": "50",
+   "start": 25.36,
+   "end": 25.72
+  },
+  {
+   "word": "dollars.",
+   "start": 25.72,
+   "end": 26.64
+  },
+  {
+   "word": "Count",
+   "start": 26.64,
+   "end": 26.92
+  },
+  {
+   "word": "them.",
+   "start": 27.16,
+   "end": 27.34
+  },
+  {
+   "word": "It",
+   "start": 27.56,
+   "end": 27.68
+  },
+  {
+   "word": "really",
+   "start": 27.68,
+   "end": 27.86
+  },
+  {
+   "word": "is",
+   "start": 27.86,
+   "end": 28.18
+  },
+  {
+   "word": "50.",
+   "start": 28.18,
+   "end": 28.56
+  },
+  {
+   "word": "Subscribe",
+   "start": 28.56,
+   "end": 29.56
+  },
+  {
+   "word": "for",
+   "start": 29.56,
+   "end": 30.08
+  },
+  {
+   "word": "more.",
+   "start": 30.08,
+   "end": 30.3
+  }
+ ]
+}

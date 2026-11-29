@@ -1,0 +1,50 @@
+{
+ "title": "Green Eggs and Ham Started as a $50 Bet",
+ "aspect": "9:16",
+ "resolution": "1080p",
+ "fps": 24,
+ "style": "toon",
+ "voiceover": "input/voiceover.wav",
+ "script": "input/script.txt",
+ "duration": 30.42,
+ "captions": true,
+ "captionStyle": {
+  "y": 0.72,
+  "gold": [
+   "green",
+   "eggs",
+   "ham",
+   "50",
+   "$50",
+   "bet",
+   "publisher",
+   "bennett",
+   "cerf",
+   "1960",
+   "2000",
+   "8",
+   "million",
+   "no",
+   "deeper",
+   "meaning",
+   "fifty",
+   "bucks",
+   "dollars",
+   "count",
+   "really"
+  ]
+ },
+ "bars": null,
+ "fadeIn": 0,
+ "fadeOut": 0,
+ "music": {
+  "enabled": true,
+  "file": "toon3d:curious",
+  "gainDb": -22
+ },
+ "sfx": {
+  "enabled": true,
+  "gainDb": -6
+ },
+ "loudness": -14
+}

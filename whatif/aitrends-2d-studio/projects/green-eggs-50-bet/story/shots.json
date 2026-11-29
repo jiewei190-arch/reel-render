@@ -1,0 +1,310 @@
+{
+ "duration": 30.42,
+ "generated_from": "make_shots.py + timeline/words.json",
+ "shots": [
+  {
+   "id": "s01",
+   "start": 0.0,
+   "end": 1.48,
+   "line": "Green Eggs and Ham only uses",
+   "scene": "FRAME 1: SLAP. the $50 bill hits the desk, author grins, hook caption",
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "sfx/slap.wav",
+     "gain": -3
+    },
+    {
+     "at": 0.12,
+     "name": "toon3d:cash",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "start": 1.48,
+   "end": 3.1,
+   "line": "50 different words.",
+   "scene": "big 50 over word cards",
+   "sfx": [
+    {
+     "word": "50",
+     "name": "toon3d:pop",
+     "gain": -10
+    }
+   ],
+   "in": {
+    "type": "cut"
+   }
+  },
+  {
+   "id": "s03",
+   "start": 3.1,
+   "end": 5.6,
+   "line": "That is because of a $50 bet.",
+   "scene": "close on the bill, author double-take ???",
+   "sfx": [
+    {
+     "word": "bet",
+     "name": "toon3d:boing",
+     "gain": -12
+    }
+   ],
+   "in": {
+    "type": "cut"
+   }
+  },
+  {
+   "id": "s04",
+   "start": 5.6,
+   "end": 8.94,
+   "line": "Dr. Seuss's publisher, Bennett Cerf, bet him he could not write an",
+   "scene": "publisher jabs the paper: YOU CAN'T (dramatized)",
+   "sfx": [
+    {
+     "word": "not",
+     "name": "toon3d:knock",
+     "gain": -10
+    }
+   ],
+   "in": {
+    "type": "cut"
+   }
+  },
+  {
+   "id": "s05",
+   "start": 8.94,
+   "end": 11.26,
+   "line": "engaging book with just 50 words.",
+   "scene": "author raises an eyebrow, JUST 50 WORDS",
+   "sfx": [
+    {
+     "word": "50",
+     "name": "toon3d:stamp",
+     "gain": -12
+    }
+   ],
+   "in": {
+    "type": "cut"
+   }
+  },
+  {
+   "id": "s06",
+   "start": 11.26,
+   "end": 12.16,
+   "line": "Seuss took the bet.",
+   "scene": "handshake, bill between, BET ACCEPTED",
+   "sfx": [
+    {
+     "word": "took",
+     "name": "toon3d:stamp",
+     "gain": -10
+    }
+   ],
+   "in": {
+    "type": "cut"
+   }
+  },
+  {
+   "id": "s07",
+   "start": 12.16,
+   "end": 13.34,
+   "line": "It",
+   "scene": "NOTES. CHARTS. buried in charts/checklists/sticky notes",
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "toon3d:paper",
+     "gain": -8
+    },
+    {
+     "at": 0.5,
+     "name": "toon3d:paper",
+     "gain": -10
+    }
+   ],
+   "in": {
+    "type": "cut"
+   }
+  },
+  {
+   "id": "s08",
+   "start": 13.34,
+   "end": 14.8,
+   "line": "came out in 1960.",
+   "scene": "calendar flips to 1960, plain book + plate of green eggs",
+   "sfx": [
+    {
+     "word": "1960",
+     "name": "toon3d:ding",
+     "gain": -12
+    }
+   ],
+   "in": {
+    "type": "cut"
+   }
+  },
+  {
+   "id": "s09",
+   "start": 14.8,
+   "end": 16.5,
+   "line": "By the end of 2000, it had sold",
+   "scene": "books pile into a wall, 2000",
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "toon3d:thud",
+     "gain": -14
+    },
+    {
+     "at": 0.6,
+     "name": "toon3d:thud",
+     "gain": -14
+    }
+   ],
+   "in": {
+    "type": "cut"
+   }
+  },
+  {
+   "id": "s10",
+   "start": 16.5,
+   "end": 18.72,
+   "line": "over 8 million copies.",
+   "scene": "counter: 8 MILLION+",
+   "sfx": [
+    {
+     "word": "million",
+     "name": "toon3d:cash",
+     "gain": -10
+    }
+   ],
+   "in": {
+    "type": "cut"
+   }
+  },
+  {
+   "id": "s11",
+   "start": 18.72,
+   "end": 20.76,
+   "line": "Seuss said the book had no deeper meaning.",
+   "scene": "author shrugs at DEEP MEANING?",
+   "sfx": [
+    {
+     "word": "no",
+     "name": "toon3d:fail",
+     "gain": -16
+    }
+   ],
+   "in": {
+    "type": "cut"
+   }
+  },
+  {
+   "id": "s12",
+   "start": 20.76,
+   "end": 22.57,
+   "line": "The only meaning was that his publisher bet him...",
+   "scene": "bubble: JUST A BET.",
+   "in": {
+    "type": "cut"
+   }
+  },
+  {
+   "id": "s13",
+   "start": 22.57,
+   "end": 24.16,
+   "line": "fifty bucks.",
+   "scene": "the bill floats, JUST A BET",
+   "sfx": [
+    {
+     "word": "fifty",
+     "name": "toon3d:cash",
+     "gain": -10
+    }
+   ],
+   "in": {
+    "type": "cut"
+   }
+  },
+  {
+   "id": "s14",
+   "start": 24.16,
+   "end": 25.3,
+   "line": "50 words.",
+   "scene": "word cards: 50 WORDS",
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "toon3d:stamp",
+     "gain": -12
+    }
+   ],
+   "in": {
+    "type": "cut"
+   }
+  },
+  {
+   "id": "s15",
+   "start": 25.3,
+   "end": 26.58,
+   "line": "50 dollars.",
+   "scene": "the bill: 50 DOLLARS",
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "toon3d:stamp",
+     "gain": -12
+    }
+   ],
+   "in": {
+    "type": "cut"
+   }
+  },
+  {
+   "id": "s16",
+   "start": 26.58,
+   "end": 27.62,
+   "line": "Count them. It",
+   "scene": "count: 50 cards flick in, counter 1..50",
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "toon3d:riser",
+     "gain": -16
+    }
+   ],
+   "in": {
+    "type": "cut"
+   }
+  },
+  {
+   "id": "s17",
+   "start": 27.62,
+   "end": 28.5,
+   "line": "really is 50.",
+   "scene": "50 check, author smug, publisher sweats",
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "toon3d:success",
+     "gain": -12
+    }
+   ],
+   "in": {
+    "type": "cut"
+   }
+  },
+  {
+   "id": "s18",
+   "start": 28.5,
+   "end": 30.42,
+   "line": "Subscribe for more.",
+   "scene": "Subscribe for more: wind the slap back up on frame 1 camera -> loop",
+   "in": {
+    "type": "cut"
+   }
+  }
+ ]
+}

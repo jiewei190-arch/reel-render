@@ -1,0 +1,196 @@
+{
+ "voice": "chatterbox default (built-in, no cloning)",
+ "exaggeration": 0.3,
+ "cfg_weight": 0.3,
+ "seeds_tried": [
+  7,
+  11,
+  23
+ ],
+ "gap": 0.3,
+ "section": 1.4,
+ "lead": 0.15,
+ "beat": 0.7,
+ "sr": 24000,
+ "duration": 32.516,
+ "render_s": 374.3,
+ "qa_fail_lines": [
+  2,
+  9
+ ],
+ "lines": [
+  {
+   "n": 1,
+   "text": "Green Eggs and Ham only uses fifty different words.",
+   "start": 0.15,
+   "parts": [
+    {
+     "tts": "Green Eggs and Ham only uses fifty different words.",
+     "seed": 7,
+     "heard": "Green eggs and ham only uses 50 different words.",
+     "wrong_words": 0,
+     "qa": "ok"
+    }
+   ],
+   "end": 2.993
+  },
+  {
+   "n": 2,
+   "text": "That is because of a fifty-dollar bet.",
+   "start": 3.293,
+   "parts": [
+    {
+     "tts": "That is because of a fifty-dollar bet.",
+     "seed": 7,
+     "heard": "That is because of a $50 bet.",
+     "wrong_words": 1,
+     "qa": "QA FAIL"
+    }
+   ],
+   "end": 5.728
+  },
+  {
+   "n": 3,
+   "text": "Dr. Seuss's publisher, Bennett Cerf, bet him he could not write an engaging book with just fifty words.",
+   "start": 6.028,
+   "parts": [
+    {
+     "tts": "Dr. Seuss's publisher, Bennett Cerf, bet him he could not write an engaging book with just fifty words.",
+     "seed": 7,
+     "heard": "Dr. Seuss's publisher, Bennett Cerf, bet him he could not write an engaging book with just 50 words.",
+     "wrong_words": 0,
+     "qa": "ok"
+    }
+   ],
+   "end": 11.858
+  },
+  {
+   "n": 4,
+   "text": "Seuss took the bet.",
+   "start": 12.158,
+   "parts": [
+    {
+     "tts": "Seuss took the bet.",
+     "seed": 59,
+     "heard": "Seuss took the bet.",
+     "wrong_words": 0,
+     "qa": "ok"
+    }
+   ],
+   "end": 13.166,
+   "spliced_from": "fix4.wav"
+  },
+  {
+   "n": 5,
+   "text": "It came out in nineteen sixty.",
+   "start": 13.466,
+   "parts": [
+    {
+     "tts": "It came out in nineteen sixty.",
+     "seed": 7,
+     "heard": "It came out in 1960.",
+     "wrong_words": 0,
+     "qa": "ok"
+    }
+   ],
+   "end": 14.89
+  },
+  {
+   "n": 6,
+   "text": "By the end of two thousand, it had sold over eight million copies.",
+   "start": 15.19,
+   "parts": [
+    {
+     "tts": "By the end of two thousand, it had sold over eight million copies.",
+     "seed": 7,
+     "heard": "By the end of 2000, it had sold over 8 million copies.",
+     "wrong_words": 0,
+     "qa": "ok"
+    }
+   ],
+   "end": 18.916
+  },
+  {
+   "n": 7,
+   "text": "Seuss said the book had no deeper meaning.",
+   "start": 19.216,
+   "parts": [
+    {
+     "tts": "Seuss said the book had no deeper meaning.",
+     "seed": 11,
+     "heard": "Seuss said the book had no deeper meaning.",
+     "wrong_words": 0,
+     "qa": "ok"
+    }
+   ],
+   "end": 21.331
+  },
+  {
+   "n": 8,
+   "text": "The only meaning was that his publisher bet him... fifty bucks.",
+   "start": 21.631,
+   "parts": [
+    {
+     "tts": "The only meaning was that his publisher bet him...",
+     "seed": 7,
+     "heard": "The only meaning was that his publisher bet him.",
+     "wrong_words": 0,
+     "qa": "ok"
+    },
+    {
+     "tts": "fifty bucks.",
+     "seed": 7,
+     "heard": "50 bucks.",
+     "wrong_words": 0,
+     "qa": "ok"
+    }
+   ],
+   "end": 25.484
+  },
+  {
+   "n": 9,
+   "text": "Fifty words. Fifty dollars.",
+   "start": 25.784,
+   "parts": [
+    {
+     "tts": "Fifty words. Fifty dollars.",
+     "seed": 7,
+     "heard": "50 words, $50.",
+     "wrong_words": 1,
+     "qa": "QA FAIL"
+    }
+   ],
+   "end": 27.982
+  },
+  {
+   "n": 10,
+   "text": "Count them. It really is fifty.",
+   "start": 28.282,
+   "parts": [
+    {
+     "tts": "Count them. It really is fifty.",
+     "seed": 7,
+     "heard": "count them. It really is 50.",
+     "wrong_words": 0,
+     "qa": "ok"
+    }
+   ],
+   "end": 30.61
+  },
+  {
+   "n": 11,
+   "text": "Subscribe for more.",
+   "start": 30.91,
+   "parts": [
+    {
+     "tts": "Subscribe for more.",
+     "seed": 7,
+     "heard": "Subscribe for more.",
+     "wrong_words": 0,
+     "qa": "ok"
+    }
+   ],
+   "end": 32.216
+  }
+ ]
+}
