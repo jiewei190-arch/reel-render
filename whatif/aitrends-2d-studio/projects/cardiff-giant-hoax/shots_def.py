@@ -1,0 +1,20 @@
+# (id, start word, nth, extra offset, scene note, transition, sfx)   word "=x" = exact match; None = 0 s
+SHOTS = [
+    ('s01', None, 1, 0, 'FRAME 1: a shovel scrapes dirt off a giant stone face; frozen farmhands; gasping crowd; BURIED GIANT?', None, [S(0.0, 'scratch', -14), S(0.05, 'gasp', -16)]),
+    ('s02', 'argument', 1, 0.25, 'Hull sulks, his speech bubble crushed; LOST AN ARGUMENT', {'type': 'cut'}, [S(0.15, 'paper', -10), S(0.1, 'stamp', -14)]),
+    ('s03', 'built', 1, -0.12, 'he grins beside a gypsum block with a GIANT sketch; SO HE BUILT ONE', {'type': 'whipBlur', 'dir': 1}, [S(0, 'swoosh', -14), S(0.2, 'sparkle', -16), Wd('built', 'stamp', -14)]),
+    ('s04', 'george', 1, 0, 'workshop: carving the giant out of the block; GEORGE HULL / GYPSUM', {'type': 'cut'}, [S(0.1, 'metal', -18), S(0.68, 'metal', -18), S(1.25, 'metal', -18), Wd('gypsum', 'pop', -14)]),
+    ('s05', 'buried', 1, 0, 'night: the stone man tipped into a hole and covered; BURIED IT', {'type': 'iris'}, [S(0.65, 'thud', -6), S(0.75, 'stamp', -14), Wd('cardiff', 'pop', -16)]),
+    ('s06', '=in', 2, 0, 'well diggers hit stone: CLANK, jaws drop, shovels fly; 1869', {'type': 'whipBlur', 'dir': -1}, [S(0, 'swoosh', -14), S(0.05, 'stamp', -12), Wd('dug', 'metal', -8), Wd('dug', 'boing', -12, offset=0.2)]),
+    ('s07', 'syndicate', 1, -0.1, 'tent show: a queue with coins, SEE THE GIANT sign; PAY TO LOOK; $23,000', {'type': 'cut'}, [S(0, 'crowd', -18), S(0.05, 'stamp', -14), Wd('23,000', 'cash', -12)]),
+    ('s08', '=p', 1, 0, 'the showman waves a $50,000 money bag', {'type': 'whipBlur', 'dir': 1}, [S(0, 'swoosh', -14), S(0.15, 'coins', -12)]),
+    ('s09', 'they', 1, 0, 'the owner shakes his head; NO.', {'type': 'cut'}, [S(0.15, 'stamp', -10), S(0.5, 'fail', -16)]),
+    ('s10', '=so', 1, 0, "workshop: POOF, a white plaster copy; BARNUM'S COPY", {'type': 'iris'}, [Wd('plaster', 'magic', -12)]),
+    ('s11', 'and', 1, 0, 'he points at his copy under THE REAL GIANT!; the owner: ???', {'type': 'cut'}, [S(0.55, 'boing', -14)]),
+    ('s12', 'the', 2, 0, "courtroom: the owner jabs a finger, two giants; SUED FOR 'FAKE'", {'type': 'whipBlur', 'dir': -1}, [S(0, 'swoosh', -14), Wd('sued', 'stamp', -12)]),
+    ('s12b', 'calling', 1, -0.05, 'close: the showman sweats, the finger jabs into frame', {'type': 'cut'}, [S(0.2, 'squeak', -16)]),
+    ('s13', '=the', 1, 0, 'the judge peers over his glasses', {'type': 'cut'}, [S(0.1, 'suspense', -18)]),
+    ('s14', 'giant', 1, -0.05, 'BANG: the gavel; deadpan; tiny FAKE IS FAKE', {'type': 'cut'}, [Wd('fake', 'knock', -4, offset=0.18), Wd('fake', 'stamp', -16, offset=0.2)]),
+    ('s15', 'all', 1, 0, 'back to Hull sulking, same as s02 (the loop line); LOST AN ARGUMENT', {'type': 'cut'}, [S(0.6, 'paper', -10)]),
+    ('s16', 'subscribe', 1, 0, 'closer: the dig again, landing on frame 1 framing (loop)', {'type': 'cut'}, [S(0.05, 'sparkle', -18)]),
+]

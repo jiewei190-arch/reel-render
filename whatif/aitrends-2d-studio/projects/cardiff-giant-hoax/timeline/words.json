@@ -1,0 +1,500 @@
+{
+ "source": "whisper:small.en+script",
+ "words": [
+  {
+   "word": "A",
+   "start": 0.0,
+   "end": 0.26
+  },
+  {
+   "word": "man",
+   "start": 0.26,
+   "end": 0.52
+  },
+  {
+   "word": "lost",
+   "start": 0.52,
+   "end": 0.9
+  },
+  {
+   "word": "a",
+   "start": 0.9,
+   "end": 1.08
+  },
+  {
+   "word": "Bible",
+   "start": 1.08,
+   "end": 1.3
+  },
+  {
+   "word": "argument.",
+   "start": 1.3,
+   "end": 1.74
+  },
+  {
+   "word": "So",
+   "start": 2.26,
+   "end": 2.46
+  },
+  {
+   "word": "he",
+   "start": 2.46,
+   "end": 2.74
+  },
+  {
+   "word": "built",
+   "start": 2.74,
+   "end": 2.94
+  },
+  {
+   "word": "a",
+   "start": 2.94,
+   "end": 3.16
+  },
+  {
+   "word": "giant.",
+   "start": 3.16,
+   "end": 3.46
+  },
+  {
+   "word": "George",
+   "start": 4.02,
+   "end": 4.18
+  },
+  {
+   "word": "Hull",
+   "start": 4.18,
+   "end": 4.38
+  },
+  {
+   "word": "had",
+   "start": 4.38,
+   "end": 4.58
+  },
+  {
+   "word": "one",
+   "start": 4.58,
+   "end": 4.78
+  },
+  {
+   "word": "carved",
+   "start": 4.78,
+   "end": 5.06
+  },
+  {
+   "word": "from",
+   "start": 5.06,
+   "end": 5.32
+  },
+  {
+   "word": "gypsum,",
+   "start": 5.32,
+   "end": 5.72
+  },
+  {
+   "word": "and",
+   "start": 5.72,
+   "end": 6.16
+  },
+  {
+   "word": "buried",
+   "start": 6.16,
+   "end": 6.4
+  },
+  {
+   "word": "on",
+   "start": 6.4,
+   "end": 6.6
+  },
+  {
+   "word": "a",
+   "start": 6.6,
+   "end": 6.7
+  },
+  {
+   "word": "farm",
+   "start": 6.7,
+   "end": 6.9
+  },
+  {
+   "word": "in",
+   "start": 6.9,
+   "end": 7.1
+  },
+  {
+   "word": "Cardiff,",
+   "start": 7.1,
+   "end": 7.28
+  },
+  {
+   "word": "New",
+   "start": 7.44,
+   "end": 7.52
+  },
+  {
+   "word": "York.",
+   "start": 7.52,
+   "end": 7.8
+  },
+  {
+   "word": "In",
+   "start": 8.14,
+   "end": 8.24
+  },
+  {
+   "word": "1869,",
+   "start": 8.24,
+   "end": 9.22
+  },
+  {
+   "word": "well",
+   "start": 9.62,
+   "end": 9.7
+  },
+  {
+   "word": "diggers",
+   "start": 9.7,
+   "end": 10.04
+  },
+  {
+   "word": "dug",
+   "start": 10.04,
+   "end": 10.22
+  },
+  {
+   "word": "it",
+   "start": 10.22,
+   "end": 10.36
+  },
+  {
+   "word": "up.",
+   "start": 10.36,
+   "end": 10.56
+  },
+  {
+   "word": "A",
+   "start": 10.82,
+   "end": 10.94
+  },
+  {
+   "word": "syndicate",
+   "start": 10.94,
+   "end": 11.28
+  },
+  {
+   "word": "reportedly",
+   "start": 11.28,
+   "end": 11.74
+  },
+  {
+   "word": "paid",
+   "start": 11.74,
+   "end": 11.96
+  },
+  {
+   "word": "23,000",
+   "start": 11.96,
+   "end": 12.35
+  },
+  {
+   "word": "dollars",
+   "start": 12.35,
+   "end": 12.74
+  },
+  {
+   "word": "for",
+   "start": 12.74,
+   "end": 13.2
+  },
+  {
+   "word": "a",
+   "start": 13.2,
+   "end": 13.36
+  },
+  {
+   "word": "share.",
+   "start": 13.36,
+   "end": 13.58
+  },
+  {
+   "word": "P.",
+   "start": 14.1,
+   "end": 14.16
+  },
+  {
+   "word": "T.",
+   "start": 14.16,
+   "end": 14.36
+  },
+  {
+   "word": "Barnum",
+   "start": 14.48,
+   "end": 14.64
+  },
+  {
+   "word": "offered",
+   "start": 14.64,
+   "end": 14.92
+  },
+  {
+   "word": "50,000.",
+   "start": 14.92,
+   "end": 15.92
+  },
+  {
+   "word": "They",
+   "start": 15.92,
+   "end": 16.02
+  },
+  {
+   "word": "said",
+   "start": 16.02,
+   "end": 16.2
+  },
+  {
+   "word": "no.",
+   "start": 16.2,
+   "end": 16.44
+  },
+  {
+   "word": "So",
+   "start": 16.86,
+   "end": 17.14
+  },
+  {
+   "word": "Barnum",
+   "start": 17.14,
+   "end": 17.58
+  },
+  {
+   "word": "made",
+   "start": 17.58,
+   "end": 17.76
+  },
+  {
+   "word": "a",
+   "start": 17.76,
+   "end": 17.98
+  },
+  {
+   "word": "plaster",
+   "start": 17.98,
+   "end": 18.34
+  },
+  {
+   "word": "copy...",
+   "start": 18.34,
+   "end": 18.68
+  },
+  {
+   "word": "and",
+   "start": 18.68,
+   "end": 19.64
+  },
+  {
+   "word": "called",
+   "start": 19.64,
+   "end": 19.88
+  },
+  {
+   "word": "HIS",
+   "start": 19.88,
+   "end": 20.08
+  },
+  {
+   "word": "the",
+   "start": 20.08,
+   "end": 20.24
+  },
+  {
+   "word": "real",
+   "start": 20.24,
+   "end": 20.4
+  },
+  {
+   "word": "one.",
+   "start": 20.4,
+   "end": 20.62
+  },
+  {
+   "word": "The",
+   "start": 21.0,
+   "end": 21.18
+  },
+  {
+   "word": "giant's",
+   "start": 21.18,
+   "end": 21.56
+  },
+  {
+   "word": "part-owner",
+   "start": 21.56,
+   "end": 22.0
+  },
+  {
+   "word": "sued",
+   "start": 22.0,
+   "end": 22.28
+  },
+  {
+   "word": "Barnum",
+   "start": 22.28,
+   "end": 22.64
+  },
+  {
+   "word": "for",
+   "start": 22.64,
+   "end": 22.82
+  },
+  {
+   "word": "calling",
+   "start": 22.82,
+   "end": 23.06
+  },
+  {
+   "word": "his",
+   "start": 23.06,
+   "end": 23.26
+  },
+  {
+   "word": "giant",
+   "start": 23.26,
+   "end": 23.54
+  },
+  {
+   "word": "a",
+   "start": 23.54,
+   "end": 23.72
+  },
+  {
+   "word": "fake.",
+   "start": 23.72,
+   "end": 23.92
+  },
+  {
+   "word": "The",
+   "start": 24.32,
+   "end": 24.54
+  },
+  {
+   "word": "judge",
+   "start": 24.54,
+   "end": 24.72
+  },
+  {
+   "word": "said",
+   "start": 24.72,
+   "end": 24.96
+  },
+  {
+   "word": "you",
+   "start": 24.96,
+   "end": 25.1
+  },
+  {
+   "word": "cannot",
+   "start": 25.1,
+   "end": 25.34
+  },
+  {
+   "word": "sue",
+   "start": 25.34,
+   "end": 25.58
+  },
+  {
+   "word": "someone",
+   "start": 25.58,
+   "end": 25.94
+  },
+  {
+   "word": "for",
+   "start": 25.94,
+   "end": 26.12
+  },
+  {
+   "word": "calling",
+   "start": 26.12,
+   "end": 26.4
+  },
+  {
+   "word": "a",
+   "start": 26.4,
+   "end": 26.56
+  },
+  {
+   "word": "fake",
+   "start": 26.56,
+   "end": 26.72
+  },
+  {
+   "word": "giant...",
+   "start": 26.72,
+   "end": 27.14
+  },
+  {
+   "word": "a",
+   "start": 27.66,
+   "end": 27.86
+  },
+  {
+   "word": "fake.",
+   "start": 27.86,
+   "end": 28.12
+  },
+  {
+   "word": "All",
+   "start": 28.12,
+   "end": 29.0
+  },
+  {
+   "word": "because",
+   "start": 29.0,
+   "end": 29.26
+  },
+  {
+   "word": "a",
+   "start": 29.26,
+   "end": 29.42
+  },
+  {
+   "word": "man",
+   "start": 29.42,
+   "end": 29.56
+  },
+  {
+   "word": "lost",
+   "start": 29.56,
+   "end": 29.78
+  },
+  {
+   "word": "a",
+   "start": 29.78,
+   "end": 29.94
+  },
+  {
+   "word": "Bible",
+   "start": 29.94,
+   "end": 30.14
+  },
+  {
+   "word": "argument.",
+   "start": 30.14,
+   "end": 30.54
+  },
+  {
+   "word": "Subscribe",
+   "start": 31.14,
+   "end": 31.46
+  },
+  {
+   "word": "for",
+   "start": 31.46,
+   "end": 31.78
+  },
+  {
+   "word": "more.",
+   "start": 31.78,
+   "end": 32.02
+  }
+ ]
+}

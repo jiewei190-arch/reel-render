@@ -1,0 +1,49 @@
+{
+ "title": "Cardiff Giant Hoax: He Lost a Bible Argument, So He Buried a Giant",
+ "aspect": "9:16",
+ "resolution": "1080p",
+ "fps": 24,
+ "style": "toon",
+ "voiceover": "input/voiceover.wav",
+ "script": "input/script.txt",
+ "duration": 32.37,
+ "captions": true,
+ "captionStyle": {
+  "y": 0.72,
+  "gold": [
+   "bible",
+   "argument",
+   "giant",
+   "george",
+   "hull",
+   "gypsum",
+   "cardiff",
+   "1869",
+   "syndicate",
+   "23,000",
+   "barnum",
+   "50,000",
+   "no",
+   "plaster",
+   "copy",
+   "his",
+   "real",
+   "sued",
+   "fake",
+   "judge"
+  ]
+ },
+ "bars": null,
+ "fadeIn": 0,
+ "fadeOut": 0,
+ "music": {
+  "enabled": true,
+  "file": "toon3d:curious",
+  "gainDb": -21
+ },
+ "sfx": {
+  "enabled": true,
+  "gainDb": -6
+ },
+ "loudness": -14
+}

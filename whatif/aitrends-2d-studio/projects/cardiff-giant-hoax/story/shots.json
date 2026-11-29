@@ -1,0 +1,389 @@
+{
+ "duration": 32.37,
+ "generated_from": "make_shots.py + shots_def.py + timeline/words.json",
+ "shots": [
+  {
+   "id": "s01",
+   "start": 0.0,
+   "end": 1.49,
+   "line": "A man lost a Bible argument.",
+   "scene": "FRAME 1: a shovel scrapes dirt off a giant stone face; frozen farmhands; gasping crowd; BURIED GIANT?",
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "toon3d:scratch",
+     "gain": -14
+    },
+    {
+     "at": 0.05,
+     "name": "toon3d:gasp",
+     "gain": -16
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "start": 1.49,
+   "end": 2.56,
+   "line": "So he",
+   "scene": "Hull sulks, his speech bubble crushed; LOST AN ARGUMENT",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "toon3d:paper",
+     "gain": -10
+    },
+    {
+     "at": 0.1,
+     "name": "toon3d:stamp",
+     "gain": -14
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "start": 2.56,
+   "end": 3.96,
+   "line": "built a giant.",
+   "scene": "he grins beside a gypsum block with a GIANT sketch; SO HE BUILT ONE",
+   "in": {
+    "type": "whipBlur",
+    "dir": 1
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "toon3d:swoosh",
+     "gain": -14
+    },
+    {
+     "at": 0.2,
+     "name": "toon3d:sparkle",
+     "gain": -16
+    },
+    {
+     "word": "built",
+     "name": "toon3d:stamp",
+     "gain": -14
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "start": 3.96,
+   "end": 6.1,
+   "line": "George Hull had one carved from gypsum, and",
+   "scene": "workshop: carving the giant out of the block; GEORGE HULL / GYPSUM",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "toon3d:metal",
+     "gain": -18
+    },
+    {
+     "at": 0.68,
+     "name": "toon3d:metal",
+     "gain": -18
+    },
+    {
+     "at": 1.25,
+     "name": "toon3d:metal",
+     "gain": -18
+    },
+    {
+     "word": "gypsum",
+     "name": "toon3d:pop",
+     "gain": -14
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "start": 6.1,
+   "end": 8.08,
+   "line": "buried on a farm in Cardiff, New York.",
+   "scene": "night: the stone man tipped into a hole and covered; BURIED IT",
+   "in": {
+    "type": "iris"
+   },
+   "sfx": [
+    {
+     "at": 0.65,
+     "name": "toon3d:thud",
+     "gain": -6
+    },
+    {
+     "at": 0.75,
+     "name": "toon3d:stamp",
+     "gain": -14
+    },
+    {
+     "word": "cardiff",
+     "name": "toon3d:pop",
+     "gain": -16
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "start": 8.08,
+   "end": 10.78,
+   "line": "In 1869, well diggers dug it up.",
+   "scene": "well diggers hit stone: CLANK, jaws drop, shovels fly; 1869",
+   "in": {
+    "type": "whipBlur",
+    "dir": -1
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "toon3d:swoosh",
+     "gain": -14
+    },
+    {
+     "at": 0.05,
+     "name": "toon3d:stamp",
+     "gain": -12
+    },
+    {
+     "word": "dug",
+     "name": "toon3d:metal",
+     "gain": -8
+    },
+    {
+     "word": "dug",
+     "name": "toon3d:boing",
+     "gain": -12,
+     "offset": 0.2
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "start": 10.78,
+   "end": 14.04,
+   "line": "A syndicate reportedly paid 23,000 dollars for a share.",
+   "scene": "tent show: a queue with coins, SEE THE GIANT sign; PAY TO LOOK; $23,000",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "toon3d:crowd",
+     "gain": -18
+    },
+    {
+     "at": 0.05,
+     "name": "toon3d:stamp",
+     "gain": -14
+    },
+    {
+     "word": "23,000",
+     "name": "toon3d:cash",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "start": 14.04,
+   "end": 15.86,
+   "line": "P. T. Barnum offered 50,000.",
+   "scene": "the showman waves a $50,000 money bag",
+   "in": {
+    "type": "whipBlur",
+    "dir": 1
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "toon3d:swoosh",
+     "gain": -14
+    },
+    {
+     "at": 0.15,
+     "name": "toon3d:coins",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "start": 15.86,
+   "end": 16.8,
+   "line": "They said no.",
+   "scene": "the owner shakes his head; NO.",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "toon3d:stamp",
+     "gain": -10
+    },
+    {
+     "at": 0.5,
+     "name": "toon3d:fail",
+     "gain": -16
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "start": 16.8,
+   "end": 18.62,
+   "line": "So Barnum made a plaster copy...",
+   "scene": "workshop: POOF, a white plaster copy; BARNUM'S COPY",
+   "in": {
+    "type": "iris"
+   },
+   "sfx": [
+    {
+     "word": "plaster",
+     "name": "toon3d:magic",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "start": 18.62,
+   "end": 20.94,
+   "line": "and called HIS the real one.",
+   "scene": "he points at his copy under THE REAL GIANT!; the owner: ???",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.55,
+     "name": "toon3d:boing",
+     "gain": -14
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "start": 20.94,
+   "end": 22.71,
+   "line": "The giant's part-owner sued Barnum for",
+   "scene": "courtroom: the owner jabs a finger, two giants; SUED FOR 'FAKE'",
+   "in": {
+    "type": "whipBlur",
+    "dir": -1
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "toon3d:swoosh",
+     "gain": -14
+    },
+    {
+     "word": "sued",
+     "name": "toon3d:stamp",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "s12b",
+   "start": 22.71,
+   "end": 24.26,
+   "line": "calling his giant a fake.",
+   "scene": "close: the showman sweats, the finger jabs into frame",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "toon3d:squeak",
+     "gain": -16
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "start": 24.26,
+   "end": 26.61,
+   "line": "The judge said you cannot sue someone for calling a fake",
+   "scene": "the judge peers over his glasses",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "toon3d:suspense",
+     "gain": -18
+    }
+   ]
+  },
+  {
+   "id": "s14",
+   "start": 26.61,
+   "end": 28.06,
+   "line": "giant... a fake.",
+   "scene": "BANG: the gavel; deadpan; tiny FAKE IS FAKE",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "word": "fake",
+     "name": "toon3d:knock",
+     "gain": -4,
+     "offset": 0.18
+    },
+    {
+     "word": "fake",
+     "name": "toon3d:stamp",
+     "gain": -16,
+     "offset": 0.2
+    }
+   ]
+  },
+  {
+   "id": "s15",
+   "start": 28.06,
+   "end": 31.08,
+   "line": "All because a man lost a Bible argument.",
+   "scene": "back to Hull sulking, same as s02 (the loop line); LOST AN ARGUMENT",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "toon3d:paper",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "s16",
+   "start": 31.08,
+   "end": 32.37,
+   "line": "Subscribe for more.",
+   "scene": "closer: the dig again, landing on frame 1 framing (loop)",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "toon3d:sparkle",
+     "gain": -18
+    }
+   ]
+  }
+ ]
+}

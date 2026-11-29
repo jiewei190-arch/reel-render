@@ -1,0 +1,201 @@
+{
+ "voice": "chatterbox default (built-in, no cloning)",
+ "exaggeration": 0.3,
+ "cfg_weight": 0.3,
+ "seeds_tried": [
+  7,
+  11,
+  23
+ ],
+ "gap": 0.3,
+ "section": 1.4,
+ "lead": 0.15,
+ "beat": 0.7,
+ "sr": 24000,
+ "duration": 35.952,
+ "render_s": 304.4,
+ "qa_fail_lines": [
+  5
+ ],
+ "lines": [
+  {
+   "n": 1,
+   "text": "A man lost a Bible argument.",
+   "start": 0.15,
+   "parts": [
+    {
+     "tts": "A man lost a Bible argument.",
+     "seed": 7,
+     "heard": "A man lost a Bible argument.",
+     "wrong_words": 0,
+     "qa": "ok"
+    }
+   ],
+   "end": 2.133
+  },
+  {
+   "n": 2,
+   "text": "So he built a giant.",
+   "start": 2.433,
+   "parts": [
+    {
+     "tts": "So he built a giant.",
+     "seed": 7,
+     "heard": "So, he built a giant.",
+     "wrong_words": 0,
+     "qa": "ok"
+    }
+   ],
+   "end": 4.024
+  },
+  {
+   "n": 3,
+   "text": "George Hull had one carved from gypsum, and buried on a farm in Cardiff, New York.",
+   "start": 4.324,
+   "parts": [
+    {
+     "tts": "George Hull had one carved from gypsum, and buried on a farm in Cardiff, New York.",
+     "seed": 7,
+     "heard": "George Hull had one carved from gypsum and buried on a farm in Cardiff, New York.",
+     "wrong_words": 0,
+     "qa": "ok"
+    }
+   ],
+   "end": 8.587
+  },
+  {
+   "n": 4,
+   "text": "In 1869, well diggers dug it up.",
+   "start": 8.887,
+   "parts": [
+    {
+     "tts": "In eighteen sixty-nine, well diggers dug it up.",
+     "seed": 11,
+     "heard": "In 1869, well-diggers dug it up.",
+     "wrong_words": 0,
+     "qa": "ok"
+    }
+   ],
+   "end": 11.689
+  },
+  {
+   "n": 5,
+   "text": "A syndicate reportedly paid 23,000 dollars for a share.",
+   "start": 11.989,
+   "parts": [
+    {
+     "tts": "A syndicate reportedly paid twenty-three thousand dollars for a share.",
+     "seed": 7,
+     "heard": "A syndicate reportedly paid $23,000 for a share.",
+     "wrong_words": 1,
+     "qa": "QA FAIL"
+    }
+   ],
+   "end": 15.191
+  },
+  {
+   "n": 6,
+   "text": "P. T. Barnum offered 50,000. They said no.",
+   "start": 15.491,
+   "parts": [
+    {
+     "tts": "P. T. Barnum offered fifty thousand. They said no.",
+     "seed": 7,
+     "heard": "P.T. Barnum offered $50,000. They said no.",
+     "wrong_words": 0,
+     "qa": "ok"
+    }
+   ],
+   "end": 18.23
+  },
+  {
+   "n": 7,
+   "text": "So Barnum made a plaster copy... and called HIS the real one.",
+   "start": 18.53,
+   "parts": [
+    {
+     "tts": "So Barnum made a plaster copy...",
+     "seed": 7,
+     "heard": "So Barnum made a plaster copy,",
+     "wrong_words": 0,
+     "qa": "ok"
+    },
+    {
+     "tts": "and called his the real one.",
+     "seed": 7,
+     "heard": "and called his the real one.",
+     "wrong_words": 0,
+     "qa": "ok"
+    }
+   ],
+   "end": 23.165
+  },
+  {
+   "n": 8,
+   "text": "The giant's part-owner sued Barnum for calling his giant a fake.",
+   "start": 23.465,
+   "parts": [
+    {
+     "tts": "The giant's part-owner sued Barnum for calling his giant a fake.",
+     "seed": 7,
+     "heard": "The Giant's part owner sued Barnum for calling his giant a fake.",
+     "wrong_words": 0,
+     "qa": "ok"
+    }
+   ],
+   "end": 26.817
+  },
+  {
+   "n": 9,
+   "text": "The judge said you cannot sue someone for calling a fake giant... a fake.",
+   "start": 27.117,
+   "parts": [
+    {
+     "tts": "The judge said you cannot sue someone for calling a fake giant...",
+     "seed": 7,
+     "heard": "The judge said you cannot sue someone for calling a fake giant.",
+     "wrong_words": 0,
+     "qa": "ok"
+    },
+    {
+     "tts": "a fake.",
+     "seed": 7,
+     "heard": "A fake?",
+     "wrong_words": 0,
+     "qa": "ok"
+    }
+   ],
+   "end": 31.795
+  },
+  {
+   "n": 10,
+   "text": "All because a man lost a Bible argument.",
+   "start": 32.095,
+   "parts": [
+    {
+     "tts": "All because a man lost a Bible argument.",
+     "seed": 7,
+     "heard": "all because a man lost a Bible argument.",
+     "wrong_words": 0,
+     "qa": "ok"
+    }
+   ],
+   "end": 34.045
+  },
+  {
+   "n": 11,
+   "text": "Subscribe for more.",
+   "start": 34.345,
+   "parts": [
+    {
+     "tts": "Subscribe for more.",
+     "seed": 7,
+     "heard": "Subscribe for more.",
+     "wrong_words": 0,
+     "qa": "ok"
+    }
+   ],
+   "end": 35.651
+  }
+ ]
+}
