@@ -60,7 +60,7 @@ registerShot('s04', { kind: '3d',
   init(T) { const s = zooSet(T, { seed: 7, carpet: false, board: [0.35, -2.4, 0] }); s.group.children[s.group.children.length - 1].scale.setScalar(0.72); s.p = penguin({ stripes: 0, medals: 0, sash: false }); s.p.rotation.y = Math.PI / 2; s.stage.add(s.p); return s; },
   draw(s, t, info) { const G = gt(info, t); s.update(G); s.p.position.set(-2.2 + t * 1.15, 0, 0.4); s.p.update(G, { waddle: 1, lid: 0.35, flapL: 0.15, flapR: 0.15 });
     camMove(s.stage, t, [[0, { pos: [-0.2, 2.2, 8.2], look: [0.2, 1.7, -0.8], fov: 44 }], [info.dur, { pos: [0.6, 2.2, 7.8], look: [0.6, 1.7, -0.8], fov: 44 }]]); },
-  overlay(g, t, info, s) { look(g, t, { rays: true }); chip(g, 'EDINBURGH ZOO', 540, 1580, t - at(info, 'edinburgh', 0.4), { size: 70, rot: 3, color: '#7ad08a' }); },
+  overlay(g, t, info, s) { look(g, t, { rays: true }); chip(g, 'EDINBURGH ZOO', 540, 420, t - at(info, 'edinburgh', 0.4), { size: 70, rot: 3, color: '#7ad08a' }); },
 });
 // s05 "He is the mascot of the Norwegian King's Guard." the penguin in front of a line of guards; one guard looks down... double-take
 function lineup(T, o = {}) { const s = zooSet(T, { seed: o.seed || 8, carpet: false }); s.p = penguin({ stripes: o.stripes ?? 0, medals: o.medals ?? 0, sash: o.sash ?? false }); s.p.position.set(o.px ?? 0, 0, 1.0); s.stage.add(s.p);
@@ -71,7 +71,7 @@ registerShot('s05', { kind: '3d',
   draw(s, t, info) { const G = gt(info, t); s.update(G); const m = at(info, 'mascot', 0.5), dt = m + 0.35;
     lineAt(s, G, (i) => i === 2 && t > m ? (t < dt ? { ...EXPR.deadpan, pupil: [0, -0.9] } : { ...EXPR.shocked, pupil: [0, -0.9] }) : EXPR.deadpan); s.p.update(G, { lid: 0.4, puff: 0.2 * ease.out(prog(t, m, m + 0.3)) });
     camMove(s.stage, t, [[0, { pos: [0, 2.2, 7.0], look: [0, 1.5, 0], fov: 40 }], [info.dur, { pos: [0, 2.2, 6.3], look: [0, 1.55, 0], fov: 40 }]]); },
-  overlay(g, t, info, s) { look(g, t); const m = at(info, 'mascot', 0.5); chip(g, 'MASCOT', 540, 420, t - m, { size: 84, rot: -4 }); chip(g, "NORWEGIAN KING'S GUARD", 540, 545, t - at(info, 'norwegian', m + 0.4), { size: 46, rot: 2, color: '#ffffff' });
+  overlay(g, t, info, s) { look(g, t); const m = at(info, 'mascot', 0.5); chip(g, 'MASCOT', 540, 330, t - m, { size: 84, rot: -4 }); chip(g, "NORWEGIAN KING'S GUARD", 540, 455, t - at(info, 'norwegian', m + 0.4), { size: 46, rot: 2, color: '#ffffff' });
     fxr(g, t, s, [{ fx: 'exclaim', on: s.gs[2][0], at: m + 0.35, until: info.dur }]); },
 });
 
@@ -83,7 +83,7 @@ registerShot('s06', { kind: '3d',
     s.p.update(G, { lid: 0.45, puff: 0.35 * ease.outBack(prog(t, lc, lc + 0.3)), flapR: t > lc && t < lc + 0.5 ? 0.3 : 0 });
     if (t < lc - 0.05) camMove(s.stage, t, [[0, { pos: [0.1, 2.0, 5.4], look: [0, 1.45, 0.4], fov: 36 }], [lc, { pos: [0.1, 2.0, 5.0], look: [0, 1.45, 0.4], fov: 36 }]]);
     else camMove(s.stage, t - lc, [[0, { pos: [-0.3, 1.5, 4.0], look: [0.45, 1.05, 1.0], fov: 36 }], [2, { pos: [-0.25, 1.5, 3.6], look: [0.45, 1.05, 1.0], fov: 36 }]]); },
-  overlay(g, t, info, s) { look(g, t); stamp(g, '1972', 540, 360, t - 0.05, { size: 120, rot: -6, color: '#2a1c15' }); chip(g, 'LANCE CORPORAL', 540, 1580, t - at(info, 'lance', 1.0), { size: 66, rot: -3 });
+  overlay(g, t, info, s) { look(g, t); stamp(g, '1972', 540, 360, t - 0.05, { size: 120, rot: -6, color: '#2a1c15' }); chip(g, 'LANCE CORPORAL', 540, 540, t - at(info, 'lance', 1.0), { size: 66, rot: -3 });
     const a = anchor(s.stage, s.p); fxr(g, t, s, [{ fx: 'sparkle', on: [s.p.position.x - 0.45, 1.0, s.p.position.z], at: at(info, 'lance', 1.0), color: '#ffd23a' }]); },
 });
 // s07 "Each time the Guard visited, he got promoted." the guards march in to visit; he stands proud
@@ -103,7 +103,7 @@ registerShot('s08', { kind: '3d',
     const puff = 0.2 + 0.25 * ease.outBack(prog(t, c, c + 0.25)) + 0.3 * ease.outBack(prog(t, sg, sg + 0.25)); s.p.update(G, { lid: 0.5, puff, flapR: 0.25, look: [0.6, -0.6] });
     camMove(s.stage, t, [[0, { pos: [-1.2, 1.55, 4.0], look: [-0.15, 1.05, 0.5], fov: 36 }], [info.dur, { pos: [-1.1, 1.55, 3.6], look: [-0.15, 1.08, 0.5], fov: 36 }]]); },
   overlay(g, t, info, s) { look(g, t); const c = at(info, 'corporal', 0.1), sg = at(info, 'sergeant', 0.8); chip(g, 'CORPORAL', 540, 400, t - c, { size: 66, rot: -4, color: '#ffffff', until: sg - c - 0.05 });
-    chip(g, 'SERGEANT', 540, 400, t - sg, { size: 66, rot: 3, color: '#ffffff' }); stamp(g, 'PROMOTED. AGAIN.', 540, 1580, t - sg - 0.3, { size: 70, rot: -4, color: '#2a8a3a' });
+    chip(g, 'SERGEANT', 540, 400, t - sg, { size: 66, rot: 3, color: '#ffffff' }); stamp(g, 'PROMOTED. AGAIN.', 540, 560, t - sg - 0.3, { size: 70, rot: -4, color: '#2a8a3a' });
     fxr(g, t, s, [{ fx: 'sparkle', on: [-0.4, 1.0, 0.75], at: c, color: '#ffd23a' }, { fx: 'sparkle', on: [-0.4, 0.95, 0.75], at: sg, color: '#ffd23a' }]); },
 });
 
@@ -121,7 +121,7 @@ registerShot('s10', { kind: '3d',
   init(T) { const s = ceremony(T, { seed: 13 }); s.wit = [[-3.6, -3.0, 0.4], [3.5, -3.1, -0.4], [-4.7, -2.6, 0.7]].map(([x, z, r], i) => { const p = penguin({ seed: 40 + i, scale: 0.75, sash: false, medals: 0 }); p.position.set(x, 0, z); p.rotation.y = r; s.stage.add(p); return p; }); return s; },
   draw(s, t, info) { const G = gt(info, t); s.update(G); rowsAt(s, G); tap(s, G); s.p.update(G, { lid: 0.85, puff: 0.3 }); s.wit.forEach((p, i) => p.update(G + i, { lid: 0.1, look: [p.position.x < 0 ? 0.8 : -0.8, -0.2] }));
     camMove(s.stage, t, [[0, { pos: [0, 7.5, 12.5], look: [0, 0.6, -5.5], fov: 44 }], [info.dur, { pos: [0, 7.2, 11.6], look: [0, 0.6, -5.5], fov: 44 }]]); },
-  overlay(g, t, info, s) { look(g, t, { rays: true }); chip(g, 'AT THE ZOO', 540, 1580, t - at(info, 'zoo', 0.3), { size: 70, rot: 3, color: '#7ad08a' });
+  overlay(g, t, info, s) { look(g, t, { rays: true }); chip(g, 'AT THE ZOO', 540, 420, t - at(info, 'zoo', 0.3), { size: 70, rot: 3, color: '#7ad08a' });
     fxr(g, t, s, s.wit.map((p, i) => ({ fx: 'question', on: p, at: 0.25 + i * 0.12, until: info.dur, scale: 0.8 }))); },
 });
 
