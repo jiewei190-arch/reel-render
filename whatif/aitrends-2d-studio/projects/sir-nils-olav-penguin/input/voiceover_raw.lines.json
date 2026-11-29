@@ -1,0 +1,195 @@
+{
+ "voice": "chatterbox default (built-in, no cloning)",
+ "exaggeration": 0.3,
+ "cfg_weight": 0.3,
+ "seeds_tried": [
+  7,
+  11,
+  23
+ ],
+ "gap": 0.3,
+ "section": 1.4,
+ "lead": 0.15,
+ "beat": 0.7,
+ "sr": 24000,
+ "duration": 33.957,
+ "render_s": 318.8,
+ "qa_fail_lines": [
+  3,
+  5
+ ],
+ "lines": [
+  {
+   "n": 1,
+   "text": "This penguin outranks a lot of people.",
+   "start": 0.15,
+   "parts": [
+    {
+     "tts": "This penguin outranks a lot of people.",
+     "seed": 7,
+     "heard": "This penguin outranks a lot of people.",
+     "wrong_words": 0,
+     "qa": "ok"
+    }
+   ],
+   "end": 2.826
+  },
+  {
+   "n": 2,
+   "text": "His name is Nils Olav. He lives at Edinburgh Zoo.",
+   "start": 3.126,
+   "parts": [
+    {
+     "tts": "His name is Nils Olav. He lives at Edinburgh Zoo.",
+     "seed": 7,
+     "heard": "His name is Nils Olav. He lives at Edinburgh Zoo.",
+     "wrong_words": 0,
+     "qa": "ok"
+    }
+   ],
+   "end": 6.557
+  },
+  {
+   "n": 3,
+   "text": "He is the mascot of the Norwegian King's Guard.",
+   "start": 6.857,
+   "parts": [
+    {
+     "tts": "He is the mascot of the Norwegian King's Guard.",
+     "seed": 7,
+     "heard": "He is the mascot of the Norwegian Kings Guard.",
+     "wrong_words": 1,
+     "qa": "QA FAIL"
+    }
+   ],
+   "end": 9.338
+  },
+  {
+   "n": 4,
+   "text": "In 1972, he started as a lance corporal.",
+   "start": 9.638,
+   "parts": [
+    {
+     "tts": "In nineteen seventy-two, he started as a lance corporal.",
+     "seed": 7,
+     "heard": "In 1972, he started as a Lance Corporal.",
+     "wrong_words": 0,
+     "qa": "ok"
+    }
+   ],
+   "end": 12.664
+  },
+  {
+   "n": 5,
+   "text": "Each time the Guard visited, he got promoted. Corporal. Sergeant.",
+   "start": 12.964,
+   "parts": [
+    {
+     "tts": "Each time the Guard visited, he got promoted. Corporal. Sergeant.",
+     "seed": 7,
+     "heard": "Each time the guard visited, he got promoted. Corporal Sargent.",
+     "wrong_words": 1,
+     "qa": "QA FAIL"
+    }
+   ],
+   "end": 16.604
+  },
+  {
+   "n": 6,
+   "text": "In 2008, he was knighted... at the zoo.",
+   "start": 16.904,
+   "parts": [
+    {
+     "tts": "In two thousand eight, he was knighted...",
+     "seed": 7,
+     "heard": "In 2008, he was knighted.",
+     "wrong_words": 0,
+     "qa": "ok"
+    },
+    {
+     "tts": "at the zoo.",
+     "seed": 7,
+     "heard": "at the zoo.",
+     "wrong_words": 0,
+     "qa": "ok"
+    }
+   ],
+   "end": 20.196
+  },
+  {
+   "n": 7,
+   "text": "Now he is Major General Sir Nils Olav, Baron of Bouvet Island.",
+   "start": 20.496,
+   "parts": [
+    {
+     "tts": "Now he is Major General Sir Nils Olav, Baron of Bouvet Island.",
+     "seed": 7,
+     "heard": "Now he is Major General Sir Nils Olav, Baron of Bouvet Island.",
+     "wrong_words": 0,
+     "qa": "ok"
+    }
+   ],
+   "end": 24.726
+  },
+  {
+   "n": 8,
+   "text": "The name has passed through three penguins.",
+   "start": 25.026,
+   "parts": [
+    {
+     "tts": "The name has passed through three penguins.",
+     "seed": 7,
+     "heard": "The name has passed through three penguins.",
+     "wrong_words": 0,
+     "qa": "ok"
+    }
+   ],
+   "end": 27.328
+  },
+  {
+   "n": 9,
+   "text": "He even inspects the troops.",
+   "start": 27.628,
+   "parts": [
+    {
+     "tts": "He even inspects the troops.",
+     "seed": 7,
+     "heard": "He even inspects the troops.",
+     "wrong_words": 0,
+     "qa": "ok"
+    }
+   ],
+   "end": 29.074
+  },
+  {
+   "n": 10,
+   "text": "This penguin outranks a lot of people.",
+   "start": 29.374,
+   "parts": [
+    {
+     "tts": "This penguin outranks a lot of people.",
+     "seed": 7,
+     "heard": "This penguin outranks a lot of people.",
+     "wrong_words": 0,
+     "qa": "ok"
+    }
+   ],
+   "end": 32.051
+  },
+  {
+   "n": 11,
+   "text": "Subscribe for more.",
+   "start": 32.351,
+   "parts": [
+    {
+     "tts": "Subscribe for more.",
+     "seed": 7,
+     "heard": "Subscribe for more.",
+     "wrong_words": 0,
+     "qa": "ok"
+    }
+   ],
+   "end": 33.657
+  }
+ ]
+}

@@ -1,0 +1,435 @@
+{
+ "source": "whisper:small.en+script",
+ "words": [
+  {
+   "word": "This",
+   "start": 0.0,
+   "end": 0.4
+  },
+  {
+   "word": "penguin",
+   "start": 0.4,
+   "end": 0.96
+  },
+  {
+   "word": "outranks",
+   "start": 0.96,
+   "end": 1.62
+  },
+  {
+   "word": "a",
+   "start": 1.62,
+   "end": 1.82
+  },
+  {
+   "word": "lot",
+   "start": 1.82,
+   "end": 1.98
+  },
+  {
+   "word": "of",
+   "start": 1.98,
+   "end": 2.12
+  },
+  {
+   "word": "people.",
+   "start": 2.12,
+   "end": 2.38
+  },
+  {
+   "word": "His",
+   "start": 2.88,
+   "end": 3.0
+  },
+  {
+   "word": "name",
+   "start": 3.0,
+   "end": 3.3
+  },
+  {
+   "word": "is",
+   "start": 3.3,
+   "end": 3.6
+  },
+  {
+   "word": "Nils",
+   "start": 3.6,
+   "end": 3.86
+  },
+  {
+   "word": "Olav.",
+   "start": 3.86,
+   "end": 4.3
+  },
+  {
+   "word": "He",
+   "start": 4.62,
+   "end": 4.72
+  },
+  {
+   "word": "lives",
+   "start": 4.72,
+   "end": 4.9
+  },
+  {
+   "word": "at",
+   "start": 4.9,
+   "end": 5.12
+  },
+  {
+   "word": "Edinburgh",
+   "start": 5.12,
+   "end": 5.46
+  },
+  {
+   "word": "Zoo.",
+   "start": 5.46,
+   "end": 5.78
+  },
+  {
+   "word": "He",
+   "start": 6.24,
+   "end": 6.36
+  },
+  {
+   "word": "is",
+   "start": 6.36,
+   "end": 6.48
+  },
+  {
+   "word": "the",
+   "start": 6.48,
+   "end": 6.62
+  },
+  {
+   "word": "mascot",
+   "start": 6.62,
+   "end": 6.88
+  },
+  {
+   "word": "of",
+   "start": 6.88,
+   "end": 7.2
+  },
+  {
+   "word": "the",
+   "start": 7.2,
+   "end": 7.3
+  },
+  {
+   "word": "Norwegian",
+   "start": 7.3,
+   "end": 7.58
+  },
+  {
+   "word": "King's",
+   "start": 7.58,
+   "end": 8.02
+  },
+  {
+   "word": "Guard.",
+   "start": 8.02,
+   "end": 8.34
+  },
+  {
+   "word": "In",
+   "start": 8.78,
+   "end": 8.9
+  },
+  {
+   "word": "1972,",
+   "start": 8.9,
+   "end": 9.56
+  },
+  {
+   "word": "he",
+   "start": 10.04,
+   "end": 10.1
+  },
+  {
+   "word": "started",
+   "start": 10.1,
+   "end": 10.36
+  },
+  {
+   "word": "as",
+   "start": 10.36,
+   "end": 10.66
+  },
+  {
+   "word": "a",
+   "start": 10.66,
+   "end": 10.76
+  },
+  {
+   "word": "lance",
+   "start": 10.76,
+   "end": 10.94
+  },
+  {
+   "word": "corporal.",
+   "start": 10.94,
+   "end": 11.46
+  },
+  {
+   "word": "Each",
+   "start": 11.82,
+   "end": 12.0
+  },
+  {
+   "word": "time",
+   "start": 12.0,
+   "end": 12.3
+  },
+  {
+   "word": "the",
+   "start": 12.3,
+   "end": 12.46
+  },
+  {
+   "word": "Guard",
+   "start": 12.46,
+   "end": 12.62
+  },
+  {
+   "word": "visited,",
+   "start": 12.62,
+   "end": 12.94
+  },
+  {
+   "word": "he",
+   "start": 13.1,
+   "end": 13.14
+  },
+  {
+   "word": "got",
+   "start": 13.14,
+   "end": 13.26
+  },
+  {
+   "word": "promoted.",
+   "start": 13.26,
+   "end": 13.62
+  },
+  {
+   "word": "Corporal.",
+   "start": 14.02,
+   "end": 14.38
+  },
+  {
+   "word": "Sergeant.",
+   "start": 14.72,
+   "end": 14.84
+  },
+  {
+   "word": "In",
+   "start": 15.4,
+   "end": 15.54
+  },
+  {
+   "word": "2008,",
+   "start": 15.54,
+   "end": 16.04
+  },
+  {
+   "word": "he",
+   "start": 16.34,
+   "end": 16.38
+  },
+  {
+   "word": "was",
+   "start": 16.38,
+   "end": 16.52
+  },
+  {
+   "word": "knighted...",
+   "start": 16.52,
+   "end": 16.94
+  },
+  {
+   "word": "at",
+   "start": 16.94,
+   "end": 17.5
+  },
+  {
+   "word": "the",
+   "start": 17.5,
+   "end": 17.62
+  },
+  {
+   "word": "zoo.",
+   "start": 17.62,
+   "end": 17.84
+  },
+  {
+   "word": "Now",
+   "start": 18.42,
+   "end": 18.6
+  },
+  {
+   "word": "he",
+   "start": 18.78,
+   "end": 18.86
+  },
+  {
+   "word": "is",
+   "start": 18.86,
+   "end": 19.04
+  },
+  {
+   "word": "Major",
+   "start": 19.04,
+   "end": 19.2
+  },
+  {
+   "word": "General",
+   "start": 19.2,
+   "end": 19.64
+  },
+  {
+   "word": "Sir",
+   "start": 19.64,
+   "end": 19.9
+  },
+  {
+   "word": "Nils",
+   "start": 19.9,
+   "end": 20.14
+  },
+  {
+   "word": "Olav,",
+   "start": 20.14,
+   "end": 20.66
+  },
+  {
+   "word": "Baron",
+   "start": 20.98,
+   "end": 21.08
+  },
+  {
+   "word": "of",
+   "start": 21.08,
+   "end": 21.36
+  },
+  {
+   "word": "Bouvet",
+   "start": 21.36,
+   "end": 21.68
+  },
+  {
+   "word": "Island.",
+   "start": 21.68,
+   "end": 22.04
+  },
+  {
+   "word": "The",
+   "start": 22.52,
+   "end": 22.68
+  },
+  {
+   "word": "name",
+   "start": 22.68,
+   "end": 22.86
+  },
+  {
+   "word": "has",
+   "start": 22.86,
+   "end": 23.06
+  },
+  {
+   "word": "passed",
+   "start": 23.06,
+   "end": 23.38
+  },
+  {
+   "word": "through",
+   "start": 23.38,
+   "end": 23.68
+  },
+  {
+   "word": "three",
+   "start": 23.68,
+   "end": 23.94
+  },
+  {
+   "word": "penguins.",
+   "start": 23.94,
+   "end": 24.46
+  },
+  {
+   "word": "He",
+   "start": 24.92,
+   "end": 25.02
+  },
+  {
+   "word": "even",
+   "start": 25.02,
+   "end": 25.18
+  },
+  {
+   "word": "inspects",
+   "start": 25.18,
+   "end": 25.74
+  },
+  {
+   "word": "the",
+   "start": 25.74,
+   "end": 25.74
+  },
+  {
+   "word": "troops.",
+   "start": 25.74,
+   "end": 25.98
+  },
+  {
+   "word": "This",
+   "start": 25.98,
+   "end": 26.94
+  },
+  {
+   "word": "penguin",
+   "start": 26.94,
+   "end": 27.58
+  },
+  {
+   "word": "outranks",
+   "start": 27.58,
+   "end": 28.22
+  },
+  {
+   "word": "a",
+   "start": 28.22,
+   "end": 28.42
+  },
+  {
+   "word": "lot",
+   "start": 28.42,
+   "end": 28.58
+  },
+  {
+   "word": "of",
+   "start": 28.58,
+   "end": 28.7
+  },
+  {
+   "word": "people.",
+   "start": 28.7,
+   "end": 29.02
+  },
+  {
+   "word": "Subscribe",
+   "start": 29.7,
+   "end": 30.02
+  },
+  {
+   "word": "for",
+   "start": 30.02,
+   "end": 30.36
+  },
+  {
+   "word": "more.",
+   "start": 30.36,
+   "end": 30.58
+  }
+ ]
+}
