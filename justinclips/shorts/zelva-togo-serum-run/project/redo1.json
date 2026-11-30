@@ -1,0 +1,51 @@
+{
+ "width": 832,
+ "height": 1472,
+ "pre": "flat 2D cartoon, adult animated TV style, bold black outlines, flat cel shading, ",
+ "style": "cinematic light, paper grain",
+ "loras": [
+  [
+   "ntc_cartoon.safetensors",
+   2.0
+  ]
+ ],
+ "shots": [
+  {
+   "id": "s01",
+   "prompt": "dramatic extreme close-up of a stern frowning sled dog with dark brown and black coat, grey and cream markings, ice-blue eyes, mouth closed, intense stare, frost on whiskers, dark night background, warm orange rim light",
+   "narration": "In 1925, a dog ran the most dangerous stretch of a race to save a town.",
+   "seed": 2025005
+  },
+  {
+   "id": "s02",
+   "prompt": "a green bronze metal statue of a husky dog standing on a granite boulder, snowy city park at dusk, old street lamps, pink sky",
+   "narration": "Another dog got the statue.",
+   "seed": 2025106
+  },
+  {
+   "id": "s08",
+   "prompt": "close-up of a human man's frostbitten face, rosy cheeks, big nose, ice crystals on eyebrows and fur parka hood, breath steaming, warm lantern light, dark blue night",
+   "narration": "Temperatures drop to fifty below.",
+   "seed": 2025712
+  },
+  {
+   "id": "s09",
+   "prompt": "a human man with big nose and rosy cheeks in a brown fur parka kneeling in snow beside a black and grey husky dog, fixing its leather harness, warm dawn light, kennel behind",
+   "narration": "Leonhard Seppala harnesses his lead dog. Togo.",
+   "seed": 2025813
+  },
+  {
+   "id": "s17",
+   "prompt": "a human man with a thick dark moustache and rosy cheeks in a grey fur parka holding a lantern, a separate black husky dog with white chest standing at his feet, night blizzard",
+   "narration": "The final leg goes to Gunnar Kaasen and Balto.",
+   "seed": 2026621
+  }
+ ],
+ "characters": {
+  "Togo": "Togo, a lean cartoon husky sled dog with a dark black-brown coat, tan eyebrow marks, cream muzzle and chest, amber almond eyes, serious determined expression, mouth closed",
+  "Seppala": "Seppala, a weathered wiry cartoon dog musher, big nose, peach wind-burned skin, rosy cheeks, deep wrinkles, clean-shaven, brown fur parka with a shaggy fur-ruff hood",
+  "Doctor": "a worried cartoon small-town doctor with round spectacles, grey moustache, peach skin, rosy cheeks, 1920s brown vest and white shirt",
+  "Kaasen": "a broad cartoon musher with a thick dark moustache, peach skin, rosy cheeks, grey fur parka",
+  "Balto": "Balto, a stocky cartoon husky sled dog with a solid black coat and white chest blaze"
+ }
+}

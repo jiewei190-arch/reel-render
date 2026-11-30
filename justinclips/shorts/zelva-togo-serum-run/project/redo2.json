@@ -1,0 +1,33 @@
+{
+ "width": 832,
+ "height": 1472,
+ "pre": "flat 2D cartoon, adult animated TV style, bold black outlines, flat cel shading, ",
+ "style": "cinematic light, paper grain",
+ "loras": [
+  [
+   "ntc_cartoon.safetensors",
+   2.0
+  ]
+ ],
+ "shots": [
+  {
+   "id": "s20",
+   "prompt": "a proud black husky dog with white chest sitting on a stage, bright camera flashbulbs bursting around it, silhouettes of 1920s photographers, spotlight, no text",
+   "narration": "And the fame goes to Balto.",
+   "seed": 2026928
+  },
+  {
+   "id": "s23",
+   "prompt": "a dark bronze statue of a husky sled dog on a low stone base in a small New York city park, autumn trees, warm golden evening light",
+   "narration": "It took decades for Togo's story to be told.",
+   "seed": 2027231
+  }
+ ],
+ "characters": {
+  "Togo": "Togo, a lean cartoon husky sled dog with a dark black-brown coat, tan eyebrow marks, cream muzzle and chest, amber almond eyes, serious determined expression, mouth closed",
+  "Seppala": "Seppala, a weathered wiry cartoon dog musher, big nose, peach wind-burned skin, rosy cheeks, deep wrinkles, clean-shaven, brown fur parka with a shaggy fur-ruff hood",
+  "Doctor": "a worried cartoon small-town doctor with round spectacles, grey moustache, peach skin, rosy cheeks, 1920s brown vest and white shirt",
+  "Kaasen": "a broad cartoon musher with a thick dark moustache, peach skin, rosy cheeks, grey fur parka",
+  "Balto": "Balto, a stocky cartoon husky sled dog with a solid black coat and white chest blaze"
+ }
+}

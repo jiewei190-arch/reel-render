@@ -1,0 +1,165 @@
+{
+ "width": 832,
+ "height": 1472,
+ "pre": "flat 2D cartoon, adult animated TV style, bold black outlines, flat cel shading, ",
+ "style": "cinematic light, paper grain",
+ "loras": [
+  [
+   "ntc_cartoon.safetensors",
+   2.0
+  ]
+ ],
+ "shots": [
+  {
+   "id": "s01",
+   "prompt": "extreme close-up of lean husky with dark black-brown coat, tan brows, cream muzzle, serious, frost on whiskers, snow blowing, dramatic orange sunset rim light, dark teal shadows, empty space at top",
+   "narration": "In 1925, a dog ran the most dangerous stretch of a race to save a town.",
+   "seed": 2025000
+  },
+  {
+   "id": "s02",
+   "prompt": "a cartoon bronze statue of a husky dog on a rock in a snowy city park at dusk, warm lamplight, pink sky",
+   "narration": "Another dog got the statue.",
+   "seed": 2025101
+  },
+  {
+   "id": "s03",
+   "prompt": "a small snowy 1920s Alaskan frontier town of wooden houses at night, warm yellow windows, smoke from chimneys, navy blue sky, northern lights",
+   "narration": "Nome, Alaska. Deep winter. Diphtheria is spreading.",
+   "seed": 2025202
+  },
+  {
+   "id": "s04",
+   "prompt": "close-up of worried old doctor, round spectacles, grey moustache, rosy cheeks, brown vest, holding an empty glass medicine vial, lamplit wooden office, worried sweat",
+   "narration": "The only doctor needs antitoxin. Fast.",
+   "seed": 2025303
+  },
+  {
+   "id": "s05",
+   "prompt": "a pair of small children's boots and a little wooden toy sled beside a frosted window at night, warm lamp glow inside, cozy quiet room, no people",
+   "narration": "Children are most at risk.",
+   "seed": 2025404
+  },
+  {
+   "id": "s06",
+   "prompt": "a 1920s steam locomotive stopped at a tiny snowy railroad station in the Alaskan wilderness at dusk, steam clouds, pink and orange sky",
+   "narration": "Nome is six hundred seventy-four miles from the railroad.",
+   "seed": 2025505
+  },
+  {
+   "id": "s07",
+   "prompt": "wide shot of several cartoon dog sled teams with mushers in fur parkas lined up on a frozen river trail, huskies in harness, golden sunset, long shadows",
+   "narration": "About twenty mushers. A hundred and fifty dogs. One relay.",
+   "seed": 2025606
+  },
+  {
+   "id": "s08",
+   "prompt": "close-up of a cartoon musher's face with ice crystals frozen on eyebrows and fur hood, breath steaming, freezing blue night, harsh cold wind",
+   "narration": "Temperatures drop to fifty below.",
+   "seed": 2025707
+  },
+  {
+   "id": "s09",
+   "prompt": "weathered musher with big nose, rosy cheeks, brown fur parka hood, kneeling in snow harnessing a lean dark black-brown husky with tan brows, warm dawn light",
+   "narration": "Leonhard Seppala harnesses his lead dog. Togo.",
+   "seed": 2025808
+  },
+  {
+   "id": "s10",
+   "prompt": "portrait of lean husky with dark black-brown coat, tan brows, cream muzzle, serious standing proudly at the front of a sled team, chest out, wind in fur, orange sunset glow",
+   "narration": "Togo is twelve. Forty-eight pounds of stubborn.",
+   "seed": 2025909
+  },
+  {
+   "id": "s11",
+   "prompt": "a lean dark black-brown husky leading a husky team pulling a dog sled with a musher in a brown fur parka, racing across a snowy plain, sunrise",
+   "narration": "They race east from Nome to meet the serum.",
+   "seed": 2026010
+  },
+  {
+   "id": "s12",
+   "prompt": "vast frozen sea of cracked pack ice under a dark stormy sky, a tiny dog sled team crossing in the distance, blue and teal tones, a thin orange horizon",
+   "narration": "Togo cuts straight across the frozen sea of Norton Sound.",
+   "seed": 2026111
+  },
+  {
+   "id": "s13",
+   "prompt": "close-up of jagged cracking sea ice with dark water showing through the cracks, snow blasting sideways in a storm, dramatic dark blue light",
+   "narration": "Hurricane winds. Cracking ice.",
+   "seed": 2026212
+  },
+  {
+   "id": "s14",
+   "prompt": "close-up of lean husky with dark black-brown coat, tan brows, cream muzzle, serious pushing forward through a dark blizzard, head low, snow crusted on fur, eyes glowing in the dark, cold blue light",
+   "narration": "Togo guides them through the dark.",
+   "seed": 2026313
+  },
+  {
+   "id": "s15",
+   "prompt": "huge slabs of broken sea ice drifting apart on dark open water under a grey dawn sky, no people, ominous",
+   "narration": "Soon after, that ice reportedly blew out to sea.",
+   "seed": 2026414
+  },
+  {
+   "id": "s16",
+   "prompt": "over-the-shoulder view of weathered musher, big nose, rosy cheeks, wrinkles, brown fur parka hood on his dog sled behind his husky team on a long winding snowy trail across mountains, golden sunset, epic scale",
+   "narration": "Over two hundred sixty miles. Far more than any other team.",
+   "seed": 2026515
+  },
+  {
+   "id": "s17",
+   "prompt": "close-up of burly musher, thick dark moustache, rosy cheeks, grey fur parka, standing beside stocky solid black husky with white chest blaze in a howling night blizzard, lantern light",
+   "narration": "The final leg goes to Gunnar Kaasen and Balto.",
+   "seed": 2026616
+  },
+  {
+   "id": "s18",
+   "prompt": "a dog sled team led by a black husky arriving down a snowy wooden frontier town street at early dawn, pink and blue sky, warm windows",
+   "narration": "On February second, the serum reaches Nome.",
+   "seed": 2026717
+  },
+  {
+   "id": "s19",
+   "prompt": "worried old doctor, round spectacles, grey moustache, rosy cheeks, brown vest, smiling with relief, holding a small package wrapped in fur, warm lamplit room",
+   "narration": "The outbreak is brought under control.",
+   "seed": 2026818
+  },
+  {
+   "id": "s20",
+   "prompt": "stocky solid black husky with white chest blaze sitting proudly while 1920s cartoon newspaper photographers with flash cameras crowd around, bright flashes, celebration",
+   "narration": "And the fame goes to Balto.",
+   "seed": 2026919
+  },
+  {
+   "id": "s21",
+   "prompt": "a bronze statue of a husky dog on a big rock in a snowy New York city park, 1920s crowd of cartoon people in coats and hats admiring it, golden afternoon light",
+   "narration": "That December, Balto gets a statue in Central Park.",
+   "seed": 2027020
+  },
+  {
+   "id": "s22",
+   "prompt": "lean husky with dark black-brown coat, tan brows, cream muzzle, serious lying alone in the straw of a quiet wooden kennel, looking out sadly through the open door at falling snow, dim blue evening light, single warm lantern",
+   "narration": "Togo? Barely mentioned. Seppala resented it.",
+   "seed": 2027121
+  },
+  {
+   "id": "s23",
+   "prompt": "close-up of weathered musher, big nose, rosy cheeks, wrinkles, brown fur parka hood, older and grey, gazing sadly into a fireplace, warm firelight on his face, wrinkles",
+   "narration": "Decades later, Togo finally got a statue of his own.",
+   "seed": 2027222
+  },
+  {
+   "id": "s24",
+   "prompt": "heroic low-angle shot of lean husky with dark black-brown coat, tan brows, cream muzzle, serious standing on a snowy ridge at golden sunrise, wind in fur, vast mountains behind, pink and orange sky, empty space at top",
+   "narration": "Balto ran the final leg. Togo ran the most dangerous one.",
+   "seed": 2027323
+  }
+ ],
+ "characters": {
+  "Togo": "Togo, a lean cartoon husky sled dog with a dark black-brown coat, tan eyebrow marks, cream muzzle and chest, amber almond eyes, serious determined expression, mouth closed",
+  "Seppala": "Seppala, a weathered wiry cartoon dog musher, big nose, peach wind-burned skin, rosy cheeks, deep wrinkles, clean-shaven, brown fur parka with a shaggy fur-ruff hood",
+  "Doctor": "a worried cartoon small-town doctor with round spectacles, grey moustache, peach skin, rosy cheeks, 1920s brown vest and white shirt",
+  "Kaasen": "a broad cartoon musher with a thick dark moustache, peach skin, rosy cheeks, grey fur parka",
+  "Balto": "Balto, a stocky cartoon husky sled dog with a solid black coat and white chest blaze"
+ }
+}

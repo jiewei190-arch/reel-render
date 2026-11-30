@@ -1,0 +1,127 @@
+[
+ {
+  "id": "s01",
+  "img": "SCRATCH/redo/s01_c2.png",
+  "move": "zoom_in",
+  "img2": "SCRATCH/redo/s01_c0.png",
+  "move2": "zoom_out",
+  "split": 0.55
+ },
+ {
+  "id": "s02",
+  "img": "SCRATCH/redo/s02_c1.png",
+  "move": "pan_right"
+ },
+ {
+  "id": "s03",
+  "img": "SCRATCH/gen/s03_c1.png",
+  "move": "zoom_out"
+ },
+ {
+  "id": "s04",
+  "img": "SCRATCH/gen/s04_c0.png",
+  "move": "pan_up"
+ },
+ {
+  "id": "s05",
+  "img": "SCRATCH/gen/s05_c0.png",
+  "move": "zoom_in"
+ },
+ {
+  "id": "s06",
+  "img": "SCRATCH/gen/s06_c0.png",
+  "move": "pan_left"
+ },
+ {
+  "id": "s07",
+  "img": "SCRATCH/gen/s07_c1.png",
+  "move": "pan_down"
+ },
+ {
+  "id": "s08",
+  "img": "SCRATCH/redo/s08_c0.png",
+  "move": "zoom_in"
+ },
+ {
+  "id": "s09",
+  "img": "SCRATCH/redo/s09_c1.png",
+  "move": "zoom_in"
+ },
+ {
+  "id": "s10",
+  "img": "SCRATCH/gen/s10_c1.png",
+  "move": "pan_right"
+ },
+ {
+  "id": "s11",
+  "img": "SCRATCH/gen/s11_c1.png",
+  "move": "zoom_out"
+ },
+ {
+  "id": "s12",
+  "img": "SCRATCH/gen/s12_c1.png",
+  "move": "pan_up"
+ },
+ {
+  "id": "s13",
+  "img": "SCRATCH/gen/s13_c1.png",
+  "move": "zoom_in"
+ },
+ {
+  "id": "s14",
+  "img": "SCRATCH/gen/s14_c1.png",
+  "move": "pan_left"
+ },
+ {
+  "id": "s15",
+  "img": "SCRATCH/gen/s15_c0.png",
+  "move": "pan_down"
+ },
+ {
+  "id": "s16",
+  "img": "SCRATCH/gen/s16_c1.png",
+  "move": "zoom_in"
+ },
+ {
+  "id": "s17",
+  "img": "SCRATCH/redo/s17_c0.png",
+  "move": "zoom_in"
+ },
+ {
+  "id": "s18",
+  "img": "SCRATCH/gen/s18_c1.png",
+  "move": "pan_right"
+ },
+ {
+  "id": "s19",
+  "img": "SCRATCH/gen/s19_c1.png",
+  "move": "zoom_out"
+ },
+ {
+  "id": "s20",
+  "img": "SCRATCH/redo/s20_c2.png",
+  "move": "pan_up"
+ },
+ {
+  "id": "s21",
+  "img": "SCRATCH/gen/s21_c1.png",
+  "move": "zoom_in"
+ },
+ {
+  "id": "s22",
+  "img": "SCRATCH/gen/s22_c0.png",
+  "move": "pan_left"
+ },
+ {
+  "id": "s23",
+  "img": "SCRATCH/redo/s23_c0.png",
+  "move": "pan_down"
+ },
+ {
+  "id": "s24",
+  "img": "SCRATCH/gen/s24_c0.png",
+  "move": "zoom_in",
+  "img2": "SCRATCH/gen/s24_c1.png",
+  "move2": "zoom_out"
+ }
+]
