@@ -1,0 +1,124 @@
+{
+ "width": 768,
+ "height": 1344,
+ "n": 2,
+ "style": "flat 2D cartoon, adult animated TV show style, bold black outlines, flat cel shading, rosy cheeks, muted retro palette, cinematic rim light, paper grain",
+ "order": "subject_first",
+ "shots": [
+  {
+   "id": "s01",
+   "seed": 200,
+   "prompt": "extreme close-up face of a slim Spanish man with thin black moustache, slicked black hair, grey fedora, charcoal suit, red tie, sly smirk, dark smoky background, lamp light from below"
+  },
+  {
+   "id": "s09",
+   "seed": 201,
+   "prompt": "wall covered with many pinned cartoon portrait drawings of different strangers linked by red string, dim office, lamp light"
+  },
+  {
+   "id": "s02",
+   "seed": 202,
+   "prompt": "a slim Spanish man with thin black moustache, slicked black hair, grey fedora, charcoal suit, red tie standing at the iron gate of a grand stone embassy, sunny Madrid street, palm trees"
+  },
+  {
+   "id": "s03",
+   "seed": 203,
+   "prompt": "a bored British officer with ginger moustache, plain khaki uniform behind a wooden desk waving his hand dismissively, office, teacup"
+  },
+  {
+   "id": "s04",
+   "seed": 204,
+   "prompt": "a slim Spanish man with thin black moustache, slicked black hair, grey fedora, charcoal suit, red tie alone on a rainy night street under a streetlamp, frustrated, teal night"
+  },
+  {
+   "id": "s05",
+   "seed": 205,
+   "prompt": "a slim Spanish man with thin black moustache, slicked black hair, grey fedora, charcoal suit, red tie shaking hands across a cafe table with a stern bald fat German officer with round glasses, plain grey uniform, smoky dim cafe"
+  },
+  {
+   "id": "s06",
+   "seed": 206,
+   "prompt": "close-up of hands sliding an envelope of banknotes and a small ink bottle across a dark table, lamp light"
+  },
+  {
+   "id": "s07",
+   "seed": 207,
+   "prompt": "a slim Spanish man with thin black moustache, slicked black hair, grey fedora, charcoal suit, red tie grinning in a cluttered Lisbon apartment full of guidebooks, maps and magazines, red rooftops through window"
+  },
+  {
+   "id": "s08",
+   "seed": 208,
+   "prompt": "close-up of hands typing on an old black typewriter, papers, ashtray, warm lamp light"
+  },
+  {
+   "id": "s10",
+   "seed": 209,
+   "prompt": "a delighted stern bald fat German officer with round glasses, plain grey uniform reading typed reports at a desk, cigar smoke, office lamp"
+  },
+  {
+   "id": "s11",
+   "seed": 210,
+   "prompt": "a surprised British officer with ginger moustache, plain khaki uniform reading secret papers in a dim London office, rain on window"
+  },
+  {
+   "id": "s12",
+   "seed": 211,
+   "prompt": "a slim Spanish man with thin black moustache, slicked black hair, grey fedora, charcoal suit, red tie shaking hands with a British officer with ginger moustache, plain khaki uniform in a wood panelled office, foggy London window"
+  },
+  {
+   "id": "s13",
+   "seed": 212,
+   "prompt": "a slim Spanish man with thin black moustache, slicked black hair, grey fedora, charcoal suit, red tie writing letters at night with a plump curly haired man in tweed suit, desk covered in letters"
+  },
+  {
+   "id": "s14",
+   "seed": 213,
+   "prompt": "top-down military map table with wooden toy ships and arrows on a coastline map, hands, lamp light"
+  },
+  {
+   "id": "s15",
+   "seed": 214,
+   "prompt": "a slim Spanish man with thin black moustache, slicked black hair, grey fedora, charcoal suit, red tie with headphones tapping a morse key at a radio set in a dark attic, glowing dials"
+  },
+  {
+   "id": "s16",
+   "seed": 215,
+   "prompt": "many landing craft boats crossing a grey stormy sea toward a beach at dawn, soldiers, wide shot"
+  },
+  {
+   "id": "s17",
+   "seed": 216,
+   "prompt": "worried stern bald fat German officer with round glasses, plain grey uniform and generals around a map table in a concrete bunker, pointing at the map, harsh lamp"
+  },
+  {
+   "id": "s18",
+   "seed": 217,
+   "prompt": "row of grey tanks parked idle under trees in a forest, waiting soldiers, sunbeams"
+  },
+  {
+   "id": "s19",
+   "seed": 218,
+   "prompt": "close-up of a black iron cross shaped medal on a ribbon in an open velvet box, spotlight, dark background"
+  },
+  {
+   "id": "s20",
+   "seed": 219,
+   "prompt": "a slim Spanish man with thin black moustache, slicked black hair, grey fedora, charcoal suit, red tie grinning, holding up two medals on ribbons, one in each hand, golden light"
+  },
+  {
+   "id": "s21",
+   "seed": 220,
+   "prompt": "lonely grave with a wooden cross under an acacia tree, African savanna at sunset"
+  },
+  {
+   "id": "s22",
+   "seed": 221,
+   "prompt": "an old man with grey hair and grey moustache in a white shirt sitting quietly on a porch in Venezuela, palm trees, warm afternoon light"
+  },
+  {
+   "id": "s23",
+   "seed": 222,
+   "prompt": "close-up of an old man with grey hair and grey moustache in a straw hat, sly knowing smile, tropical sunset rim light"
+  }
+ ]
+}

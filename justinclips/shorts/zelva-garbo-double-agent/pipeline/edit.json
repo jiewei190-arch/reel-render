@@ -1,0 +1,147 @@
+{
+ "title_lines": [
+  [
+   "HE RAN",
+   120,
+   [
+    255,
+    243,
+    214
+   ]
+  ],
+  [
+   "27 FAKE",
+   270,
+   [
+    255,
+    214,
+    10
+   ]
+  ],
+  [
+   "SPIES",
+   270,
+   [
+    255,
+    214,
+    10
+   ]
+  ]
+ ],
+ "hits": [
+  "s01",
+  "s09",
+  "s14",
+  "s17",
+  "s23"
+ ],
+ "shots": {
+  "s01": {
+   "img": "frames/s01_1.png",
+   "motion": "in"
+  },
+  "s09": {
+   "img": "frames/s09_0.png",
+   "motion": "out"
+  },
+  "s02": {
+   "img": "frames/s02_1.png",
+   "motion": "in",
+   "split": 6,
+   "img2": "frames/s02_0.png",
+   "motion2": "out"
+  },
+  "s03": {
+   "img": "frames/s03_1.png",
+   "motion": "right"
+  },
+  "s04": {
+   "img": "frames/s04_0.png",
+   "motion": "in"
+  },
+  "s05": {
+   "img": "frames/s05_1.png",
+   "motion": "left"
+  },
+  "s06": {
+   "img": "frames/s06_0.png",
+   "motion": "in"
+  },
+  "s07": {
+   "img": "frames/s07_1.png",
+   "motion": "out"
+  },
+  "s08": {
+   "img": "frames/s08_0.png",
+   "motion": "right"
+  },
+  "s10": {
+   "img": "frames/s10_0.png",
+   "motion": "in"
+  },
+  "s11": {
+   "img": "frames/s11_1.png",
+   "motion": "in",
+   "split": 6,
+   "img2": "frames/s11_0.png",
+   "motion2": "left"
+  },
+  "s12": {
+   "img": "frames/s12_0.png",
+   "motion": "left"
+  },
+  "s13": {
+   "img": "frames/s13_0.png",
+   "motion": "in",
+   "split": 4,
+   "img2": "frames/s09_1.png",
+   "motion2": "out"
+  },
+  "s14": {
+   "img": "frames/s14_0.png",
+   "motion": "up"
+  },
+  "s15": {
+   "img": "frames/s15b_2c.png",
+   "motion": "in",
+   "split": 10,
+   "img2": "frames/s15_1.png",
+   "motion2": "in"
+  },
+  "s16": {
+   "img": "frames/s16_1.png",
+   "motion": "in"
+  },
+  "s17": {
+   "img": "frames/s17_0.png",
+   "motion": "in"
+  },
+  "s18": {
+   "img": "frames/s18_0.png",
+   "motion": "right",
+   "split": 6,
+   "img2": "frames/s18_1.png",
+   "motion2": "in"
+  },
+  "s19": {
+   "img": "frames/s19c_1.png",
+   "motion": "in"
+  },
+  "s20": {
+   "img": "frames/s20_0.png",
+   "motion": "in"
+  },
+  "s21": {
+   "img": "frames/s21_0.png",
+   "motion": "out"
+  },
+  "s22": {
+   "img": "frames/s22_0.png",
+   "motion": "in"
+  },
+  "s23": {
+   "img": "frames/s23_1.png",
+   "motion": "in"
+  }
+ }
+}
