@@ -1,0 +1,144 @@
+{
+ "style": "Flat 2D cartoon, adult animated drama series style, thick clean black outlines, flat cel shading with one soft shadow tone, simple bold shapes, exaggerated features, big nose, rosy cheeks, muted retro colors, dramatic warm golden-hour light with strong rim light, simple detailed background, soft gradient sky, light paper grain texture",
+ "characters": {
+  "A": "Annie, a wrinkled old cartoon woman of 63 with jowls, a big hooked nose, deep-set eyes, bare face, grey hair in a tight bun, wearing a plain black dress with a high black collar, all black clothing",
+  "B": "a tall oak barrel bound with black iron hoops"
+ },
+ "shots": [
+  {
+   "id": "s01",
+   "prompt": "extreme close-up of the face of {A}, fierce determined stare, one tear on her cheek, waterfall mist and sunset behind her",
+   "seed": 6114,
+   "n": 2
+  },
+  {
+   "id": "s02",
+   "prompt": "wide shot, {A} standing small next to {B} on wet rocks by the river, the enormous Niagara Horseshoe Falls thundering behind",
+   "seed": 6215,
+   "n": 1
+  },
+  {
+   "id": "s03",
+   "prompt": "{A} teaching in a small 1890s schoolroom with a chalkboard and wooden desks, warm window light, tired expression",
+   "seed": 1313
+  },
+  {
+   "id": "s04",
+   "prompt": "{A} standing in front of the burned ruins of her wooden house, smoke and ashes, grey dawn, sorrowful face",
+   "seed": 1414
+  },
+  {
+   "id": "s05",
+   "prompt": "close-up of old wrinkled hands holding an empty open leather coin purse over a bare wooden table, one candle, dim room",
+   "seed": 6518,
+   "n": 1
+  },
+  {
+   "id": "s06",
+   "prompt": "{A} standing on a wooden crate, proudly announcing to a crowd of men in a 1901 town square",
+   "seed": 7530,
+   "n": 2
+  },
+  {
+   "id": "s07",
+   "prompt": "{A} on a cliff edge pointing toward the giant Horseshoe Falls, wind blowing her dress, epic wide shot",
+   "seed": 1717
+  },
+  {
+   "id": "s08",
+   "prompt": "a burly cooper in a leather apron hammering iron hoops onto {B} in a cluttered wooden workshop, warm lantern light, wood shavings",
+   "seed": 1818
+  },
+  {
+   "id": "s09",
+   "prompt": "the inside of {B}, padded with an old striped mattress and a small pillow, leather straps, a thin beam of light through a small hole",
+   "seed": 1919
+  },
+  {
+   "id": "s10",
+   "prompt": "a fluffy orange tabby cat peeking out of a small wooden barrel on a riverbank, wide curious eyes",
+   "seed": 2020
+  },
+  {
+   "id": "s11",
+   "prompt": "a soaking wet fluffy orange tabby cat sitting on a river rock looking grumpy but alive, misty waterfall behind",
+   "seed": 2121
+  },
+  {
+   "id": "s12",
+   "prompt": "{A} climbing into {B} beside a rowboat at the river's edge, two men in waistcoats holding the barrel steady, overcast sky",
+   "seed": 2222
+  },
+  {
+   "id": "s13",
+   "prompt": "a man in shirtsleeves pumping air with a hand pump and rubber hose into {B} lying on a riverbank, another man hammering on its lid",
+   "seed": 7326,
+   "n": 1
+  },
+  {
+   "id": "s14",
+   "prompt": "close-up of {B} bobbing in foaming white river rapids, spray, dark water, mist ahead",
+   "seed": 8338,
+   "n": 2
+  },
+  {
+   "id": "s15",
+   "prompt": "a crowd of 1901 spectators in hats and long coats on a riverbank, gasping, hands over their mouths, mist in the air",
+   "seed": 2525
+  },
+  {
+   "id": "s16",
+   "prompt": "{B} at the brink of a huge waterfall, tipping over the edge, water pouring down around it, mist and spray",
+   "seed": 8540,
+   "n": 2
+  },
+  {
+   "id": "s17",
+   "prompt": "{B} tiny and tumbling down inside the colossal white curtain of a waterfall, spray and mist, vertigo",
+   "seed": 2727
+  },
+  {
+   "id": "s18",
+   "prompt": "two rescuers in a small rowboat pulling {B} out of the water with a long hook pole, below a misty waterfall",
+   "seed": 7831,
+   "n": 1
+  },
+  {
+   "id": "s19",
+   "prompt": "two rescuers prying open the lid of {B} on the wet rocks with crowbars, anxious faces, mist",
+   "seed": 2929
+  },
+  {
+   "id": "s20",
+   "prompt": "{A} sitting on wet rocks, dazed and exhausted, small white bandage on her forehead, an open barrel beside her, misty river",
+   "seed": 8944,
+   "n": 2
+  },
+  {
+   "id": "s21",
+   "prompt": "{A} wrapped in a grey blanket, haunted wide-eyed expression, speaking gravely, reporters gathered around her",
+   "seed": 3131
+  },
+  {
+   "id": "s22",
+   "prompt": "a shady man in a checked suit and bowler hat sneaking away at night pulling {B} on a handcart, gas lamps, long shadows",
+   "seed": 3232
+  },
+  {
+   "id": "s23",
+   "prompt": "{A} counting banknotes onto a desk, a private detective in a trench coat sitting behind the desk, dim office, desk lamp",
+   "seed": 9247,
+   "n": 2
+  },
+  {
+   "id": "s24",
+   "prompt": "elderly {A} alone in a bare infirmary room, sitting in a rocking chair by a window, pale autumn light, melancholy",
+   "seed": 3434
+  },
+  {
+   "id": "s25",
+   "prompt": "an empty old oak barrel on a riverbank at sunset, Niagara Falls glowing in the distance, melancholy, quiet",
+   "seed": 3535
+  }
+ ]
+}

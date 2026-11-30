@@ -1,6 +1,6 @@
 # UPLOAD: She Went Over Niagara Falls in a Barrel at 63
 
-**File:** `video.mp4` (1080x1920, 30 fps, H.264 + AAC, about 79 s, -14 LUFS). Checksum in `video.sha256`. Channel: Justin clips (YouTube Short). Do not post from this session.
+**File:** `video.mp4` (1080x1920, 30 fps, H.264 + AAC, 79.3 s, -14 LUFS). Checksum in `video.sha256`. Channel: Justin clips (YouTube Short). Do not post from this session.
 
 ## Title (<= 60 chars, 1 emoji)
 She Went Over Niagara Falls in a Barrel at 63 🛢️
@@ -15,7 +15,7 @@ Voice is synthetic.
 Climb into the barrel for fame, or stay broke and safe? 🛢️
 
 ## Cover frame
-**t ≈ 0.5 s** (frame 1): Annie's close-up under the big "OVER THE EDGE / AT 63." title card. `stills/s01.jpg` is the same frame without the overlay.
+**t ≈ 0.5 s** (frame 1): close-up of Annie, stern under her grey bun, with the big "OVER / THE EDGE" title card across the lower face. `stills/s01.jpg` is the clean frame.
 
 ## Altered or synthetic content
 Owner to decide. (The brief says "owner to decide". Note that `justinclips/schedule/RULES.md` has a standing owner rule of "always No".)
