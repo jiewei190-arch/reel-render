@@ -1,0 +1,457 @@
+{
+ "title_small": "HE DIDN'T",
+ "title_big": "PRESS IT",
+ "title_until": 3.0,
+ "shots": [
+  {
+   "img": "/tmp/claude-0/-home-user-reel-render/1c351688-5f1b-5ab6-a8d0-88baea79b591/scratchpad/gen/shots/s01_s101.png",
+   "start": 0.0,
+   "end": 5.02,
+   "zoom": [
+    1.2,
+    1.04
+   ],
+   "panx": [
+    0,
+    0
+   ],
+   "pany": [
+    -0.7,
+    -0.3
+   ],
+   "line": "s01"
+  },
+  {
+   "img": "/tmp/claude-0/-home-user-reel-render/1c351688-5f1b-5ab6-a8d0-88baea79b591/scratchpad/gen/shots/s02_s101.png",
+   "start": 5.02,
+   "end": 7.067,
+   "zoom": [
+    1.12,
+    1.02
+   ],
+   "panx": [
+    -0.3,
+    0.3
+   ],
+   "pany": [
+    0,
+    0
+   ],
+   "line": "s02"
+  },
+  {
+   "img": "/tmp/claude-0/-home-user-reel-render/1c351688-5f1b-5ab6-a8d0-88baea79b591/scratchpad/gen/shots/s02_s202.png",
+   "start": 7.067,
+   "end": 9.115,
+   "zoom": [
+    1.02,
+    1.12
+   ],
+   "panx": [
+    0.25,
+    -0.1
+   ],
+   "pany": [
+    0.1,
+    0
+   ],
+   "line": "s02"
+  },
+  {
+   "img": "/tmp/claude-0/-home-user-reel-render/1c351688-5f1b-5ab6-a8d0-88baea79b591/scratchpad/gen/shots/s03_s101.png",
+   "start": 9.115,
+   "end": 13.06,
+   "zoom": [
+    1.08,
+    1.08
+   ],
+   "panx": [
+    -0.5,
+    0.5
+   ],
+   "pany": [
+    0,
+    0
+   ],
+   "line": "s03"
+  },
+  {
+   "img": "/tmp/claude-0/-home-user-reel-render/1c351688-5f1b-5ab6-a8d0-88baea79b591/scratchpad/gen/shots/s04_s202.png",
+   "start": 13.06,
+   "end": 17.68,
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "panx": [
+    0,
+    0
+   ],
+   "pany": [
+    0.25,
+    -0.2
+   ],
+   "line": "s04"
+  },
+  {
+   "img": "/tmp/claude-0/-home-user-reel-render/1c351688-5f1b-5ab6-a8d0-88baea79b591/scratchpad/gen/shots/s05_s101.png",
+   "start": 17.68,
+   "end": 20.075,
+   "zoom": [
+    1.1,
+    1.1
+   ],
+   "panx": [
+    0.5,
+    -0.5
+   ],
+   "pany": [
+    0,
+    0
+   ],
+   "line": "s05"
+  },
+  {
+   "img": "/tmp/claude-0/-home-user-reel-render/1c351688-5f1b-5ab6-a8d0-88baea79b591/scratchpad/gen/shots/s06_s202.png",
+   "start": 20.075,
+   "end": 24.145,
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "panx": [
+    0,
+    0
+   ],
+   "pany": [
+    0,
+    -0.15
+   ],
+   "line": "s06"
+  },
+  {
+   "img": "/tmp/claude-0/-home-user-reel-render/1c351688-5f1b-5ab6-a8d0-88baea79b591/scratchpad/gen/shots/s07_s202.png",
+   "start": 24.145,
+   "end": 26.49,
+   "zoom": [
+    1.12,
+    1.02
+   ],
+   "panx": [
+    -0.3,
+    0.3
+   ],
+   "pany": [
+    0,
+    0
+   ],
+   "line": "s07"
+  },
+  {
+   "img": "/tmp/claude-0/-home-user-reel-render/1c351688-5f1b-5ab6-a8d0-88baea79b591/scratchpad/gen/shots/s08_s101.png",
+   "start": 26.49,
+   "end": 30.035,
+   "zoom": [
+    1.02,
+    1.12
+   ],
+   "panx": [
+    0.25,
+    -0.1
+   ],
+   "pany": [
+    0.1,
+    0
+   ],
+   "line": "s08"
+  },
+  {
+   "img": "/tmp/claude-0/-home-user-reel-render/1c351688-5f1b-5ab6-a8d0-88baea79b591/scratchpad/gen/shots/s09_s202.png",
+   "start": 30.035,
+   "end": 34.055,
+   "zoom": [
+    1.08,
+    1.08
+   ],
+   "panx": [
+    -0.5,
+    0.5
+   ],
+   "pany": [
+    0,
+    0
+   ],
+   "line": "s09"
+  },
+  {
+   "img": "/tmp/claude-0/-home-user-reel-render/1c351688-5f1b-5ab6-a8d0-88baea79b591/scratchpad/gen/shots/s10_s101.png",
+   "start": 34.055,
+   "end": 37.2,
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "panx": [
+    0,
+    0
+   ],
+   "pany": [
+    0.25,
+    -0.2
+   ],
+   "line": "s10"
+  },
+  {
+   "img": "/tmp/claude-0/-home-user-reel-render/1c351688-5f1b-5ab6-a8d0-88baea79b591/scratchpad/gen/shots/s11_s101.png",
+   "start": 37.2,
+   "end": 40.32,
+   "zoom": [
+    1.1,
+    1.1
+   ],
+   "panx": [
+    0.5,
+    -0.5
+   ],
+   "pany": [
+    0,
+    0
+   ],
+   "line": "s11"
+  },
+  {
+   "img": "/tmp/claude-0/-home-user-reel-render/1c351688-5f1b-5ab6-a8d0-88baea79b591/scratchpad/gen/shots/s12_s101.png",
+   "start": 40.32,
+   "end": 42.815,
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "panx": [
+    0,
+    0
+   ],
+   "pany": [
+    0,
+    -0.15
+   ],
+   "line": "s12"
+  },
+  {
+   "img": "/tmp/claude-0/-home-user-reel-render/1c351688-5f1b-5ab6-a8d0-88baea79b591/scratchpad/gen/shots/s13_s202.png",
+   "start": 42.815,
+   "end": 46.735,
+   "zoom": [
+    1.12,
+    1.02
+   ],
+   "panx": [
+    -0.3,
+    0.3
+   ],
+   "pany": [
+    0,
+    0
+   ],
+   "line": "s13"
+  },
+  {
+   "img": "/tmp/claude-0/-home-user-reel-render/1c351688-5f1b-5ab6-a8d0-88baea79b591/scratchpad/gen/shots/s14_s101.png",
+   "start": 46.735,
+   "end": 49.83,
+   "zoom": [
+    1.02,
+    1.12
+   ],
+   "panx": [
+    0.25,
+    -0.1
+   ],
+   "pany": [
+    0.1,
+    0
+   ],
+   "line": "s14"
+  },
+  {
+   "img": "/tmp/claude-0/-home-user-reel-render/1c351688-5f1b-5ab6-a8d0-88baea79b591/scratchpad/gen/shots/s15_s101.png",
+   "start": 49.83,
+   "end": 53.125,
+   "zoom": [
+    1.08,
+    1.08
+   ],
+   "panx": [
+    -0.5,
+    0.5
+   ],
+   "pany": [
+    0,
+    0
+   ],
+   "line": "s15"
+  },
+  {
+   "img": "/tmp/claude-0/-home-user-reel-render/1c351688-5f1b-5ab6-a8d0-88baea79b591/scratchpad/gen/shots/s16_s202.png",
+   "start": 53.125,
+   "end": 55.92,
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "panx": [
+    0,
+    0
+   ],
+   "pany": [
+    0.25,
+    -0.2
+   ],
+   "line": "s16"
+  },
+  {
+   "img": "/tmp/claude-0/-home-user-reel-render/1c351688-5f1b-5ab6-a8d0-88baea79b591/scratchpad/gen/shots/s17_s101.png",
+   "start": 55.92,
+   "end": 57.515,
+   "zoom": [
+    1.1,
+    1.1
+   ],
+   "panx": [
+    0.5,
+    -0.5
+   ],
+   "pany": [
+    0,
+    0
+   ],
+   "line": "s17"
+  },
+  {
+   "img": "/tmp/claude-0/-home-user-reel-render/1c351688-5f1b-5ab6-a8d0-88baea79b591/scratchpad/gen/shots/s18_s101.png",
+   "start": 57.515,
+   "end": 60.285,
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "panx": [
+    0,
+    0
+   ],
+   "pany": [
+    0,
+    -0.15
+   ],
+   "line": "s18"
+  },
+  {
+   "img": "/tmp/claude-0/-home-user-reel-render/1c351688-5f1b-5ab6-a8d0-88baea79b591/scratchpad/gen/shots/s19_s101.png",
+   "start": 60.285,
+   "end": 62.483,
+   "zoom": [
+    1.12,
+    1.02
+   ],
+   "panx": [
+    -0.3,
+    0.3
+   ],
+   "pany": [
+    0,
+    0
+   ],
+   "line": "s19"
+  },
+  {
+   "img": "/tmp/claude-0/-home-user-reel-render/1c351688-5f1b-5ab6-a8d0-88baea79b591/scratchpad/gen/shots/s19_s202.png",
+   "start": 62.483,
+   "end": 64.68,
+   "zoom": [
+    1.02,
+    1.12
+   ],
+   "panx": [
+    0.25,
+    -0.1
+   ],
+   "pany": [
+    0.1,
+    0
+   ],
+   "line": "s19"
+  },
+  {
+   "img": "/tmp/claude-0/-home-user-reel-render/1c351688-5f1b-5ab6-a8d0-88baea79b591/scratchpad/gen/shots/s20_s202.png",
+   "start": 64.68,
+   "end": 69.0,
+   "zoom": [
+    1.08,
+    1.08
+   ],
+   "panx": [
+    -0.5,
+    0.5
+   ],
+   "pany": [
+    0,
+    0
+   ],
+   "line": "s20"
+  },
+  {
+   "img": "/tmp/claude-0/-home-user-reel-render/1c351688-5f1b-5ab6-a8d0-88baea79b591/scratchpad/gen/shots/s21_s101.png",
+   "start": 69.0,
+   "end": 72.07,
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "panx": [
+    0,
+    0
+   ],
+   "pany": [
+    0.25,
+    -0.2
+   ],
+   "line": "s21"
+  },
+  {
+   "img": "/tmp/claude-0/-home-user-reel-render/1c351688-5f1b-5ab6-a8d0-88baea79b591/scratchpad/gen/shots/s22_s101.png",
+   "start": 72.07,
+   "end": 75.79,
+   "zoom": [
+    1.1,
+    1.1
+   ],
+   "panx": [
+    0.5,
+    -0.5
+   ],
+   "pany": [
+    0,
+    0
+   ],
+   "line": "s22"
+  },
+  {
+   "img": "/tmp/claude-0/-home-user-reel-render/1c351688-5f1b-5ab6-a8d0-88baea79b591/scratchpad/gen/shots/s23_s202.png",
+   "start": 75.79,
+   "end": 79.565,
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "panx": [
+    0,
+    0
+   ],
+   "pany": [
+    0,
+    -0.15
+   ],
+   "line": "s23"
+  }
+ ]
+}
