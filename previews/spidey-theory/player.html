@@ -10,8 +10,8 @@ import { RenderPass } from 'three/addons/postprocessing/RenderPass.js';
 import { GTAOPass } from 'three/addons/postprocessing/GTAOPass.js';
 import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
 import { SHOTS, REG, U } from './engine/shots.js';
-const W = 1920, H = 1080;
-const q = new URLSearchParams(location.search), thumb = q.has('thumb');
+const q = new URLSearchParams(location.search), thumb = q.has('thumb'), V = q.has('vertical');   // V: 9:16 TikTok/Shorts cut (1080x1920)
+const W = V ? 1080 : 1920, H = V ? 1920 : 1080;
 const OW = thumb ? 1280 : W, OH = thumb ? 720 : H;
 const out = document.getElementById('out'); out.width = OW; out.height = OH; const ctx = out.getContext('2d');
 window.ERRORS = [];
@@ -64,6 +64,10 @@ try {
     // camera
     let cp; if (sh.camFn) cp = sh.camFn(k); else { const e = sm(k); cp = { p: sh.cam.p.map((x, j) => x + (sh.cam.p2[j] - x) * e), l: sh.cam.l.map((x, j) => x + (sh.cam.l2[j] - x) * e), fov: sh.cam.fov }; }
     camera.position.set(...cp.p); camera.lookAt(...cp.l); camera.fov = cp.fov; camera.updateProjectionMatrix();
+    if (V) { const subj = (sh.cast || []).find(a => !a.swing); const VF = { s02: 0.6, s04xa: 0.5, s08c: 0.8 }; const f = VF[S0.id] ?? 1;
+      if (subj) { const lx = cp.l[0] + (subj.x - cp.l[0]) * f, lz = cp.l[2] + (subj.z - cp.l[2]) * f; camera.lookAt(lx, cp.l[1], lz); }
+      const swg = (sh.cast || []).find(a => a.swing); if (swg) { const w = swg.swing, th = w.th0 + w.w * t, k2 = swg.scale || 1, ox = w.a[0] + Math.sin(th) * w.L, oy = w.a[1] - Math.cos(th) * w.L; camera.lookAt(ox + Math.sin(th) * 1.0 * k2, oy - Math.cos(th) * 1.0 * k2, w.a[2]); camera.fov = cp.fov * 1.15; }
+      if (subj && subj.reg === 'full') camera.fov = cp.fov * 1.12; camera.updateProjectionMatrix(); }
     // puppets
     const shown = []; for (const c of cards.values()) if (c.group.parent) c.group.parent.remove(c.group);
     for (const a of sh.cast || []) { const c = getCard(a); const st = a.st(t); c.draw(st); c.group.position.set(a.x, a.y || 0, a.z); c.group.rotation.set(0, Math.atan2(camera.position.x - a.x, camera.position.z - a.z), 0);
@@ -85,13 +89,13 @@ try {
   function project(v) { const p = new THREE.Vector3(...v).project(camera); return [(p.x + 1) / 2 * OW, (1 - p.y) / 2 * OH]; }
   // v2 label (OURS): heavy lowercase Lilita, dark-brown on a cream rounded tag with a red rivet, tilted; a hand-drawn tapered curved arrow
   function drawLabel(L, t, shown) {
-    const kk = Math.max(0, Math.min(1, (t - L.from) / 0.3)); if (kk <= 0) return; const sc = OW / 1920, size = (L.size || 112) * sc;
+    const kk = Math.max(0, Math.min(1, (t - L.from) / 0.3)); if (kk <= 0 || window.__noLabel) return; const sc = Math.min(OW, OH) / 1080, size = (L.size || 112) * sc;
     let target;
     if (L.world) target = project(L.world); else { const [pref, pt] = ANCH[L.at]; const s = shown.find(o => o.a.key.startsWith(pref)); if (!s) return; const st = s.a.st(t); const tall = s.a.spec.tall || 1; target = project([s.a.x + pt[0] * U * tall * (st.flip ? -1 : 1), -pt[1] * U, s.a.z]); }
     const bounce = 1 + 2.4 * Math.pow(kk - 1, 3) + 1.4 * Math.pow(kk - 1, 2);
     ctx.save(); ctx.font = `${size}px Lilita`; const tw = ctx.measureText(L.text).width;
     const dir = L.side === 'left' ? -1 : 1; let tx = target[0] + dir * (330 * sc + tw / 2), ty = target[1] - 300 * sc;
-    const PW = tw + size * 1.15; tx = Math.max(PW / 2 + 60 * sc, Math.min(OW - PW / 2 - 60 * sc, tx)); ty = Math.max(120 * sc, Math.min(OH - 120 * sc, ty));   // clamp the whole tag (not just the text) inside the frame
+    const PW = tw + size * 1.15; tx = Math.max(PW / 2 + 60 * sc, Math.min((V ? OW * 0.85 : OW) - PW / 2 - 60 * sc, tx)); ty = Math.max(120 * sc, Math.min(OH - 120 * sc, ty));   // clamp the whole tag (not just the text) inside the frame
     let ax0 = Math.max(tx - tw / 2, Math.min(tx + tw / 2, target[0] + dir * 120 * sc)), ay0 = ty + size * 0.66, ax1 = 0, ay1 = 0; { const vx = ax0 - target[0], vy = ay0 - target[1], vl = Math.hypot(vx, vy) || 1, off = (L.world ? 40 : 115) * sc; ax1 = target[0] + vx / vl * off; ay1 = target[1] + vy / vl * off; }   // stop short of the face, toward the tag
     const mx = ax0 + (ax1 - ax0) * 0.15 - dir * 20 * sc, my = ay1 + (ay0 - ay1) * 0.1 + 30 * sc; const ak = Math.max(0, Math.min(1, (t - L.from - 0.12) / 0.3));
     if (ak > 0) { const N = 40, pts = []; for (let i = 0; i <= N * ak; i++) { const u = i / N; pts.push([(1 - u) * (1 - u) * ax0 + 2 * (1 - u) * u * mx + u * u * ax1, (1 - u) * (1 - u) * ay0 + 2 * (1 - u) * u * my + u * u * ay1, u]); }
@@ -119,6 +123,28 @@ try {
     drawLabel({ text: 'remembers?', world: [0.5, 1.6, 0], side: 'left', from: 0, size: 150 }, 5, [{ a, c }]);
   };
   window.renderFrame = (f) => { if (thumb) { (window.THUMB || (() => {}))(); return; } frame(f / FPS); };
+  if (V) {   // vertical cut: vertical time -> source time (build/vertical.json), hook text, word-by-word captions, seamless loop tail
+    const VT = await (await fetch('build/vertical.json')).json(); window.TOTAL_FRAMES = Math.round(VT.total * FPS); window.OUT = [OW, OH];
+    const HOOK = 'Ned NEVER forgot Spider-Man?! 🕷️', HOOK_T = 2.5;
+    function hook(tv) { if (tv >= HOOK_T + 0.25) return; const k = Math.min(1, tv / 0.25), out = Math.max(0, Math.min(1, (HOOK_T + 0.25 - tv) / 0.25)), b = 1 + 2.4 * Math.pow(k - 1, 3) + 1.4 * Math.pow(k - 1, 2);
+      ctx.save(); ctx.globalAlpha = out; ctx.translate(OW * 0.46, OH * 0.17); ctx.rotate(-0.03); ctx.scale(b, b); ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+      const lines = ['Ned NEVER forgot', 'Spider-Man?! 🕷️']; ctx.font = '118px Lilita, "Noto Color Emoji"'; const w = Math.max(...lines.map(l => ctx.measureText(l).width)) + 90, h = 2 * 132 + 70;
+      ctx.shadowColor = 'rgba(20,8,4,.55)'; ctx.shadowBlur = 26; ctx.shadowOffsetY = 10; ctx.fillStyle = '#fbf0d8'; ctx.beginPath(); ctx.roundRect(-w / 2, -h / 2, w, h, 44); ctx.fill(); ctx.shadowColor = 'transparent';
+      ctx.fillStyle = '#e8d6b0'; ctx.beginPath(); ctx.roundRect(-w / 2, h / 2 - 34, w, 34, [0, 0, 44, 44]); ctx.fill(); ctx.fillStyle = '#c8322e'; ctx.beginPath(); ctx.arc(-w / 2 + 44, -h / 2 + 44, 13, 0, 7); ctx.fill();
+      lines.forEach((l, i) => { const y = (i - 0.5) * 132 - 12; ctx.lineWidth = 12; ctx.strokeStyle = '#3a1a12'; ctx.lineJoin = 'round'; if (i === 0) { ctx.fillStyle = '#3a1a12'; ctx.fillText(l, 0, y); } else { ctx.fillStyle = '#d22a36'; ctx.fillText(l, 0, y); } });
+      ctx.restore(); }
+    // captions: chunks of <= 3 words (break after punctuation); words pop in as spoken; bold yellow, dark outline; clear of the bottom 20% and right 15%
+    const chunks = []; { let cur = []; for (const w of VT.words) { cur.push(w); if (cur.length === 3 || /[.,?!;:]$/.test(w.w) || (VT.words[VT.words.indexOf(w) + 1]?.s - w.e > 0.35)) { chunks.push(cur); cur = []; } } if (cur.length) chunks.push(cur); }
+    function captions(tv) { const c = chunks.find((c, i) => tv >= c[0].s - 0.05 && tv < (chunks[i + 1] ? Math.min(chunks[i + 1][0].s - 0.05, c.at(-1).e + 0.6) : c.at(-1).e + 0.6)); if (!c) return;
+      ctx.save(); ctx.font = '96px Lilita'; ctx.textBaseline = 'middle'; ctx.lineJoin = 'round'; const shown = c.filter(w => tv >= w.s - 0.04); const words = shown.map(w => w.w.toUpperCase());
+      const full = c.map(w => w.w.toUpperCase()).join(' '), maxW = OW * 0.8; let size = 96; while (ctx.measureText(full).width > maxW && size > 60) { size -= 4; ctx.font = `${size}px Lilita`; }
+      const fw = ctx.measureText(full).width, x0 = OW * 0.43 - fw / 2, y = OH * 0.70; let x = x0;
+      c.forEach((w, i) => { const txt = w.w.toUpperCase() + (i < c.length - 1 ? ' ' : ''), ww = ctx.measureText(txt).width; if (tv >= w.s - 0.04) { const k = Math.min(1, (tv - w.s + 0.04) / 0.12), sc = 0.8 + 0.2 * (1 + 2.4 * Math.pow(k - 1, 3) + 1.4 * Math.pow(k - 1, 2));
+        ctx.save(); const cw = ctx.measureText(w.w.toUpperCase()).width; ctx.translate(x + cw / 2, y); ctx.scale(sc, sc); ctx.lineWidth = size * 0.2; ctx.strokeStyle = '#1a0c08'; ctx.textAlign = 'center'; ctx.strokeText(w.w.toUpperCase(), 0, 0); ctx.fillStyle = '#ffd21e'; ctx.fillText(w.w.toUpperCase(), 0, 0); ctx.restore(); } x += ww; });
+      ctx.restore(); }
+    window.renderFrame = (f) => { const tv = f / FPS; const sg = VT.segments.findLast(s => tv >= s.v - 1e-6) || VT.segments[0]; const src = sg.hold ? VT.segments[0].src : sg.src + (tv - sg.v);
+      window.__noLabel = tv < HOOK_T + 0.25; frame(Math.min(src, TL.total - 1e-3)); hook(tv); captions(tv); };
+  }
   if (q.has('set')) {   // Episode 1 set preview: ?set=peterRoom&cam=x,y,z,tx,ty,tz,fov[&t=2]
     const nm = q.get('set'), mk = SETS_EP1[nm === 'void' ? 'voidStage' : nm] || SETS[nm], pv = mk(); const cam = (q.get('cam') || '0,1.6,4,0,1.3,0,40').split(',').map(Number);
     window.renderFrame = () => { pv.update(+(q.get('t') || 2)); camera.position.set(cam[0], cam[1], cam[2]); camera.lookAt(cam[3], cam[4], cam[5]); camera.fov = cam[6] || 35; camera.updateProjectionMatrix(); composerFor(pv.scene).render(); ctx.drawImage(renderer.domElement, 0, 0, OW, OH); grade(nm); };
