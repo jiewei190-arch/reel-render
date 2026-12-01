@@ -14,6 +14,8 @@ function hash(i, s = 0) { let h = Math.imul((i | 0) ^ 0x9e3779b9, 0x85ebca6b) ^ 
 const noise = (x, s = 0) => { const i = Math.floor(x), f = x - i, u = f * f * (3 - 2 * f); return lerp(hash(i, s), hash(i + 1, s), u) * 2 - 1; };
 const P = () => new Path2D();
 // flat fill (+ optional gradient) and a darker side (shape minus its offset copy; even-odd, no offscreen buffer)
+function tube(a, b, L) { const p = P(); p.moveTo(-a, 0); p.lineTo(-b, L); p.arc(0, L, b, Math.PI, 0, true); p.lineTo(a, 0); p.arc(0, 0, a, 0, Math.PI, true); p.closePath(); return p; }
+function webLimb(ctx, p, a, L, n) { ctx.save(); ctx.clip(p); ctx.lineWidth = 3; ctx.strokeStyle = 'rgba(20,8,10,.5)'; for (let k = 0; k <= n; k++) { const y = (k + 0.3) * L / n; ctx.beginPath(); ctx.moveTo(-a - 4, y - 6); ctx.quadraticCurveTo(0, y + 10, a + 4, y - 6); ctx.stroke(); } ctx.beginPath(); ctx.moveTo(-3, -a); ctx.quadraticCurveTo(4, L / 2, -2, L + a); ctx.stroke(); for (const d of [-1, 1]) { ctx.beginPath(); ctx.moveTo(d * a * 0.55, -a); ctx.quadraticCurveTo(d * a * 0.75, L / 2, d * a * 0.5, L + a); ctx.stroke(); } const sg = ctx.createLinearGradient(-a, 0, a, 0); sg.addColorStop(0, 'rgba(255,255,255,.10)'); sg.addColorStop(0.6, 'rgba(0,0,0,0)'); sg.addColorStop(1, 'rgba(0,0,0,.14)'); ctx.fillStyle = sg; ctx.fillRect(-a - 4, -a, 2 * a + 8, L + 2 * a); ctx.restore(); }
 function part(ctx, p, fill, { dark = 0.14, dx = -14, dy = -8, grad = null } = {}) {
   ctx.fillStyle = grad || fill; ctx.fill(p);
   if (dark) { ctx.save(); ctx.clip(p); const q = new Path2D(); q.rect(-1e4, -1e4, 2e4, 2e4); q.addPath(p, new DOMMatrix().translate(dx, dy)); ctx.fillStyle = `rgba(30,14,30,${dark})`; ctx.fill(q, 'evenodd'); ctx.restore(); }
@@ -81,9 +83,10 @@ export function drawPuppet(ctx, S, st) {
   const HIP = -300, SH = -590, NECK = -600;
   // legs + shoes (planted)
   for (const d of [-1, 1]) {
-    const lx = d * 50 * bw; const leg = P(); leg.roundRect(lx - 30, HIP - 10, 60, -HIP - 40, 26); part(ctx, leg, S.pants, { dark: 0.14, dx: d * -12, dy: 0 });
+    const lx = d * 50 * bw, lw = 30 * (S.legW || 1); let leg; if (S.top === 'suit') { leg = P(); leg.moveTo(lx - 40, HIP - 10); leg.lineTo(lx + 40, HIP - 10); leg.quadraticCurveTo(lx + 38, HIP + 100, lx + 27, -40); leg.lineTo(lx - 27, -40); leg.quadraticCurveTo(lx - 38, HIP + 100, lx - 40, HIP - 10); leg.closePath(); } else { leg = P(); leg.roundRect(lx - lw, HIP - 10, lw * 2, -HIP - 40, 26); } part(ctx, leg, S.pants, { dark: 0.14, dx: d * -12, dy: 0 });
+    if (S.top === 'suit') { ctx.save(); ctx.clip(leg); const rp = P(); rp.moveTo(lx - d * 36, HIP - 10); rp.lineTo(lx - d * 4, HIP - 10); rp.quadraticCurveTo(lx - d * 2, HIP + 120, lx - d * 8, -40); rp.lineTo(lx - d * 30, -40); rp.closePath(); ctx.fillStyle = S.coat; ctx.fill(rp); ctx.clip(rp); ctx.strokeStyle = 'rgba(20,8,10,.5)'; ctx.lineWidth = 3; for (let k = 0; k < 7; k++) { const y = HIP + 14 + k * 34; ctx.beginPath(); ctx.moveTo(lx - 40, y - 4); ctx.quadraticCurveTo(lx, y + 8, lx + 40, y - 4); ctx.stroke(); } ctx.restore(); }
     if (S.top === 'hoodie') { line(ctx, rgba('#f2d8a0', 0.45), 3, [[lx + d * 14, HIP], [lx + d * 16, -60]]); ctx.fillStyle = shade(S.pants, -0.15); ctx.fillRect(lx - 30, -74, 60, 14); }
-    if (S.top === 'suit') { const bt = P(); bt.roundRect(lx - 31, -170, 62, 150, [8, 8, 20, 20]); ctx.fillStyle = S.coat; ctx.fill(bt); ctx.save(); ctx.clip(bt); for (let k = 0; k < 6; k++) line(ctx, 'rgba(20,8,10,.55)', 3, [[lx - 40, -160 + k * 28], [lx + 40, -150 + k * 28]]); line(ctx, 'rgba(20,8,10,.55)', 3, [[lx, -170], [lx, -20]]); ctx.restore(); }
+    if (S.top === 'suit') { const bt = P(); bt.moveTo(lx - 27, -176); bt.quadraticCurveTo(lx, -160, lx + 27, -176); bt.lineTo(lx + 25, -20); bt.lineTo(lx - 25, -20); bt.closePath(); ctx.fillStyle = S.coat; ctx.fill(bt); webLimb(ctx, bt, 27, 0, 0); ctx.save(); ctx.clip(bt); ctx.strokeStyle = 'rgba(20,8,10,.5)'; ctx.lineWidth = 3; for (let k = 0; k < 5; k++) { const y = -150 + k * 28; ctx.beginPath(); ctx.moveTo(lx - 34, y - 4); ctx.quadraticCurveTo(lx, y + 8, lx + 34, y - 4); ctx.stroke(); } line(ctx, 'rgba(20,8,10,.5)', 3, [[lx, -176], [lx + 2, -20]]); ctx.restore(); }
     else line(ctx, FOLD, 5, [[lx - 6 * d, -150], [lx + 10 * d, -120]]);
     const sh = P(); sh.ellipse(lx + d * 18, -22, 58, 28, 0, 0, TAU); sh.rect(lx + d * 18 - 50, -26, 100, 26); part(ctx, sh, S.boots, { dark: 0.18, dx: 0, dy: -10 });
     ctx.fillStyle = rgba('#ffffff', 0.12); ctx.beginPath(); ctx.ellipse(lx + d * 18, -36, 34, 7, 0, 0, TAU); ctx.fill();
@@ -94,8 +97,8 @@ export function drawPuppet(ctx, S, st) {
   const tailSw = Math.sin(t * 0.9 + 0.6) * 10;
   if (S.coatLong) for (const d of [-1, 1]) { const ct = P(); ct.moveTo(d * 40, HIP - 40); ct.lineTo(d * 165 * bw, HIP - 30); ct.lineTo(d * 185 * bw + tailSw, -110); ct.lineTo(d * 55 + tailSw * 0.5, -120); ct.closePath(); part(ctx, ct, S.coat2, { dark: 0.1, dx: d * 10, dy: 0 }); }
   // torso: shirt/vest under coat
-  const W0 = 150 * bw, W1 = 140 * bw + (S.belly ? 40 : 0);
-  const body = P(); body.moveTo(-W0, SH + breath * 0.3); body.bezierCurveTo(-W0 - 16, SH + 120, -W1 - 6, HIP - 120, -W1, HIP + 10); body.lineTo(W1, HIP + 10); body.bezierCurveTo(W1 + 6, HIP - 120, W0 + 16, SH + 120, W0, SH + breath * 0.3); body.bezierCurveTo(60, SH - 20, -60, SH - 20, -W0, SH + breath * 0.3); body.closePath();
+  const W0 = 150 * bw, W1 = 140 * bw * (S.waist || 1) + (S.belly === true ? 40 : (S.belly || 0));
+  const bb = typeof S.belly === 'number' ? S.belly * 0.7 + breath : 6; const body = P(); body.moveTo(-W0, SH + breath * 0.3); body.bezierCurveTo(-W0 - 16, SH + 120, -W1 - bb, HIP - 120, -W1 + (bb > 6 ? 16 : 0), HIP + 10); body.lineTo(W1 - (bb > 6 ? 16 : 0), HIP + 10); body.bezierCurveTo(W1 + bb, HIP - 120, W0 + 16, SH + 120, W0, SH + breath * 0.3); body.bezierCurveTo(60, SH - 20, -60, SH - 20, -W0, SH + breath * 0.3); body.closePath();
   const g = ctx.createLinearGradient(0, SH, 0, HIP); g.addColorStop(0, shade(S.coat, 0.08)); g.addColorStop(1, S.coat2);
   part(ctx, body, S.coat, { grad: g, dark: 0.16, dx: -22, dy: -4 });
   if (S.top === 'suit') suitFront(ctx, S, SH, HIP, W0, W1, body, !!st.back);
@@ -124,13 +127,13 @@ export function drawPuppet(ctx, S, st) {
   // arms (shoulder → elbow → wrist), sleeves in coat colour with a cuff
   for (const [j, d] of [[0, -1], [1, 1]]) {
     ctx.save(); ctx.translate(d * (W0 - 10), SH + 26 + breath * 0.3); ctx.scale(d, 1); ctx.rotate(-pose.ua[j]);
-    const ua = P(); ua.roundRect(-27, -14, 54, 168, 26); part(ctx, ua, S.coat, { dark: 0.16, dx: 12, dy: 0 });
-    if (S.top === 'suit') { ctx.save(); ctx.clip(ua); for (let k = 0; k < 6; k++) line(ctx, 'rgba(20,8,10,.5)', 3, [[-30, k * 30], [30, k * 30 + 8]]); line(ctx, 'rgba(20,8,10,.5)', 3, [[0, -14], [0, 160]]); ctx.restore(); } else line(ctx, FOLD, 4, [[-6, 120], [12, 138]]);
+    const aw = S.armW || 1, ua = tube(31 * aw, 25 * aw, 150); part(ctx, ua, S.coat, { dark: 0.16, dx: 12, dy: 0 });
+    if (S.top === 'suit') webLimb(ctx, ua, 31, 150, 5); else line(ctx, FOLD, 4, [[-6, 120], [12, 138]]);
     ctx.translate(0, 148); ctx.rotate(-pose.fa[j]);
-    const fa = P(); fa.roundRect(-25, -12, 50, 146, 24); part(ctx, fa, shade(S.coat, -0.04), { dark: 0.16, dx: 10, dy: 0 });
-    if (S.top === 'suit') { ctx.save(); ctx.clip(fa); for (let k = 0; k < 5; k++) line(ctx, 'rgba(20,8,10,.5)', 3, [[-30, k * 30], [30, k * 30 + 8]]); line(ctx, 'rgba(20,8,10,.5)', 3, [[0, -12], [0, 140]]); ctx.restore(); }
-    else { ctx.fillStyle = S.top === 'hoodie' ? shade(S.coat, -0.18) : S.trim; ctx.beginPath(); ctx.roundRect(-30, 108, 60, 24, 8); ctx.fill(); }
-    ctx.translate(0, 150); hand(ctx, S.skin, pose.h[j]); ctx.restore();
+    const fa = tube(26 * aw, 19 * aw, 138); part(ctx, fa, shade(S.coat, -0.04), { dark: 0.16, dx: 10, dy: 0 });
+    if (S.top === 'suit') webLimb(ctx, fa, 26, 138, 5);
+    else { ctx.fillStyle = S.top === 'hoodie' ? shade(S.coat, -0.18) : S.trim; ctx.beginPath(); ctx.roundRect(-30 * aw, 116, 60 * aw, 24, 8); ctx.fill(); }
+    ctx.translate(0, 146); if (S.handS) ctx.scale(S.handS, S.handS); hand(ctx, S.skin, pose.h[j]); ctx.restore();
   }
   if (S.headset && !st.back) { ctx.strokeStyle = '#2a2a32'; ctx.lineWidth = 14; ctx.beginPath(); ctx.arc(0, NECK + 30, 86, Math.PI * 0.05, Math.PI * 0.95); ctx.stroke(); for (const d of [-1, 1]) { ctx.fillStyle = '#2a2a32'; ctx.beginPath(); ctx.ellipse(d * 86, NECK + 40, 26, 34, 0, 0, TAU); ctx.fill(); ctx.fillStyle = S.headset; ctx.beginPath(); ctx.ellipse(d * 86, NECK + 40, 14, 20, 0, 0, TAU); ctx.fill(); } }
   // head (pivot at the neck; tilt ±4–6°)
@@ -143,9 +146,15 @@ function hand(ctx, skin, kind) {
   const dk = shade(skin, -0.28);
   const fingers = (n, len, spread) => { for (let i = 0; i < n; i++) { const f = P(); const a = (i - (n - 1) / 2) * spread; ctx.save(); ctx.rotate(a); f.roundRect(-9, 10, 18, len, 9); part(ctx, f, skin, { dark: 0.12, dx: 4, dy: 0 }); ctx.restore(); } };
   if (kind === 'open') { fingers(4, 52, 0.2); const p = P(); p.ellipse(0, 12, 30, 32, 0, 0, TAU); part(ctx, p, skin, { dark: 0.12, dx: 6, dy: -6 }); const th = P(); th.roundRect(18, -10, 40, 17, 9); part(ctx, th, skin, { dark: 0.1 }); }
-  else if (kind === 'point') { const p = P(); p.ellipse(0, 8, 30, 30, 0, 0, TAU); p.roundRect(-9, 14, 18, 66, 9); part(ctx, p, skin, { dark: 0.12, dx: 6, dy: -6 }); for (let i = 0; i < 2; i++) line(ctx, dk, 3, [[-22 + i * 12, 28], [-20 + i * 12, 34]]); const th = P(); th.roundRect(16, -2, 30, 15, 8); part(ctx, th, skin, { dark: 0 }); }
+  else if (kind === 'point') {   // clear index point: index on the thumb side, 3 curled fingers as knuckles, thumb wrapped over them
+    const p = P(); p.ellipse(0, 6, 31, 31, 0, 0, TAU); part(ctx, p, skin, { dark: 0.12, dx: 6, dy: -6 });
+    const ix = P(); ix.roundRect(4, 4, 22, 80, 11); part(ctx, ix, skin, { dark: 0.12, dx: 4, dy: 0 });
+    line(ctx, dk, 3, [[10, 50], [21, 50]]);
+    for (let i = 0; i < 3; i++) { const k = P(); k.ellipse(-22 + i * 11, 32 - i * 2, 13, 15, 0, 0, TAU); part(ctx, k, shade(skin, -0.04 * i), { dark: 0.15, dx: 3, dy: 0 }); }
+    line(ctx, dk, 3, [[-26, 36], [-24, 41]]); line(ctx, dk, 3, [[-16, 34], [-14, 39]]);
+    const th = P(); th.roundRect(-24, 12, 40, 16, 8); part(ctx, th, shade(skin, 0.05), { dark: 0 }); line(ctx, dk, 2.5, [[-22, 28], [12, 28]]); }
   else if (kind === 'ok') { const p = P(); p.ellipse(0, 10, 30, 32, 0, 0, TAU); part(ctx, p, skin, { dark: 0.12 }); fingers(3, 42, 0.18); ctx.strokeStyle = skin; ctx.lineWidth = 15; ctx.beginPath(); ctx.arc(26, 24, 16, 0, TAU); ctx.stroke(); ctx.strokeStyle = dk; ctx.lineWidth = 3; ctx.beginPath(); ctx.arc(26, 24, 8, 0, TAU); ctx.stroke(); }
-  else if (kind === 'fist') { const p = P(); p.roundRect(-30, -24, 60, 60, 22); part(ctx, p, skin, { dark: 0.14, dx: 6, dy: -6 }); for (let i = 0; i < 3; i++) line(ctx, dk, 3, [[-14 + i * 14, 14], [-14 + i * 14, 32]]); }
+  else if (kind === 'fist') { const p = P(); p.ellipse(0, 8, 33, 34, 0, 0, TAU); part(ctx, p, skin, { dark: 0.14, dx: 6, dy: -6 }); for (let i = 0; i < 3; i++) line(ctx, dk, 3, [[-14 + i * 14, 22], [-13 + i * 14, 38]]); const th = P(); th.roundRect(-26, 2, 44, 17, 8.5); part(ctx, th, shade(skin, 0.06), { dark: 0 }); ctx.strokeStyle = dk; ctx.lineWidth = 3; ctx.stroke(th); }
   else { const p = P(); p.roundRect(-26, -6, 52, 70, 24); part(ctx, p, skin, { dark: 0.14, dx: 6, dy: -6 }); for (let i = 0; i < 3; i++) line(ctx, dk, 3, [[-12 + i * 12, 40], [-12 + i * 12, 60]]); const th = P(); th.roundRect(16, 0, 18, 34, 9); part(ctx, th, skin, { dark: 0.1 }); }   // relaxed side mitten
 }
 
@@ -162,13 +171,16 @@ function head(ctx, S, st, t) {
   else if (S.hat !== 'cap' && S.hair) { const hb = P(); hb.ellipse(T(-4), -6, 138, 150, 0, 0, TAU); part(ctx, hb, S.hair, { dark: 0 }); }
   for (const d of [-1, 1]) { const e = P(); e.ellipse(d * 126 + T(-12), 10, 20, 30, 0, 0, TAU); part(ctx, e, shade(S.skin, -0.06), { dark: 0.2, dx: d * 6, dy: 0 }); ctx.strokeStyle = shade(S.skin, -0.3); ctx.lineWidth = 4; ctx.beginPath(); ctx.arc(d * 128 + T(-12), 12, 10, d < 0 ? -1.2 : Math.PI - 1.9, d < 0 ? 1.9 : Math.PI + 1.2); ctx.stroke(); }
   ctx.fillStyle = rgba('#3a1a14', 0.22); ctx.beginPath(); ctx.ellipse(T(6), 150, 70, 14, 0, 0, TAU); ctx.fill();
-  const hd = P(); hd.moveTo(T(4), -150); hd.bezierCurveTo(96 + T(4), -150, 132 + T(4), -86, 130 + T(4), 0); hd.bezierCurveTo(128 + T(4), 96, 86 + T(6), 150, T(8), 150); hd.bezierCurveTo(-86 + T(6), 150, -128 + T(4), 96, -130 + T(4), 0); hd.bezierCurveTo(-132 + T(4), -86, -96 + T(4), -150, T(4), -150); hd.closePath();
+  const hd = P(); if (S.round) { hd.moveTo(T(4), -150); hd.bezierCurveTo(100 + T(4), -150, 140 + T(4), -80, 142 + T(4), 10); hd.bezierCurveTo(144 + T(4), 112, 96 + T(6), 158, T(8), 158); hd.bezierCurveTo(-96 + T(6), 158, -144 + T(4), 112, -142 + T(4), 10); hd.bezierCurveTo(-140 + T(4), -80, -100 + T(4), -150, T(4), -150); }
+  else { hd.moveTo(T(4), -150); hd.bezierCurveTo(96 + T(4), -150, 132 + T(4), -86, 130 + T(4), 0); hd.bezierCurveTo(128 + T(4), 96, 86 + T(6), 150, T(8), 150); hd.bezierCurveTo(-86 + T(6), 150, -128 + T(4), 96, -130 + T(4), 0); hd.bezierCurveTo(-132 + T(4), -86, -96 + T(4), -150, T(4), -150); } hd.closePath();
   const hg = ctx.createLinearGradient(0, -150, 0, 150); hg.addColorStop(0, shade(S.skin, 0.07)); hg.addColorStop(1, shade(S.skin, -0.06)); part(ctx, hd, S.skin, { grad: hg, dark: 0.12, dx: -18 + T(-8), dy: -8 });
+  if (S.round) for (const d of [-1, 1]) { ctx.fillStyle = rgba('#e0705a', 0.22); ctx.beginPath(); ctx.ellipse(d * 86 + T(18), 58, 36, 22, 0, 0, TAU); ctx.fill(); ctx.fillStyle = rgba('#ffffff', 0.1); ctx.beginPath(); ctx.ellipse(d * 92 + T(14), 44, 18, 9, 0, 0, TAU); ctx.fill(); }
   if (S.beard === 'stubble') { const sb = P(); sb.moveTo(-126, 30); sb.bezierCurveTo(-118, 140, 118, 140, 126, 30); sb.bezierCurveTo(70, 96, -70, 96, -126, 30); ctx.fillStyle = rgba(S.beardC, 0.28); ctx.fill(sb); }
   // hair on top (solid shape + a second shade)
   if (S.hairStyle === 'swoop') { const h = P(); h.moveTo(-138 + T(4), 0); h.bezierCurveTo(-160, -150, -60, -200, 40 + T(6), -186); h.bezierCurveTo(130, -176, 160, -110, 140 + T(4), -30); h.bezierCurveTo(120, -110, 90, -138, 40, -146); h.bezierCurveTo(60, -158, 20, -166, -30 + T(8), -150); h.bezierCurveTo(-80, -132, -116, -90, -138 + T(4), -20); h.closePath(); part(ctx, h, S.hair, { dark: 0 }); const hh = P(); hh.moveTo(-70, -150); hh.bezierCurveTo(-20, -184, 60, -180, 110, -140); hh.bezierCurveTo(50, -160, -10, -160, -70, -150); ctx.fillStyle = S.hairHi; ctx.fill(hh); }
   else if (S.hairStyle === 'curly') { const c = []; for (let i = 0; i < 15; i++) { const a = Math.PI * (1.05 + i / 14 * 0.9); c.push([Math.cos(a) * 150, Math.sin(a) * 150 - 30]); } for (const [x, y] of c) { ctx.fillStyle = S.hair; ctx.beginPath(); ctx.arc(x + T(4), y, 46, 0, TAU); ctx.fill(); } for (const d of [-1, 1]) for (let i = 0; i < 4; i++) { ctx.fillStyle = i % 2 ? S.hairHi : S.hair; ctx.beginPath(); ctx.arc(d * 150 + T(2), -10 + i * 52, 44, 0, TAU); ctx.fill(); } ctx.fillStyle = S.hairHi; ctx.beginPath(); ctx.arc(-40, -170, 24, 0, TAU); ctx.arc(50, -176, 20, 0, TAU); ctx.fill(); }
-  else if (S.hairStyle === 'buzz') { const h = P(); h.moveTo(-134 + T(4), -80); h.bezierCurveTo(-140, -196, 140, -196, 134 + T(4), -80); h.bezierCurveTo(100, -165, -100, -165, -134 + T(4), -80); h.closePath(); part(ctx, h, S.hair, { dark: 0 }); }
+  else if (S.hairStyle === 'buzz') { const h = P(); h.moveTo(-138 + T(4), -70); h.bezierCurveTo(-146, -200, 146, -200, 138 + T(4), -70); h.bezierCurveTo(120, -124, 70, -142, 20 + T(6), -140); h.bezierCurveTo(-60, -138, -110, -130, -138 + T(4), -70); h.closePath(); part(ctx, h, S.hair, { dark: 0 });
+    ctx.save(); ctx.clip(h); ctx.fillStyle = S.hairHi; for (let i = 0; i < 46; i++) { const a = Math.PI * (1.08 + 0.84 * hash(i, 9)), r = 110 + 50 * hash(i, 10); ctx.beginPath(); ctx.ellipse(Math.cos(a) * r + T(4), Math.sin(a) * r * 0.9 - 40, 7, 3.5, a + 1.4, 0, TAU); ctx.fill(); } ctx.fillStyle = rgba('#ffffff', 0.08); ctx.beginPath(); ctx.ellipse(-30, -165, 70, 14, -0.1, 0, TAU); ctx.fill(); ctx.restore(); }
   else if (S.hat === 'none' && S.hair) { const h = P(); h.moveTo(-134 + T(4), -10); h.bezierCurveTo(-150, -190, 150, -190, 134 + T(4), -10); h.bezierCurveTo(110, -100, 40, -120, T(10), -112); h.bezierCurveTo(-40, -96, -100, -110, -134 + T(4), -10); h.closePath(); part(ctx, h, S.hair, { dark: 0 }); const hh = P(); hh.moveTo(-60, -150); hh.bezierCurveTo(-20, -170, 50, -168, 90, -140); hh.bezierCurveTo(40, -150, -10, -146, -60, -150); ctx.fillStyle = S.hairHi; ctx.fill(hh); }
   // BIG eyes, close together (they nearly touch), small iris with a glint
   const look = st.look || [0, 0], bl = clamp(st.blink || 0), lidK = clamp(st.lid || 0);
@@ -203,7 +215,7 @@ function head(ctx, S, st, t) {
     if (S.beard === 'full') for (let i = 0; i < 2; i++) { const bx = (i ? 1 : -1) * 34 + T(6) + bs * 1.4, by = 270; for (let j = 0; j < 3; j++) { ctx.fillStyle = j % 2 ? S.beardHi : S.beardC; ctx.beginPath(); ctx.ellipse(bx + bs * j * 0.3, by + j * 22, 12, 13, 0, 0, TAU); ctx.fill(); }
       ctx.fillStyle = '#e04038'; ctx.save(); ctx.translate(bx + bs * 1.2, by + 78); ctx.rotate(Math.sin(t * 2 + i) * 0.15); ctx.beginPath(); ctx.moveTo(0, 0); ctx.lineTo(-18, -10); ctx.lineTo(-18, 10); ctx.closePath(); ctx.moveTo(0, 0); ctx.lineTo(18, -10); ctx.lineTo(18, 10); ctx.closePath(); ctx.fill(); ctx.restore(); }
   }
-  mouth(ctx, st.mouth || 'flat', T(22), 92, S.beard === 'full' || S.beard === 'short');
+  mouth(ctx, (S.grinDefault && !st.mouth) ? 'grin' : (st.mouth || 'flat'), T(22), 92, S.beard === 'full' || S.beard === 'short');
   if (S.beard === 'full' || S.beard === 'short') for (const d of [-1, 1]) { const m = P(); m.moveTo(T(24), 58); m.bezierCurveTo(d * 36 + T(24), 44, d * 84 + T(20), 50, d * 102 + T(18), 80); m.bezierCurveTo(d * 84 + T(18), 86, d * 44 + T(22), 74, T(24), 76); m.closePath(); ctx.fillStyle = S.beardHi; ctx.fill(m); }
   // small button nose (ours)
   const n = P(); n.ellipse(T(28), 30, 17, 13, 0, 0, TAU); part(ctx, n, shade(S.skin, -0.05), { dark: 0.22, dx: -5, dy: -5 }); ctx.fillStyle = rgba('#ffffff', 0.35); ctx.beginPath(); ctx.arc(T(28) + 5, 26, 4, 0, TAU); ctx.fill();
@@ -260,7 +272,7 @@ function hoodieFront(ctx, S, SH, HIP, W0, W1, t) {
   if (S.logo) { ctx.fillStyle = S.logo; ctx.beginPath(); ctx.arc(-70, SH + 90, 16, 0, TAU); ctx.fill(); }
 }
 CAST.peter = { tall: 0.98, broad: 0.94, top: 'hoodie', skin: '#eab48a', coat: '#c8323c', coat2: '#a02430', shirt: '#d8dce4', pants: '#3e5a86', boots: '#2a2a32', sneakers: '#c8323c', hair: '#4a2e1c', hairHi: '#6a4428', hairStyle: 'swoop', hat: 'none', beard: 'none', brows: '#3a2414', eye: '#5a3a1e', trim: '#c8323c', logo: '#f2efe6' };
-CAST.ned = { tall: 0.95, broad: 1.22, belly: true, top: 'hoodie', skin: '#c98e62', coat: '#e2a63a', coat2: '#c08424', shirt: '#3a3a48', pants: '#5a5a66', boots: '#1e1e26', sneakers: '#3f7fb8', hair: '#16141a', hairHi: '#2c2a34', hairStyle: 'buzz', hat: 'none', beard: 'none', brows: '#141218', eye: '#2a1a10', trim: '#e2a63a', glasses: '#2a2a32', headset: '#3f7fb8' };
+CAST.ned = { tall: 0.95, broad: 1.22, belly: true, top: 'hoodie', skin: '#c98e62', coat: '#e2a63a', coat2: '#c08424', shirt: '#3a3a48', pants: '#5a5a66', boots: '#1e1e26', sneakers: '#3f7fb8', hair: '#16141a', hairHi: '#34303e', hairStyle: 'buzz', hat: 'none', beard: 'none', brows: '#141218', eye: '#2a1a10', trim: '#e2a63a', glasses: '#2a2a32', headset: '#3f7fb8' };
 
 // ---------- the hero suit (flat cartoon version: red/blue, web-line grid, chest emblem) ----------
 function spider(ctx, x, y, s, c = '#141418') {
@@ -305,7 +317,7 @@ function maskHead(ctx, S, st, t, T) {
     ctx.restore();
   }
 }
-CAST.spidey = { tall: 1.0, broad: 0.96, top: 'suit', mask: true, coat: '#d22a36', coat2: '#a81e2a', suitBlue: '#2f5aa8', skin: '#d22a36', pants: '#2f5aa8', boots: '#d22a36', hair: null, hat: 'none', beard: 'none', trim: '#d22a36', brows: '#141418', eye: '#141418', shirt: '#d22a36' };
-CAST.ned = { tall: 0.93, broad: 1.3, belly: true, headW: 1.12, headH: 1.04, top: 'hoodie', skin: '#c98e62', coat: '#e2a63a', coat2: '#c08424', shirt: '#3a3a48', pants: '#5a5a66', boots: '#1e1e26', sneakers: '#3f7fb8', hair: '#16141a', hairHi: '#2c2a34', hairStyle: 'buzz', hat: 'none', beard: 'none', brows: '#141218', eye: '#2a1a10', trim: '#e2a63a' };
+CAST.spidey = { tall: 1.0, broad: 0.96, waist: 0.68, top: 'suit', mask: true, coat: '#d22a36', coat2: '#a81e2a', suitBlue: '#2f5aa8', skin: '#d22a36', pants: '#2f5aa8', boots: '#d22a36', hair: null, hat: 'none', beard: 'none', trim: '#d22a36', brows: '#141418', eye: '#141418', shirt: '#d22a36' };
+CAST.ned = { tall: 0.9, broad: 1.38, belly: 46, round: true, grinDefault: true, armW: 1.25, legW: 1.35, handS: 1.08, headW: 1.2, headH: 1.04, top: 'hoodie', skin: '#c98e62', coat: '#e2a63a', coat2: '#c08424', shirt: '#3a3a48', pants: '#5a5a66', boots: '#1e1e26', sneakers: '#3f7fb8', hair: '#16141a', hairHi: '#34303e', hairStyle: 'buzz', hat: 'none', beard: 'none', brows: '#141218', eye: '#2a1a10', trim: '#e2a63a' };
 CAST.nedDesk = { ...CAST.ned, headsetOn: '#3f7fb8' };
 CAST.mj = { tall: 0.97, broad: 0.9, top: 'hoodie', skin: '#a86e4a', coat: '#4f6a4a', coat2: '#3c5238', shirt: '#e8dcc8', pants: '#2a2a36', boots: '#2a2a32', sneakers: '#e8dcc8', hair: '#1e1612', hairHi: '#3a2a22', hairStyle: 'curly', hat: 'none', beard: 'none', brows: '#1e1612', eye: '#2a1a10', trim: '#4f6a4a' };

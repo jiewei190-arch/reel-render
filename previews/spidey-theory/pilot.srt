@@ -1,99 +1,191 @@
 1
-00:00:00,700 --> 00:00:04,014
-Peter Parker saved the multiverse. Then he asked to be forgotten.
+00:00:00,000 --> 00:00:02,300
+Peter Parker saved the multiverse.
 
 2
-00:00:04,094 --> 00:00:06,989
-Now nobody knows who he is. Not his best friend.
+00:00:03,300 --> 00:00:04,500
+Then he asked to be forgotten.
 
 3
-00:00:07,069 --> 00:00:08,155
-Not the girl he loves.
+00:00:04,940 --> 00:00:06,680
+Now nobody knows who he is.
 
 4
-00:00:08,235 --> 00:00:10,584
-So he starts over, alone, in a homemade suit.
+00:00:07,080 --> 00:00:07,920
+Not his best friend.
 
 5
-00:00:10,664 --> 00:00:16,125
-Two weeks later, he goes to reintroduce himself to MJ and Ned. Then he changes his mind.
+00:00:08,280 --> 00:00:09,260
+Not the girl he loves.
 
 6
-00:00:16,206 --> 00:00:17,143
-Case closed, right?
+00:00:09,680 --> 00:00:11,740
+So he starts over, alone,
 
 7
-00:00:17,403 --> 00:00:19,473
-But what if one person never fully forgot?
+00:00:12,120 --> 00:00:13,120
+in a homemade suit.
 
 8
-00:00:19,733 --> 00:00:21,361
-Spoilers for Brand New Day ahead.
+00:00:13,540 --> 00:00:15,560
+Two weeks later, he goes to reintroduce
 
 9
-00:00:21,441 --> 00:00:26,788
-Quick recap. In No Way Home, Peter asks Doctor Strange to make the world forget he's Spider-Man.
+00:00:15,560 --> 00:00:16,920
+himself to MJ and Ned.
 
 10
-00:00:26,868 --> 00:00:30,440
-Then Peter keeps changing the request, mid-spell. The spell breaks.
+00:00:17,420 --> 00:00:18,800
+Then he changes his mind.
 
 11
-00:00:30,700 --> 00:00:34,795
-To fix it, the final version makes everyone forget Peter Parker. Everyone.
+00:00:19,240 --> 00:00:20,220
+Case closed, right?
 
 12
-00:00:34,875 --> 00:00:36,929
-Clue number one. Ned can do magic.
+00:00:20,760 --> 00:00:23,880
+But what if one person never fully forgot?
 
 13
-00:00:37,009 --> 00:00:40,529
-With Strange's sling ring, he opens portals, trying to find Peter.
+00:00:24,400 --> 00:00:26,180
+Spoilers for Brand New Day ahead.
 
 14
-00:00:40,609 --> 00:00:43,712
-And in the comics, Ned Leeds really does end up a sorcerer.
+00:00:26,180 --> 00:00:28,540
+Quick recap. In No Way Home,
 
 15
-00:00:43,792 --> 00:00:46,149
-Clue number two. Ned is the guy in the chair.
+00:00:28,860 --> 00:00:30,760
+Peter asks Doctor Strange to make the
 
 16
-00:00:46,229 --> 00:00:49,149
-In Brand New Day, he builds an app called Spidey Tracker.
+00:00:30,760 --> 00:00:32,300
+world forget he's Spider-Man.
 
 17
-00:00:49,409 --> 00:00:52,691
-Why would a guy who forgot Spider-Man build a Spider-Man tracker?
+00:00:32,820 --> 00:00:34,520
+Then Peter keeps changing the request,
 
 18
-00:00:52,951 --> 00:00:56,965
-His actor even said Ned and MJ feel like something's kind of missing.
+00:00:34,860 --> 00:00:36,560
+mid-spell. The spell breaks.
 
 19
-00:00:57,045 --> 00:00:58,244
-Now, the counter-argument.
+00:00:37,240 --> 00:00:39,660
+To fix it, the final version makes everyone
 
 20
-00:00:58,324 --> 00:01:03,099
-In Brand New Day, Peter has to reintroduce himself to Ned, with their old handshake.
+00:00:39,660 --> 00:00:40,720
+forget Peter Parker.
 
 21
-00:01:03,179 --> 00:01:05,743
-If Ned remembered, Peter wouldn't need the handshake.
+00:00:41,140 --> 00:00:41,940
+Everyone.
 
 22
-00:01:05,823 --> 00:01:08,273
-So no. Ned didn't secretly remember Peter.
+00:00:42,020 --> 00:00:44,140
+Clue number one. Ned can do magic.
 
 23
-00:01:08,353 --> 00:01:10,376
-But he never stopped being the guy in the chair.
+00:00:44,600 --> 00:00:45,740
+With Strange's sling ring,
 
 24
-00:01:10,456 --> 00:01:13,410
-The spell erased the friendship. It couldn't erase the job.
+00:00:45,900 --> 00:00:48,080
+he opens portals, trying to find Peter.
 
 25
-00:01:13,670 --> 00:01:17,577
-And if Ned ever picks up that sling ring again... well. That's another video.
+00:00:48,380 --> 00:00:50,220
+And in the comics, Ned Leeds really
+
+26
+00:00:50,220 --> 00:00:51,300
+does end up a sorcerer.
+
+27
+00:00:51,300 --> 00:00:54,360
+Clue number two. Ned is the guy in the
+
+28
+00:00:54,360 --> 00:00:55,160
+chair.
+
+29
+00:00:55,120 --> 00:00:57,220
+In Brand New Day, he builds an app called
+
+30
+00:00:57,220 --> 00:00:58,020
+Spidey Tracker.
+
+31
+00:00:58,460 --> 00:01:00,360
+Why would a guy who forgot Spider-Man
+
+32
+00:01:00,360 --> 00:01:01,720
+build a Spider-Man tracker?
+
+33
+00:01:02,220 --> 00:01:04,500
+His actor even said Ned and MJ feel
+
+34
+00:01:04,500 --> 00:01:06,080
+like something's kind of missing.
+
+35
+00:01:06,800 --> 00:01:07,900
+Now, the counter-argument.
+
+36
+00:01:08,540 --> 00:01:10,920
+In Brand New Day, Peter has to reintroduce
+
+37
+00:01:10,920 --> 00:01:12,900
+himself to Ned, with their old handshake.
+
+38
+00:01:13,480 --> 00:01:15,540
+If Ned remembered, Peter wouldn't need
+
+39
+00:01:15,540 --> 00:01:16,340
+the handshake.
+
+40
+00:01:16,520 --> 00:01:19,320
+So no. Ned didn't secretly remember
+
+41
+00:01:19,320 --> 00:01:20,120
+Peter.
+
+42
+00:01:20,140 --> 00:01:21,960
+But he never stopped being the guy in
+
+43
+00:01:21,960 --> 00:01:22,760
+the chair.
+
+44
+00:01:22,860 --> 00:01:24,360
+The spell erased the friendship.
+
+45
+00:01:24,920 --> 00:01:26,260
+It couldn't erase the job.
+
+46
+00:01:26,860 --> 00:01:28,700
+And if Ned ever picks up that sling
+
+47
+00:01:28,700 --> 00:01:30,160
+ring again... well.
+
+48
+00:01:30,680 --> 00:01:31,900
+That's another video.

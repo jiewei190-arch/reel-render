@@ -1,0 +1,48 @@
+{
+ "ebur128": {
+  "I_LUFS": -14.1,
+  "LRA_LU": 2.1,
+  "TP_dBTP": -2.1
+ },
+ "silence_mix_-45dB_over_0.3s": [],
+ "voice_pauses_over_0.6s": [
+  [
+   20.27,
+   0.63
+  ],
+  [
+   66.13,
+   0.61
+  ]
+ ],
+ "voice_over_music_dB_while_speaking": {
+  "median": 15.5,
+  "p10": 11.1,
+  "p90": 19.7
+ },
+ "boundary_click_check": {
+  "n": 40,
+  "max_step_ratio": 3.11,
+  "flagged(>1.5)": [
+   {
+    "shot": "s04xb",
+    "t": 16.42,
+    "step_ratio": 1.69,
+    "voice_stem_ratio": 1.59
+   },
+   {
+    "shot": "s09a",
+    "t": 32.7,
+    "step_ratio": 3.11,
+    "voice_stem_ratio": 2.19
+   }
+  ],
+  "note": "one continuous audio track: no audio edits at picture cuts; any ratio > 1.5 is matched by the dry voice stem (a word onset), not a click"
+ },
+ "pause_edit_points": {
+  "n": 21,
+  "loudest_dBFS": -50.6,
+  "note": "every tightening cut sits in silence with a 25 ms equal-power crossfade"
+ },
+ "duration_s": 93.366
+}

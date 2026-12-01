@@ -1,0 +1,58 @@
+{
+ "script_words": 250,
+ "heard_words": 250,
+ "differences": [
+  [
+   "replace",
+   "leeds",
+   "leads"
+  ]
+ ],
+ "low_confidence": [
+  [
+   "Quick",
+   26.2,
+   0.48
+  ],
+  [
+   "number",
+   42.2,
+   0.46
+  ],
+  [
+   "sling",
+   45.26,
+   0.45
+  ],
+  [
+   "brand",
+   55.16,
+   0.38
+  ],
+  [
+   "tracker?",
+   61.46,
+   0.44
+  ]
+ ],
+ "last_words": [
+  {
+   "w": "that's",
+   "s": 91.04,
+   "e": 91.4,
+   "p": 0.98
+  },
+  {
+   "w": "another",
+   "s": 91.4,
+   "e": 91.56,
+   "p": 0.99
+  },
+  {
+   "w": "video.",
+   "s": 91.56,
+   "e": 91.9,
+   "p": 1.0
+  }
+ ]
+}
