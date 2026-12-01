@@ -1,4 +1,4 @@
-# Sources & fact check: Blackbeard pilot (v1)
+# Sources & fact check: Blackbeard pilot (v1 + v2: same narration)
 
 Checked 2026-12-01 against two sources:
 - **W**: [Wikipedia, "Blackbeard"](https://en.wikipedia.org/wiki/Blackbeard)

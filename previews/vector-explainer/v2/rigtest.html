@@ -1,0 +1,8 @@
+<!doctype html><html><body style="margin:0;background:#d8c8a8"><canvas id="c" width="1920" height="1080"></canvas><script type="module">
+import { drawPuppet, CAST, POSES } from './engine/puppet.js';
+const ctx = document.getElementById('c').getContext('2d');
+const L = [[CAST.blackbeard, 'hips', 'angry', 'clench', [0.4, 0]], [CAST.blackbeard, 'finger', 'smug', 'grin', [0, 0]], [CAST.teach, 'palms', 'raised', 'o', [0, -0.3]], [CAST.hornigold, 'present', 'neutral', 'smile', [0.6, 0]],
+  [CAST.merchant(0), 'recoil', 'shock', 'o', [-0.5, 0]], [CAST.merchant(2), 'cover', 'worried', 'clench', [0, 0]], [CAST.official, 'hold', 'worried', 'frown', [0, 0.3]], [CAST.merchant(1), 'ok', 'smug', 'smile', [0.4, 0]]];
+L.forEach(([S, p, b, m, lk], i) => { ctx.save(); ctx.translate(130 + i * 235, 1000); ctx.scale(0.38, 0.38); drawPuppet(ctx, S, { t: 1 + i, pose: POSES[p], brow: b, mouth: m, look: lk, prop: p === 'hold' ? 'scroll' : null, fuse: 1 }); ctx.restore(); });
+window.READY = true;
+</script></body></html>
