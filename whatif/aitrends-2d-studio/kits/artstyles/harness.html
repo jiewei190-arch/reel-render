@@ -1,0 +1,9 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>html,body{margin:0;background:#000;overflow:hidden}canvas{display:block}</style>
+<script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js","three/addons/":"/node_modules/three/examples/jsm/"}}</script>
+</head><body><canvas id="c" width="1080" height="1920"></canvas>
+<script type="module">
+import { boot } from './core.js';
+const qs = new URLSearchParams(location.search);
+boot(document.getElementById('c'), qs.get('style'), +(qs.get('scale') || 1)).then(() => { window.READY = true; }).catch(e => { window.BOOT_ERROR = String(e && e.stack || e); });
+</script></body></html>
