@@ -143,7 +143,7 @@ PLAYWRIGHT_BROWSERS_PATH=/opt/pw-browsers node render.mjs --workers 3 && node re
 ```
 
 ## Render time
-**9 min 41 s** for 1,842 frames on this 4-vCPU container (software WebGL), about **3.2 fps** with 3 workers. A GPU desktop is ~5–10× faster.
+**9 min 38 s** for 1,842 frames on this 4-vCPU container (software WebGL), about **3.2 fps** with 3 workers. A GPU desktop is ~5–10× faster.
 
 ## Scaling to a 20-minute episode
 - **Shots:** ~500–550 at 2.2 s each.
@@ -190,5 +190,6 @@ All of these are single constants in `puppet.js` and `shots.js`.
   - hats cropped in close-ups and mediums;
   - over-the-shoulder back-views too close to camera;
   - caps, wig and tricorn hiding brows and eyes;
-  - ducking only 9.6 dB with the denser narration (bed lowered → 14.5 dB median).
+  - ducking only 9.6 dB with the denser narration (bed lowered → 14.5 dB median);
+  - tag arrows landing on faces (they now stop short of the face, pointing at it).
 - Nothing was posted or uploaded anywhere.
