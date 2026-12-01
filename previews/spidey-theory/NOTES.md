@@ -135,8 +135,9 @@ Waveform: `audio_qa.png`. Full report: `audio_qa.json`, `whisper_check.json`.
 - The reference channel's frames were used only for internal comparison and appear nowhere in our output.
 
 ## Render time / scaling
-- **This pilot:** 1897 frames at ≈ RENDER_SPF s/frame per worker. The full render took RENDER_TIME on this CPU-only container (3 workers, SwiftShader).
-- **A 15–20 min episode:** ≈ 25 k frames, so ≈ 9–10 h here, or under 1 h on a GPU machine with 8 workers.
+- **This pilot:** 2241 frames at ≈ 3.4–4.1 s/frame per worker. The final full render took 128 min (an earlier pass took 152 min while other work shared the CPU) on this CPU-only container (3 workers, SwiftShader).
+- **Label fix:** the five labelled shots (s01b, s03, s06, s14b, s22) were re-rendered after the tag-text fix and spliced in frame-exactly; the rest of the picture is untouched.
+- **Episode 1 (~13.4 min):** ≈ 19.3 k frames, so ≈ 7–9 h in one session here; split across ~10 cloud sessions (one chapter each) it is ≈ 45–60 min per chapter. A GPU machine with 8 workers would do it in under 1 h.
   - Sets, rig and pipeline are reusable; only script, shots and any new sets are per-episode work.
 - **Cheaper preview path:** `?ss=1` without GTAO is ~3× faster.
 
