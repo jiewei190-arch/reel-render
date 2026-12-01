@@ -1,0 +1,33 @@
+<!doctype html><html><head><meta charset="utf-8"><style>html,body{margin:0;background:#000;overflow:hidden}canvas{display:block}</style></head>
+<body><canvas id="c"></canvas>
+<script type="module">
+import { W, H, clamp, ease } from './engine/core.js';
+import { grain, setScratchSize } from './engine/fx.js';
+import { SCENES, THUMB } from './scenes/index.js';
+const q = new URLSearchParams(location.search), thumb = q.has('thumb'), scale = +(q.get('scale') || (thumb ? 1280 / 1920 : 1));
+const cv = document.getElementById('c'); cv.width = Math.round(W * scale); cv.height = Math.round(H * scale); setScratchSize(cv.width, cv.height);
+const ctx = cv.getContext('2d'); const buf = document.createElement('canvas'); buf.width = cv.width; buf.height = cv.height; const bctx = buf.getContext('2d');
+window.ERRORS = [];
+try {
+  for (const [fam, file] of [['Lilita', 'LilitaOne-Regular.ttf'], ['Caveat', 'CaveatBrush-Regular.ttf']]) { const ff = new FontFace(fam, `url(fonts/${file})`); await ff.load(); document.fonts.add(ff); }
+  const TL = await (await fetch('build/tl.json')).json(); const FPS = TL.fps;
+  window.TOTAL_FRAMES = Math.round(TL.total * FPS); window.OUT = [cv.width, cv.height];
+  window.SHOT_LIST = TL.scenes.map(s => ({ id: s.v, start: s.start, end: s.end, ok: !!SCENES[s.v] }));
+  const XF = 0.5; // crossfade seconds
+  const G = (T, sc) => ({ T, FPS, tl: TL, lines: sc.lines.map(l => ({ ...l, s: l.start - sc.start, e: l.end - sc.start })),
+    // mouth openness from the voice envelope, only while a line by `who` is playing
+    mouth: (who) => { const l = sc.lines.find(l => l.who === who && T >= l.start - 0.02 && T <= l.end + 0.02); if (!l) return 0; const e = TL.env[Math.round(T * FPS)] || 0; return clamp((e - 0.08) * 1.6); } });
+  function drawScene(c, sc, T) { const fn = SCENES[sc.v]; c.save(); c.setTransform(scale, 0, 0, scale, 0, 0); c.fillStyle = '#000'; c.fillRect(0, 0, W, H); try { fn(c, T - sc.start, sc.end - sc.start, G(T, sc)); } catch (e) { window.ERRORS.push(sc.v + ': ' + e.message); } c.restore(); }
+  window.renderFrame = (f) => {
+    if (thumb) { ctx.save(); ctx.setTransform(scale, 0, 0, scale, 0, 0); THUMB(ctx, +(q.get('t') || 2)); ctx.restore(); return; }
+    const T = f / FPS; const i = Math.max(0, TL.scenes.findIndex(s => T >= s.start && T < s.end)); const sc = TL.scenes[i] || TL.scenes.at(-1);
+    drawScene(ctx, sc, T);
+    const prev = TL.scenes[i - 1]; const k = i > 0 ? (T - sc.start) / XF : 1;
+    if (prev && k < 1) { drawScene(bctx, prev, T); ctx.save(); ctx.globalAlpha = 1 - ease.inOut(clamp(k)); ctx.drawImage(buf, 0, 0); ctx.restore(); }
+    // global fade in / out
+    const fo = Math.min(clamp(T / 0.6), clamp((TL.total - T) / 0.8)); if (fo < 1) { ctx.fillStyle = `rgba(0,0,0,${1 - fo})`; ctx.fillRect(0, 0, cv.width, cv.height); }
+    ctx.save(); ctx.setTransform(scale, 0, 0, scale, 0, 0); grain(ctx, f, 0.06); ctx.restore();
+  };
+  window.READY = true;
+} catch (e) { window.BOOT_ERROR = e.stack || String(e); }
+</script></body></html>

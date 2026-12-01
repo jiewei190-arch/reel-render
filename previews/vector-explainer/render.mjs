@@ -1,0 +1,44 @@
+// render.mjs — deterministic frame renderer: headless Chromium draws frame f via window.renderFrame(f), screenshots are piped to ffmpeg.
+// Approach adapted from whatif/aitrends-2d-studio/render.mjs (origin/iawaken/toon3d-fx). Parallel workers each render a contiguous chunk.
+//   node render.mjs                       -> build/video_silent.mp4
+//   node render.mjs --from 40 --to 50     -> build/preview.mp4
+//   node render.mjs --stills 3,12.5,40    -> build/stills/*.png + build/stills/sheet.png
+//   node render.mjs --thumb               -> thumbnail.png (1280x720)
+// PLAYWRIGHT_BROWSERS_PATH=/opt/pw-browsers (pre-installed; never `playwright install`).
+import http from 'node:http'; import fs from 'node:fs'; import path from 'node:path'; import os from 'node:os'; import { spawn } from 'node:child_process'; import { fileURLToPath } from 'node:url';
+import { createRequire } from 'node:module';
+const require = createRequire(import.meta.url); const { chromium } = require('playwright');
+const ROOT = path.dirname(fileURLToPath(import.meta.url)), BUILD = path.join(ROOT, 'build'); fs.mkdirSync(BUILD, { recursive: true });
+const args = {}; { const a = process.argv.slice(2); for (let i = 0; i < a.length; i++) if (a[i].startsWith('--')) { const k = a[i].slice(2); args[k] = a[i + 1] && !a[i + 1].startsWith('--') ? a[++i] : true; } }
+const TYPES = { '.html': 'text/html', '.js': 'text/javascript', '.json': 'application/json', '.ttf': 'font/ttf' };
+const server = http.createServer((req, res) => { const p = path.join(ROOT, decodeURIComponent(req.url.split('?')[0])); if (!p.startsWith(ROOT) || !fs.existsSync(p) || fs.statSync(p).isDirectory()) { res.writeHead(404); return res.end(); } res.writeHead(200, { 'Content-Type': TYPES[path.extname(p)] || 'application/octet-stream', 'Cache-Control': 'no-store' }); fs.createReadStream(p).pipe(res); }).listen(0);
+const PORT = server.address().port;
+const LAUNCH = { args: ['--disable-dev-shm-usage', '--force-color-profile=srgb'] };
+async function open(browser, qs = '') { const page = await browser.newPage({ viewport: { width: 1920, height: 1080 } }); page.on('pageerror', e => console.log('[pageerror]', e.message)); await page.goto(`http://localhost:${PORT}/player.html?${qs}`); await page.waitForFunction('window.READY===true||!!window.BOOT_ERROR', null, { timeout: 60000 }); const be = await page.evaluate('window.BOOT_ERROR'); if (be) throw new Error(be); const [w, h] = await page.evaluate('window.OUT'); await page.setViewportSize({ width: w, height: h }); return page; }
+const shot = (page, f, type = 'jpeg') => page.evaluate(i => window.renderFrame(i), f).then(() => page.screenshot({ type, ...(type === 'jpeg' ? { quality: 95 } : {}) }));
+const t0 = Date.now(); const el = () => ((Date.now() - t0) / 1000).toFixed(1) + 's';
+try {
+  if (args.thumb) { const b = await chromium.launch(LAUNCH); const p = await open(b, 'thumb=1&t=' + (args.t || 2)); const img = await shot(p, 0, 'png'); fs.writeFileSync(path.join(ROOT, 'thumbnail.png'), img); console.log('thumbnail.png', el()); await b.close(); }
+  else if (args.stills) {
+    const b = await chromium.launch(LAUNCH); const p = await open(b, args.scale ? 'scale=' + args.scale : ''); const dir = path.join(BUILD, 'stills'); fs.rmSync(dir, { recursive: true, force: true }); fs.mkdirSync(dir, { recursive: true });
+    const ts = String(args.stills).split(',').map(Number); const items = [];
+    for (const t of ts) { const img = await shot(p, Math.round(t * 30), 'jpeg'); fs.writeFileSync(path.join(dir, `t${t.toFixed(2)}.jpg`), img); items.push({ t, img }); }
+    console.log('errors:', await p.evaluate('window.ERRORS.slice(0,10)'));
+    const cols = +(args.cols || 4), cw = 470; const sp = await b.newPage({ viewport: { width: cols * (cw + 10) + 10, height: 300 } });
+    await sp.setContent(`<body style="margin:0;background:#111;font:600 16px sans-serif;color:#ddd"><div style="display:grid;grid-template-columns:repeat(${cols},${cw}px);gap:10px;padding:10px">${items.map(it => `<div><img src="data:image/jpeg;base64,${it.img.toString('base64')}" style="width:${cw}px;display:block"><div>${it.t.toFixed(1)} s</div></div>`).join('')}</div></body>`);
+    await sp.screenshot({ path: path.join(dir, 'sheet.png'), fullPage: true }); await b.close(); console.log('stills', items.length, el());
+  } else {
+    const b0 = await chromium.launch(LAUNCH); const p0 = await open(b0); const total = await p0.evaluate('window.TOTAL_FRAMES'); await b0.close();
+    const f0 = Math.round((+args.from || 0) * 30), f1 = args.to ? Math.min(total, Math.round(+args.to * 30)) : total;
+    const NW = +(args.workers || Math.max(1, os.cpus().length - 1)); const chunk = Math.ceil((f1 - f0) / NW); const parts = path.join(BUILD, 'parts'); fs.rmSync(parts, { recursive: true, force: true }); fs.mkdirSync(parts);
+    let done = 0; const errs = new Set(); console.log(`frames ${f0}-${f1} on ${NW} workers`);
+    const work = async (k) => { const a = f0 + k * chunk, b = Math.min(f1, a + chunk); if (a >= b) return null; const br = await chromium.launch(LAUNCH); const page = await open(br); const out = path.join(parts, `p${String(k).padStart(3, '0')}.mp4`);
+      const ff = spawn('ffmpeg', ['-y', '-v', 'error', '-f', 'image2pipe', '-framerate', '30', '-i', '-', '-c:v', 'libx264', '-preset', 'medium', '-crf', '17', '-pix_fmt', 'yuv420p', '-r', '30', out], { stdio: ['pipe', 'inherit', 'inherit'] });
+      for (let f = a; f < b; f++) { const img = await shot(page, f); if (!ff.stdin.write(img)) await new Promise(r => ff.stdin.once('drain', r)); if (++done % 90 === 0) console.log(`  ${done}/${f1 - f0}  ${el()}`); }
+      (await page.evaluate('window.ERRORS')).forEach(e => errs.add(e)); ff.stdin.end(); await new Promise(r => ff.on('close', r)); await br.close(); return out; };
+    const outs = (await Promise.all([...Array(NW)].map((_, k) => work(k)))).filter(Boolean); fs.writeFileSync(path.join(parts, 'list.txt'), outs.map(o => `file '${o}'`).join('\n'));
+    const out = path.join(BUILD, args.from || args.to ? 'preview.mp4' : 'video_silent.mp4');
+    await new Promise((res, rej) => spawn('ffmpeg', ['-y', '-v', 'error', '-f', 'concat', '-safe', '0', '-i', path.join(parts, 'list.txt'), '-c', 'copy', out], { stdio: 'inherit' }).on('close', c => (c ? rej(new Error('concat')) : res())));
+    if (errs.size) console.log('scene errors:', [...errs].slice(0, 20)); console.log('done', out, el());
+  }
+} catch (e) { console.error('RENDER FAILED', e.message); process.exitCode = 1; } finally { server.close(); }

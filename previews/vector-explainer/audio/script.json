@@ -1,0 +1,74 @@
+{
+ "voice": "bm_george",
+ "lang": "en-gb",
+ "speed": 1.02,
+ "scenes": [
+  {
+   "v": "storm",
+   "lines": [
+    "Around seventeen eighteen, somewhere in the Caribbean, a ship rides out a storm.",
+    "Its crew isn't navy. Not anymore."
+   ]
+  },
+  {
+   "v": "title",
+   "lines": [
+    "This is the entire history of pirates. And it starts in the Golden Age."
+   ]
+  },
+  {
+   "v": "port",
+   "lines": [
+    "Many pirates didn't start out as villains.",
+    "They were ordinary sailors. Underpaid, overworked, and, when a big European war wound down in seventeen thirteen, out of a job."
+   ]
+  },
+  {
+   "v": "map",
+   "lines": [
+    "So from about sixteen fifty to seventeen thirty, many went into business for themselves, raiding the Caribbean and the American coast from bases like Nassau."
+   ]
+  },
+  {
+   "v": "loot",
+   "lines": [
+    "And it was weirdly organised. Crews voted for their captain, and could vote him out.",
+    "Loot was split in shares. One per sailor, about two for the captain."
+   ]
+  },
+  {
+   "v": "beard",
+   "lines": [
+    "Then there's the pirate everyone pictures. Edward Teach. Blackbeard.",
+    "A history from seventeen twenty four says he went into battle with lit fuses under his hat, smoking around his face.",
+    "The message was simple."
+   ]
+  },
+  {
+   "v": "quote",
+   "voice": "am_onyx",
+   "speed": 0.9,
+   "lines": [
+    "Surrender. Now."
+   ]
+  },
+  {
+   "v": "charleston",
+   "lines": [
+    "It usually worked. In seventeen eighteen he blockaded Charleston for about a week. And the ransom he demanded? A chest of medicine."
+   ]
+  },
+  {
+   "v": "myth",
+   "lines": [
+    "Quick myth check. Walking the plank? Almost no record of it in the Golden Age. Buried treasure? Very rare."
+   ]
+  },
+  {
+   "v": "end",
+   "lines": [
+    "His run lasted barely two years. And in November seventeen eighteen, the Royal Navy came for him."
+   ]
+  }
+ ]
+}
