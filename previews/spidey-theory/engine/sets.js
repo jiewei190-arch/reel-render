@@ -477,3 +477,5 @@ export function canyon() {
   const web = new THREE.Mesh(new THREE.CylinderGeometry(0.035, 0.035, 1, 5), new THREE.MeshBasicMaterial({ color: '#f4f4f8' })); web.geometry.translate(0, -0.5, 0); S.add(web);
   return { scene: S, update: t => B.ups.forEach(f => f(t)), refs: { web } };
 }
+
+export { base, poster, tower, windowsTex, stars, pigeon };

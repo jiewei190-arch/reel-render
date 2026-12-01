@@ -1,0 +1,13 @@
+<!doctype html><html><head><meta charset="utf-8"><style>@font-face{font-family:Lilita;src:url(../fonts/LilitaOne-Regular.ttf)}body{margin:0;background:#e9dcc2}</style></head><body><canvas id="c" width="1920" height="1080"></canvas><script type="module">
+// Episode 1 character turnaround sheet (dev tool): ?c=may -> 3/4 left, front, 3/4 right, back + 4 expression busts
+import { drawPuppet, CAST, POSES } from '../engine/puppet.js';
+const q = new URLSearchParams(location.search), key = q.get('c') || 'may', S = CAST[key], ctx = document.getElementById('c').getContext('2d');
+await document.fonts.load('60px Lilita').catch(() => {});
+ctx.fillStyle = '#e9dcc2'; ctx.fillRect(0, 0, 1920, 1080); ctx.fillStyle = '#d8c8a8'; ctx.fillRect(0, 760, 1920, 320);
+ctx.fillStyle = '#3a1a12'; ctx.font = '64px Lilita'; ctx.fillText(q.get('name') || key, 40, 84); ctx.font = '28px Lilita'; ctx.fillStyle = '#7a5a44'; ctx.fillText('turnaround · original caricature (iconic traits only)', 40, 124);
+const views = [['3/4 left', { turn: -0.7 }], ['front', { turn: 0 }], ['3/4 right', { turn: 0.7 }], ['back', { back: true }]];
+views.forEach(([lab, v], i) => { ctx.save(); ctx.translate(170 + i * 300, 1010); ctx.scale(0.56, 0.56); drawPuppet(ctx, S, { t: 1.2 + i, pose: POSES[v.back ? 'rest' : (q.get('pose') || 'rest')], brow: 'neutral', mouth: 'smile', look: [v.turn || 0, 0], ...v }); ctx.restore(); ctx.fillStyle = '#5a3a2a'; ctx.font = '26px Lilita'; ctx.textAlign = 'center'; ctx.fillText(lab, 170 + i * 300, 1050); ctx.textAlign = 'left'; });
+const ex = [['happy', 'raised', 'grin'], ['worried', 'worried', 'frown'], ['angry', 'angry', 'clench'], ['shock', 'shock', 'o']];
+ex.forEach(([lab, b, m], i) => { const x = 1380 + (i % 2) * 260, y = 470 + Math.floor(i / 2) * 330; ctx.save(); ctx.beginPath(); ctx.roundRect(x - 120, y - 300, 240, 290, 24); ctx.fillStyle = '#f6eedc'; ctx.fill(); ctx.clip(); ctx.translate(x, y + 250); ctx.scale(0.55, 0.55); drawPuppet(ctx, S, { t: 2 + i, pose: POSES.rest, brow: b, mouth: m, look: [0, 0] }); ctx.restore(); ctx.fillStyle = '#5a3a2a'; ctx.font = '24px Lilita'; ctx.textAlign = 'center'; ctx.fillText(lab, x, y + 22); ctx.textAlign = 'left'; });
+window.READY = true;
+</script></body></html>
