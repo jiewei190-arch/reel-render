@@ -1,6 +1,6 @@
 # Vector explainer pilot: "The ENTIRE History of Pirates" (opening segment)
 
-STATE: ready
+STATE: v0 ready, ON HOLD. MAIN asked to pause pending the reference-video study notes. The HOLD arrived after this render was done. No further building until the notes come in.
 
 ## What this is
 - A 91-second pilot opening for a long-form explainer: 1920×1080, 30 fps, H.264 + AAC, -14 LUFS.
@@ -9,7 +9,7 @@ STATE: ready
 
 | File | What |
 |---|---|
-| `pilot.mp4` / `pilot.sha256` | The segment, plus its checksum |
+| `pilot.mp4` / `pilot.sha256` | The segment (71 MB, x264 CRF 21 + AAC 192k), plus its checksum |
 | `thumbnail.png` | 1280×720: big Blackbeard face, one word ("FEARED"), arrow + "lit fuses?!" |
 | `contact_sheet.png` | 24 frames sampled every ~3.8 s. I checked every one; see "QA" below |
 | `script.md` | Narration per scene, timings, on-screen callouts |
@@ -86,7 +86,7 @@ The script drives everything. Edit `audio/script.json`, rerun `voice.py`, and ev
   - The loop is measure → gain → limiter → re-measure, landing at **-14.0 LUFS integrated, -1.3 dBTP**.
 
 ## Render time
-- On this 4-vCPU cloud container (software rendering, no GPU), with 3 Chromium workers: **RENDER_TIME** for 2,729 frames (~6.7 fps overall).
+- On this 4-vCPU cloud container (software rendering, no GPU), with 3 Chromium workers: **7 min 18 s** for 2,729 frames (~6.7 fps overall).
 - Audio (TTS ~30 s + music/SFX ~4 s + mix ~10 s) adds under a minute.
 - Single stills take ~0.4 s each, so the edit-check loop is fast.
 - On an 8–16 core desktop, expect roughly 2–3× faster.
@@ -135,3 +135,8 @@ Closing that gap means more prop art, legs/walk, secondary motion and a better v
 - `ffprobe`: 1920×1080, 30 fps, duration matches audio. The ebur128 readout is in the commit message.
 - The scene error log was empty on the final render.
 - Nothing was posted or uploaded anywhere.
+
+- Known nits left for the next pass (seen on the contact sheet):
+  - The NASSAU map label clips its last letter.
+  - The VERY RARE stamp is low-contrast on the parchment card.
+  - The loot scene's camera swing briefly crops the crew at the left edge.
