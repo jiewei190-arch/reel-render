@@ -107,9 +107,10 @@ try {
     const set = sets.nedRoom; set.update(3.3); const pr = set.refs.portal; pr.visible = true; pr.scale.setScalar(0.85); pr.position.set(-0.45, 1.5, -1.0); set.refs.app.visible = false;
     camera.position.set(0.45, 1.38, 1.95); camera.lookAt(0.3, 1.38, 0); camera.fov = 36; camera.updateProjectionMatrix();
     for (const c of cards.values()) if (c.group.parent) c.group.parent.remove(c.group);
-    const a = { spec: SHOTS.s06.cast[0].spec, key: 'nedT', reg: 'bust', res: 1.6, x: 0.75, z: 0, st: () => ({ t: 3.3, look: [-0.75, -0.1], brow: 'raised', browAmt: 1.5, mouth: 'o', tilt: -0.08, lean: -0.04, pose: { ua: [0.5, 0.5], fa: [2.3, 2.3], h: ['open', 'open'] } }) };
-    const c = getCard(a); c.draw(a.st()); c.group.position.set(0.75, 0, 0); c.group.rotation.y = Math.atan2(camera.position.x - 0.75, camera.position.z); c.shadow.visible = false; c.mesh.material.color.set('#fff4e8'); set.scene.add(c.group);
-    composerFor(set.scene).render(); ctx.drawImage(renderer.domElement, 0, 0, OW, OH); grade('nedRoom');
+    const a = { spec: SHOTS.s06.cast[0].spec, key: 'nedT', reg: 'bust', res: 1.6, x: 0.75, z: 0, st: () => ({ t: 3.3, look: [-0.75, -0.1], brow: 'shock', browAmt: 1.2, mouth: 'o', tilt: -0.08, lean: -0.04, pose: { ua: [0.5, 0.5], fa: [2.3, 2.3], h: ['open', 'open'] } }) };
+    const c = getCard(a); c.draw(a.st()); c.group.position.set(0.75, 0, 0); c.group.rotation.y = Math.atan2(camera.position.x - 0.75, camera.position.z); c.shadow.visible = false; c.mesh.material.color.set('#fff4e8');
+    composerFor(set.scene).render(); ctx.drawImage(renderer.domElement, 0, 0, OW, OH);
+    cardScene.add(c.group); renderer.setClearColor(0x000000, 0); const tm = renderer.toneMapping; renderer.toneMapping = THREE.NoToneMapping; renderer.render(cardScene, camera); renderer.toneMapping = tm; ctx.drawImage(renderer.domElement, 0, 0, OW, OH); cardScene.remove(c.group); grade('nedRoom');
     ctx.save(); ctx.globalCompositeOperation = 'soft-light'; const fg = ctx.createRadialGradient(OW * 0.3, OH * 0.45, 20, OW * 0.3, OH * 0.45, OW * 0.7); fg.addColorStop(0, 'rgba(255,170,60,.9)'); fg.addColorStop(1, 'rgba(60,20,80,.6)'); ctx.fillStyle = fg; ctx.fillRect(0, 0, OW, OH); ctx.restore();
     const vg = ctx.createRadialGradient(OW / 2, OH / 2, OH * 0.4, OW / 2, OH / 2, OH); vg.addColorStop(0, 'rgba(20,6,20,0)'); vg.addColorStop(1, 'rgba(20,6,20,.5)'); ctx.fillStyle = vg; ctx.fillRect(0, 0, OW, OH);
     drawLabel({ text: 'remembers?', world: [0.5, 1.6, 0], side: 'left', from: 0, size: 150 }, 5, [{ a, c }]);

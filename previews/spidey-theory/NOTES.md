@@ -107,6 +107,7 @@ Waveform: `audio_qa.png`. Full report: `audio_qa.json`, `whisper_check.json`.
    - Lighting: a floor lamp with a warm practical light.
    - Bed and clutter: the bed moved into frame (blanket, stripes, two pillows, a plush), plus snack wrappers, cans and a pizza box.
    - Wall pieces kept: posters, the corkboard, framed photos and the pennant.
+6. **Brow-acting bug fixed (found in QA).** The brow tilt was mirrored, so 'raised', 'worried' and 'sad' read as stern and 'angry' read as worried. That was part of why Ned looked grumpy. Every expression now reads correctly (checked on a brow sheet at 140 %), and the pilot was re-rendered with the fix.
 5. **Rooftop wide, framed.** Foreground mushroom vent stacks (right) and a hooded vent (left). Pigeons on the parapet beside Spider-Man and one on a crate in the foreground; their heads bob.
 
 ## Style-bible numbers applied (study in `previews/vector-explainer/NOTES.md`)

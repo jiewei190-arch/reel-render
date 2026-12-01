@@ -3,7 +3,7 @@
 import { drawPuppet, CAST, POSES } from './engine/puppet.js';
 const ctx = document.getElementById('c').getContext('2d');
 const q = new URLSearchParams(location.search), zoom = +(q.get('zoom') || 0.6);
-const L = [[CAST.spidey, 'fist', 'smug', 'flat'], [CAST.spidey, 'point', 'angry', 'flat'], [CAST.peter, 'palms', 'worried', 'frown'], [CAST.ned, 'finger', 'raised', 'flat'], [CAST.ned, 'pointUp', 'neutral', 'flat'], [CAST.nedDesk, 'recoil', 'shock', 'o'], [CAST.mj, 'hips', 'smug', 'smile']];
+const L = q.get('brows') ? ['neutral','angry','raised','worried','smug','sad','shock'].map(b => [CAST.ned, 'rest', b, 'flat']).filter((_, i) => !q.get('bi') || i == +q.get('bi')) : [[CAST.spidey, 'fist', 'smug', 'flat'], [CAST.spidey, 'point', 'angry', 'flat'], [CAST.peter, 'palms', 'worried', 'frown'], [CAST.ned, 'finger', 'raised', 'flat'], [CAST.ned, 'pointUp', 'neutral', 'flat'], [CAST.nedDesk, 'recoil', 'shock', 'o'], [CAST.mj, 'hips', 'smug', 'smile']];
 const only = q.get('only'); const list = only ? [L[+only]] : L;
 list.forEach(([S, p, b, m], i) => { ctx.save(); ctx.translate(only ? +(q.get('x') || 960) : 140 + i * 272, only ? +(q.get('y') || 1900) : 1040); ctx.scale(zoom, zoom); drawPuppet(ctx, S, { t: 1 + i, pose: POSES[p], brow: b, mouth: m, look: [0, 0] }); ctx.restore(); });
 window.READY = true;

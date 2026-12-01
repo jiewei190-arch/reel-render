@@ -200,7 +200,7 @@ function head(ctx, S, st, t) {
     if (cover > 0.02 || ang) line(ctx, 'rgba(58,26,18,.75)', 5, [[60, yB], [-60, yA]]);
     ctx.restore(); ctx.restore();
     // thick floating brow
-    ctx.save(); ctx.translate(ex + d * 6, ey - 84 - lift * ba + (st.browBob || 0)); ctx.rotate(d * tilt * ba); ctx.scale(-d, 1); ctx.fillStyle = S.brows; ctx.beginPath(); ctx.moveTo(-42, 8); ctx.quadraticCurveTo(0, -20, 44, 4); ctx.lineTo(42, 16); ctx.quadraticCurveTo(0, -4, -42, 20); ctx.closePath(); ctx.fill(); ctx.restore();
+    ctx.save(); ctx.translate(ex + d * 6, ey - 84 - lift * ba + (st.browBob || 0)); ctx.rotate(-d * tilt * ba); ctx.scale(-d, 1); ctx.fillStyle = S.brows; ctx.beginPath(); ctx.moveTo(-42, 8); ctx.quadraticCurveTo(0, -20, 44, 4); ctx.lineTo(42, 16); ctx.quadraticCurveTo(0, -4, -42, 20); ctx.closePath(); ctx.fill(); ctx.restore();
   }
   if (S.headsetOn && !st.back) { ctx.strokeStyle = '#2a2a32'; ctx.lineWidth = 16; ctx.beginPath(); ctx.arc(T(4), -20, 150, Math.PI * 1.08, Math.PI * 1.92); ctx.stroke(); for (const d of [-1, 1]) { ctx.fillStyle = '#2a2a32'; ctx.beginPath(); ctx.ellipse(d * 146 + T(-8), 10, 30, 44, 0, 0, TAU); ctx.fill(); ctx.fillStyle = S.headsetOn; ctx.beginPath(); ctx.ellipse(d * 150 + T(-8), 10, 16, 26, 0, 0, TAU); ctx.fill(); } line(ctx, '#2a2a32', 8, [[-146 + T(-8), 40], [-110 + T(10), 110], [-40 + T(20), 118]]); ctx.fillStyle = '#2a2a32'; ctx.beginPath(); ctx.arc(-40 + T(20), 118, 12, 0, TAU); ctx.fill(); }
   if (S.glasses && !st.back) { ctx.strokeStyle = S.glasses; ctx.lineWidth = 8; for (const d of [-1, 1]) { ctx.beginPath(); ctx.roundRect(d * 52 + T(22) - 58, -98, 116, 112, 34); ctx.stroke(); } ctx.beginPath(); ctx.moveTo(-6 + T(22), -50); ctx.lineTo(6 + T(22), -50); ctx.stroke(); }
