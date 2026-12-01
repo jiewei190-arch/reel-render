@@ -1,0 +1,800 @@
+{
+ "source": "whisper:small.en+script",
+ "words": [
+  {
+   "word": "A",
+   "start": 0.0,
+   "end": 0.18
+  },
+  {
+   "word": "700-pound",
+   "start": 0.18,
+   "end": 0.9
+  },
+  {
+   "word": "bull",
+   "start": 0.9,
+   "end": 1.18
+  },
+  {
+   "word": "elk...",
+   "start": 1.18,
+   "end": 1.64
+  },
+  {
+   "word": "versus",
+   "start": 1.64,
+   "end": 2.1
+  },
+  {
+   "word": "a",
+   "start": 2.1,
+   "end": 2.38
+  },
+  {
+   "word": "wolf",
+   "start": 2.38,
+   "end": 2.56
+  },
+  {
+   "word": "pack.",
+   "start": 2.56,
+   "end": 2.82
+  },
+  {
+   "word": "Who",
+   "start": 3.12,
+   "end": 3.28
+  },
+  {
+   "word": "wins?",
+   "start": 3.28,
+   "end": 3.5
+  },
+  {
+   "word": "In",
+   "start": 3.94,
+   "end": 3.98
+  },
+  {
+   "word": "the",
+   "start": 3.98,
+   "end": 4.06
+  },
+  {
+   "word": "red",
+   "start": 4.06,
+   "end": 4.24
+  },
+  {
+   "word": "corner:",
+   "start": 4.24,
+   "end": 4.56
+  },
+  {
+   "word": "the",
+   "start": 4.8,
+   "end": 4.84
+  },
+  {
+   "word": "bull",
+   "start": 4.84,
+   "end": 5.0
+  },
+  {
+   "word": "elk.",
+   "start": 5.0,
+   "end": 5.36
+  },
+  {
+   "word": "About",
+   "start": 5.6,
+   "end": 5.76
+  },
+  {
+   "word": "700",
+   "start": 5.76,
+   "end": 6.24
+  },
+  {
+   "word": "pounds,",
+   "start": 6.24,
+   "end": 6.52
+  },
+  {
+   "word": "and",
+   "start": 6.52,
+   "end": 6.98
+  },
+  {
+   "word": "5",
+   "start": 6.98,
+   "end": 7.18
+  },
+  {
+   "word": "feet",
+   "start": 7.18,
+   "end": 7.36
+  },
+  {
+   "word": "tall",
+   "start": 7.36,
+   "end": 7.58
+  },
+  {
+   "word": "at",
+   "start": 7.58,
+   "end": 7.7
+  },
+  {
+   "word": "the",
+   "start": 7.7,
+   "end": 7.8
+  },
+  {
+   "word": "shoulder.",
+   "start": 7.8,
+   "end": 8.08
+  },
+  {
+   "word": "His",
+   "start": 8.4,
+   "end": 8.5
+  },
+  {
+   "word": "weapon:",
+   "start": 8.5,
+   "end": 8.86
+  },
+  {
+   "word": "antlers",
+   "start": 9.3,
+   "end": 9.48
+  },
+  {
+   "word": "about",
+   "start": 9.48,
+   "end": 9.76
+  },
+  {
+   "word": "5",
+   "start": 9.76,
+   "end": 10.04
+  },
+  {
+   "word": "feet",
+   "start": 10.04,
+   "end": 10.2
+  },
+  {
+   "word": "long,",
+   "start": 10.2,
+   "end": 10.54
+  },
+  {
+   "word": "weighing",
+   "start": 10.84,
+   "end": 11.04
+  },
+  {
+   "word": "around",
+   "start": 11.04,
+   "end": 11.36
+  },
+  {
+   "word": "30",
+   "start": 11.36,
+   "end": 11.66
+  },
+  {
+   "word": "pounds.",
+   "start": 11.66,
+   "end": 12.02
+  },
+  {
+   "word": "In",
+   "start": 12.36,
+   "end": 12.52
+  },
+  {
+   "word": "the",
+   "start": 12.52,
+   "end": 12.62
+  },
+  {
+   "word": "blue",
+   "start": 12.62,
+   "end": 12.8
+  },
+  {
+   "word": "corner:",
+   "start": 12.8,
+   "end": 13.14
+  },
+  {
+   "word": "the",
+   "start": 13.38,
+   "end": 13.44
+  },
+  {
+   "word": "gray",
+   "start": 13.44,
+   "end": 13.6
+  },
+  {
+   "word": "wolf.",
+   "start": 13.6,
+   "end": 13.86
+  },
+  {
+   "word": "About",
+   "start": 14.22,
+   "end": 14.38
+  },
+  {
+   "word": "110",
+   "start": 14.38,
+   "end": 14.82
+  },
+  {
+   "word": "pounds,",
+   "start": 14.82,
+   "end": 15.16
+  },
+  {
+   "word": "with",
+   "start": 15.16,
+   "end": 15.54
+  },
+  {
+   "word": "a",
+   "start": 15.54,
+   "end": 15.66
+  },
+  {
+   "word": "top",
+   "start": 15.66,
+   "end": 15.82
+  },
+  {
+   "word": "speed",
+   "start": 15.82,
+   "end": 16.1
+  },
+  {
+   "word": "of",
+   "start": 16.1,
+   "end": 16.24
+  },
+  {
+   "word": "about",
+   "start": 16.24,
+   "end": 16.42
+  },
+  {
+   "word": "35",
+   "start": 16.42,
+   "end": 16.88
+  },
+  {
+   "word": "miles",
+   "start": 16.88,
+   "end": 17.12
+  },
+  {
+   "word": "an",
+   "start": 17.12,
+   "end": 17.32
+  },
+  {
+   "word": "hour.",
+   "start": 17.32,
+   "end": 17.58
+  },
+  {
+   "word": "And",
+   "start": 17.88,
+   "end": 18.0
+  },
+  {
+   "word": "he",
+   "start": 18.0,
+   "end": 18.1
+  },
+  {
+   "word": "never",
+   "start": 18.1,
+   "end": 18.32
+  },
+  {
+   "word": "fights",
+   "start": 18.32,
+   "end": 18.56
+  },
+  {
+   "word": "alone.",
+   "start": 18.56,
+   "end": 18.9
+  },
+  {
+   "word": "Round",
+   "start": 19.48,
+   "end": 19.54
+  },
+  {
+   "word": "one.",
+   "start": 19.54,
+   "end": 20.22
+  },
+  {
+   "word": "The",
+   "start": 20.22,
+   "end": 20.28
+  },
+  {
+   "word": "pack",
+   "start": 20.28,
+   "end": 20.46
+  },
+  {
+   "word": "tests",
+   "start": 20.46,
+   "end": 20.8
+  },
+  {
+   "word": "the",
+   "start": 20.8,
+   "end": 21.04
+  },
+  {
+   "word": "herd,",
+   "start": 21.04,
+   "end": 21.2
+  },
+  {
+   "word": "hunting",
+   "start": 21.38,
+   "end": 21.52
+  },
+  {
+   "word": "for",
+   "start": 21.52,
+   "end": 21.74
+  },
+  {
+   "word": "the",
+   "start": 21.74,
+   "end": 21.84
+  },
+  {
+   "word": "weakest.",
+   "start": 21.84,
+   "end": 22.1
+  },
+  {
+   "word": "Round",
+   "start": 22.58,
+   "end": 22.7
+  },
+  {
+   "word": "two.",
+   "start": 22.7,
+   "end": 23.2
+  },
+  {
+   "word": "A",
+   "start": 23.2,
+   "end": 23.3
+  },
+  {
+   "word": "healthy",
+   "start": 23.3,
+   "end": 23.52
+  },
+  {
+   "word": "bull",
+   "start": 23.52,
+   "end": 23.74
+  },
+  {
+   "word": "stands",
+   "start": 23.74,
+   "end": 23.94
+  },
+  {
+   "word": "his",
+   "start": 23.94,
+   "end": 24.16
+  },
+  {
+   "word": "ground.",
+   "start": 24.16,
+   "end": 24.44
+  },
+  {
+   "word": "Antlers",
+   "start": 24.78,
+   "end": 25.0
+  },
+  {
+   "word": "down.",
+   "start": 25.0,
+   "end": 25.26
+  },
+  {
+   "word": "Round",
+   "start": 25.66,
+   "end": 25.76
+  },
+  {
+   "word": "three.",
+   "start": 25.76,
+   "end": 26.32
+  },
+  {
+   "word": "Get",
+   "start": 26.32,
+   "end": 26.48
+  },
+  {
+   "word": "too",
+   "start": 26.48,
+   "end": 26.72
+  },
+  {
+   "word": "close,",
+   "start": 26.72,
+   "end": 26.98
+  },
+  {
+   "word": "and",
+   "start": 27.18,
+   "end": 27.26
+  },
+  {
+   "word": "he",
+   "start": 27.26,
+   "end": 27.38
+  },
+  {
+   "word": "punches",
+   "start": 27.38,
+   "end": 27.56
+  },
+  {
+   "word": "with",
+   "start": 27.56,
+   "end": 27.78
+  },
+  {
+   "word": "his",
+   "start": 27.78,
+   "end": 27.94
+  },
+  {
+   "word": "front",
+   "start": 27.94,
+   "end": 28.08
+  },
+  {
+   "word": "hooves.",
+   "start": 28.08,
+   "end": 28.38
+  },
+  {
+   "word": "Wolves",
+   "start": 28.38,
+   "end": 28.88
+  },
+  {
+   "word": "have",
+   "start": 28.88,
+   "end": 29.06
+  },
+  {
+   "word": "been",
+   "start": 29.06,
+   "end": 29.22
+  },
+  {
+   "word": "killed",
+   "start": 29.22,
+   "end": 29.44
+  },
+  {
+   "word": "trying",
+   "start": 29.44,
+   "end": 29.72
+  },
+  {
+   "word": "to",
+   "start": 29.72,
+   "end": 29.86
+  },
+  {
+   "word": "bring",
+   "start": 29.86,
+   "end": 30.02
+  },
+  {
+   "word": "down",
+   "start": 30.02,
+   "end": 30.26
+  },
+  {
+   "word": "elk.",
+   "start": 30.26,
+   "end": 30.7
+  },
+  {
+   "word": "Here's",
+   "start": 31.02,
+   "end": 31.32
+  },
+  {
+   "word": "the",
+   "start": 31.32,
+   "end": 31.44
+  },
+  {
+   "word": "twist...",
+   "start": 31.44,
+   "end": 31.72
+  },
+  {
+   "word": "a",
+   "start": 32.32,
+   "end": 32.38
+  },
+  {
+   "word": "bigger",
+   "start": 32.38,
+   "end": 32.58
+  },
+  {
+   "word": "pack",
+   "start": 32.58,
+   "end": 32.82
+  },
+  {
+   "word": "doesn't",
+   "start": 32.82,
+   "end": 33.2
+  },
+  {
+   "word": "help.",
+   "start": 33.2,
+   "end": 33.44
+  },
+  {
+   "word": "Past",
+   "start": 34.02,
+   "end": 34.12
+  },
+  {
+   "word": "4",
+   "start": 34.12,
+   "end": 34.42
+  },
+  {
+   "word": "wolves,",
+   "start": 34.42,
+   "end": 34.68
+  },
+  {
+   "word": "success",
+   "start": 34.94,
+   "end": 35.16
+  },
+  {
+   "word": "levels",
+   "start": 35.16,
+   "end": 35.46
+  },
+  {
+   "word": "off.",
+   "start": 35.46,
+   "end": 35.74
+  },
+  {
+   "word": "The",
+   "start": 36.12,
+   "end": 36.22
+  },
+  {
+   "word": "extras",
+   "start": 36.22,
+   "end": 36.5
+  },
+  {
+   "word": "slack",
+   "start": 36.5,
+   "end": 36.84
+  },
+  {
+   "word": "off.",
+   "start": 36.84,
+   "end": 37.12
+  },
+  {
+   "word": "So",
+   "start": 37.34,
+   "end": 37.48
+  },
+  {
+   "word": "in",
+   "start": 37.48,
+   "end": 37.58
+  },
+  {
+   "word": "most",
+   "start": 37.58,
+   "end": 37.76
+  },
+  {
+   "word": "real",
+   "start": 37.76,
+   "end": 37.94
+  },
+  {
+   "word": "encounters,",
+   "start": 37.94,
+   "end": 38.38
+  },
+  {
+   "word": "the",
+   "start": 38.7,
+   "end": 38.7
+  },
+  {
+   "word": "hunt",
+   "start": 38.7,
+   "end": 38.82
+  },
+  {
+   "word": "fails,",
+   "start": 38.82,
+   "end": 39.1
+  },
+  {
+   "word": "and",
+   "start": 39.54,
+   "end": 39.6
+  },
+  {
+   "word": "the",
+   "start": 39.6,
+   "end": 39.7
+  },
+  {
+   "word": "wolves",
+   "start": 39.7,
+   "end": 39.9
+  },
+  {
+   "word": "go",
+   "start": 39.9,
+   "end": 40.08
+  },
+  {
+   "word": "after",
+   "start": 40.08,
+   "end": 40.28
+  },
+  {
+   "word": "calves",
+   "start": 40.28,
+   "end": 40.56
+  },
+  {
+   "word": "or",
+   "start": 40.56,
+   "end": 40.74
+  },
+  {
+   "word": "weaker",
+   "start": 40.74,
+   "end": 40.92
+  },
+  {
+   "word": "elk",
+   "start": 40.92,
+   "end": 41.22
+  },
+  {
+   "word": "instead.",
+   "start": 41.22,
+   "end": 41.56
+  },
+  {
+   "word": "The",
+   "start": 42.08,
+   "end": 42.22
+  },
+  {
+   "word": "winner:",
+   "start": 42.22,
+   "end": 42.42
+  },
+  {
+   "word": "a",
+   "start": 42.74,
+   "end": 42.76
+  },
+  {
+   "word": "healthy",
+   "start": 42.76,
+   "end": 43.02
+  },
+  {
+   "word": "bull",
+   "start": 43.02,
+   "end": 43.26
+  },
+  {
+   "word": "elk...",
+   "start": 43.26,
+   "end": 43.62
+  },
+  {
+   "word": "until",
+   "start": 44.0,
+   "end": 44.2
+  },
+  {
+   "word": "late",
+   "start": 44.2,
+   "end": 44.4
+  },
+  {
+   "word": "winter,",
+   "start": 44.4,
+   "end": 44.72
+  },
+  {
+   "word": "when",
+   "start": 44.72,
+   "end": 44.92
+  },
+  {
+   "word": "he's",
+   "start": 44.92,
+   "end": 45.08
+  },
+  {
+   "word": "worn",
+   "start": 45.08,
+   "end": 45.22
+  },
+  {
+   "word": "out.",
+   "start": 45.22,
+   "end": 45.56
+  },
+  {
+   "word": "Then",
+   "start": 46.06,
+   "end": 46.22
+  },
+  {
+   "word": "the",
+   "start": 46.22,
+   "end": 46.36
+  },
+  {
+   "word": "wolves",
+   "start": 46.36,
+   "end": 46.54
+  },
+  {
+   "word": "come",
+   "start": 46.54,
+   "end": 46.76
+  },
+  {
+   "word": "back.",
+   "start": 46.76,
+   "end": 47.1
+  }
+ ]
+}

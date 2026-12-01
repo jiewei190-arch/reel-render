@@ -6,7 +6,7 @@
  "style": "toon",
  "voiceover": "input/voiceover.wav",
  "script": "input/script.txt",
- "duration": 50.4,
+ "duration": 47.72,
  "captions": true,
  "bars": null,
  "fadeIn": 0.0,
@@ -27,6 +27,15 @@
   "goldColor": "#ffffff",
   "size": 92,
   "upper": true,
-  "gold": []
+  "gold": [
+   "700pound",
+   "700",
+   "110",
+   "35",
+   "4",
+   "fails",
+   "winner",
+   "wins"
+  ]
  }
 }

@@ -84,7 +84,7 @@ export function tapeCard(g, age, o) {
     g.save(); g.globalAlpha = a; g.translate((1 - a) * 40, 0);
     T(g, rw[0], x0 + 40, yy - 22, 34, { align: 'left', color: 'rgba(255,255,255,.7)', stroke: 6 });
     T(g, rw[1], x0 + 40, yy + 34, 74, { align: 'left', color: YEL, stroke: 12 });
-    if (rw[2]) T(g, rw[2], x0 + w - 40, yy + 38, 34, { align: 'right', color: '#fff', stroke: 6 });
+    if (rw[2]) T(g, rw[2], x0 + w - 40, yy - 22, 32, { align: 'right', color: '#fff', stroke: 6 });
     if (i < rows.length - 1) { g.fillStyle = 'rgba(255,255,255,.12)'; g.fillRect(x0 + 40, yy + 92, w - 80, 3); }
     g.restore();
   });
@@ -131,7 +131,7 @@ export function dizzy(g, st, p, age, o = {}) {
 export function dust(g, st, puffs, t) {
   for (const [x, z, t0, sz = 1] of puffs) { const age = t - t0; if (age < 0 || age > 1.1) continue; const k = age / 1.1;
     for (let i = 0; i < 6; i++) { const ang = (i / 6) * Math.PI * 2, d = (0.3 + k * 1.3) * sz; const a = project(st, [x + Math.cos(ang) * d, 0.2 + k * 0.6 * sz, z + Math.sin(ang) * d * 0.6]);
-      const r = clamp(a.s * (0.28 + k * 0.35) * sz, 6, 140); g.globalAlpha = 0.75 * (1 - k); g.fillStyle = '#e8dcc0'; g.strokeStyle = 'rgba(80,60,40,.5)'; g.lineWidth = 3; g.beginPath(); g.arc(a.x, a.y, r, 0, 7); g.fill(); g.stroke(); }
+      const r = clamp(a.s * (0.28 + k * 0.35) * sz, 6, 140); g.globalAlpha = 0.5 * (1 - k); g.fillStyle = '#e8dcc0'; g.strokeStyle = 'rgba(80,60,40,.5)'; g.lineWidth = 3; g.beginPath(); g.arc(a.x, a.y, r, 0, 7); g.fill(); g.stroke(); }
     g.globalAlpha = 1; }
 }
 

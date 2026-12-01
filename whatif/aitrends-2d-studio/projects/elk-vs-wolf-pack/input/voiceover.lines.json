@@ -1,0 +1,227 @@
+{
+ "voice": "chatterbox default (built-in, no cloning)",
+ "exaggeration": 0.3,
+ "cfg_weight": 0.3,
+ "seeds_tried": [
+  7,
+  11,
+  23
+ ],
+ "gap": 0.3,
+ "section": 1.4,
+ "lead": 0.15,
+ "beat": 0.7,
+ "sr": 24000,
+ "duration": 47.373,
+ "render_s": 376.3,
+ "qa_fail_lines": [],
+ "lines": [
+  {
+   "n": 1,
+   "text": "A 700-pound bull elk... versus a wolf pack. Who wins?",
+   "start": 0.05,
+   "parts": [
+    {
+     "tts": "A seven hundred-pound bull elk...",
+     "seed": 7,
+     "heard": "a 700-pound bull elk.",
+     "wrong_words": 0,
+     "qa": "ok"
+    },
+    {
+     "tts": "versus a wolf pack. Who wins?",
+     "seed": 7,
+     "heard": "versus a wolf pack. Who wins?",
+     "wrong_words": 0,
+     "qa": "ok"
+    }
+   ],
+   "end": 3.72
+  },
+  {
+   "n": 2,
+   "text": "In the red corner: the bull elk. About 700 pounds, and 5 feet tall at the shoulder.",
+   "start": 3.86,
+   "parts": [
+    {
+     "tts": "In the red corner: the bull elk. About seven hundred pounds, and five feet tall at the shoulder.",
+     "seed": 7,
+     "heard": "In the red corner, the bull elk, about 700 pounds and 5 feet tall at the shoulder.",
+     "wrong_words": 0,
+     "qa": "ok"
+    }
+   ],
+   "end": 8.245
+  },
+  {
+   "n": 3,
+   "text": "His weapon: antlers about 5 feet long, weighing around 30 pounds.",
+   "start": 8.385,
+   "parts": [
+    {
+     "tts": "His weapon: antlers about five feet long, weighing around thirty pounds.",
+     "seed": 7,
+     "heard": "His weapon, antlers about five feet long, weighing around 30 pounds.",
+     "wrong_words": 0,
+     "qa": "ok"
+    }
+   ],
+   "end": 12.246
+  },
+  {
+   "n": 4,
+   "text": "In the blue corner: the gray wolf. About 110 pounds, with a top speed of about 35 miles an hour.",
+   "start": 12.386,
+   "parts": [
+    {
+     "tts": "In the blue corner: the gray wolf. About one hundred ten pounds, with a top speed of about thirty-five miles an hour.",
+     "seed": 7,
+     "heard": "In the blue corner, the gray wolf, about 110 pounds with a top speed of about 35 miles an hour.",
+     "wrong_words": 0,
+     "qa": "ok"
+    }
+   ],
+   "end": 17.73
+  },
+  {
+   "n": 5,
+   "text": "And he never fights alone.",
+   "start": 17.87,
+   "parts": [
+    {
+     "tts": "And he never fights alone.",
+     "seed": 7,
+     "heard": "and he never fights alone.",
+     "wrong_words": 0,
+     "qa": "ok"
+    }
+   ],
+   "end": 19.079
+  },
+  {
+   "n": 6,
+   "text": "Round one. The pack tests the herd, hunting for the weakest.",
+   "start": 19.339,
+   "parts": [
+    {
+     "tts": "Round one. The pack tests the herd, hunting for the weakest.",
+     "seed": 7,
+     "heard": "Round one, the pack tests the herd hunting for the weakest.",
+     "wrong_words": 0,
+     "qa": "ok"
+    }
+   ],
+   "end": 22.374
+  },
+  {
+   "n": 7,
+   "text": "Round two. A healthy bull stands his ground. Antlers down.",
+   "start": 22.514,
+   "parts": [
+    {
+     "tts": "Round two. A healthy bull stands his ground. Antlers down.",
+     "seed": 23,
+     "heard": "Round two, a healthy bull stands his ground. Antlers down.",
+     "wrong_words": 0,
+     "qa": "ok"
+    }
+   ],
+   "end": 25.444
+  },
+  {
+   "n": 8,
+   "text": "Round three. Get too close, and he punches with his front hooves.",
+   "start": 25.584,
+   "parts": [
+    {
+     "tts": "Round three. Get too close, and he punches with his front hooves.",
+     "seed": 7,
+     "heard": "Round 3. Get too close, and he punches with his front hooves.",
+     "wrong_words": 0,
+     "qa": "ok"
+    }
+   ],
+   "end": 28.514
+  },
+  {
+   "n": 9,
+   "text": "Wolves have been killed trying to bring down elk.",
+   "start": 28.654,
+   "parts": [
+    {
+     "tts": "Wolves have been killed trying to bring down elk.",
+     "seed": 7,
+     "heard": "Wolves have been killed trying to bring down elk.",
+     "wrong_words": 0,
+     "qa": "ok"
+    }
+   ],
+   "end": 30.679
+  },
+  {
+   "n": 10,
+   "text": "Here's the twist... a bigger pack doesn't help. Past 4 wolves, success levels off. The extras slack off.",
+   "start": 30.969,
+   "parts": [
+    {
+     "tts": "Here's the twist...",
+     "seed": 7,
+     "heard": "Here's the twist.",
+     "wrong_words": 0,
+     "qa": "ok"
+    },
+    {
+     "tts": "a bigger pack doesn't help. Past four wolves, success levels off. The extras slack off.",
+     "seed": 11,
+     "heard": "A bigger pack doesn't help. Past four wolves, success levels off. The extras slack off.",
+     "wrong_words": 0,
+     "qa": "ok"
+    }
+   ],
+   "end": 37.167
+  },
+  {
+   "n": 11,
+   "text": "So in most real encounters, the hunt fails, and the wolves go after calves or weaker elk instead.",
+   "start": 37.307,
+   "parts": [
+    {
+     "tts": "So in most real encounters, the hunt fails, and the wolves go after calves or weaker elk instead.",
+     "seed": 7,
+     "heard": "So in most real encounters, the hunt fails, and the wolves go after calves or weaker elk instead.",
+     "wrong_words": 0,
+     "qa": "ok"
+    }
+   ],
+   "end": 41.737
+  },
+  {
+   "n": 12,
+   "text": "The winner: a healthy bull elk... until late winter, when he's worn out. Then the wolves come back.",
+   "start": 42.077,
+   "parts": [
+    {
+     "tts": "The winner: a healthy bull elk...",
+     "seed": 7,
+     "heard": "The winner, a healthy bull elk,",
+     "wrong_words": 0,
+     "qa": "ok"
+    },
+    {
+     "tts": "until late winter, when he's worn out. Then the wolves come back.",
+     "seed": 7,
+     "heard": "until late winter when he's worn out. Then the wolves come back.",
+     "wrong_words": 0,
+     "qa": "ok"
+    }
+   ],
+   "end": 47.273
+  }
+ ],
+ "post": {
+  "from": "voiceover_raw.wav",
+  "atempo": 1.08,
+  "gap": 0.14,
+  "max_internal_silence": 0.3
+ }
+}

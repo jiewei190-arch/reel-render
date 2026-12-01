@@ -10,4 +10,4 @@
 9. Wolves have been killed trying to bring down elk.
 10. Here's the twist... a bigger pack doesn't help. Past 4 wolves, success levels off. The extras slack off.
 11. So in most real encounters, the hunt fails, and the wolves go after calves or weaker elk instead.
-12. Winner: the healthy bull... until late winter, when he's worn out. Then the wolves come back.
+12. The winner: a healthy bull elk... until late winter, when he's worn out. Then the wolves come back.

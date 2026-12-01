@@ -23,11 +23,12 @@ function base(T, id, o = {}) {
   return { stage: st, set, elk: P.elk, w: P.wolves, herd: P.herd };
 }
 // FRAME 1 layout: reused by the last shot so the ending loops straight back into the opening
-const F1 = { elk: [-2.5, 0.2], wolves: [[2.3, 0.9], [3.6, -1.0], [4.7, 0.6]] };
-const F1CAM = { pos: [0.3, 1.25, 11.2], look: [0.3, 1.45, 0], fov: 40 };
+const F1 = { elk: [-1.35, 1.3], elkRy: R * 0.62, wolves: [[0.9, 3.0], [2.3, 1.0], [2.6, -1.9]] };
+const F1CAM = { pos: [0.2, 1.9, 13.6], look: [0.2, 2.6, 0], fov: 44 };
+const faceTo = (a, b) => Math.atan2(b[0] - a[0], b[1] - a[1]);
 function frame1Pose(s, t) {
-  place(s.elk, ...F1.elk, R); s.elk.anim([{ clip: 'Idle', t: t + 0.4 }]);
-  s.w.forEach((w, i) => { place(w, ...F1.wolves[i], -R - 0.12 * (i - 1)); w.anim([{ clip: 'Idle_2_HeadLow', t: t + i * 0.9 }]); });
+  place(s.elk, ...F1.elk, F1.elkRy); s.elk.anim([{ clip: 'Idle', t: t + 0.4 }]);
+  s.w.forEach((w, i) => { place(w, ...F1.wolves[i], faceTo(F1.wolves[i], F1.elk)); w.anim([{ clip: 'Idle_2_HeadLow', t: t + i * 0.9 }]); });
 }
 
 // ---------------------------------------------------------------- s01: frame 1 — squared up + WHO WINS?
@@ -35,7 +36,7 @@ registerShot('s01', { kind: '3d',
   init(T) { return base(T, 's01'); },
   draw(s, t, info) {
     frame1Pose(s, t);
-    const d = drift(t, 0.04, 2); camMove(s.stage, t, [[0, F1CAM], [info.dur, { pos: [0.3 + d[0], 1.25, 9.6], look: [0.3, 1.5, 0], fov: 40 }]]);
+    const d = drift(t, 0.04, 2); camMove(s.stage, t, [[0, F1CAM], [info.dur, { pos: [0.2 + d[0], 1.8, 12.6], look: [0.2, 2.5, 0], fov: 44 }]]);
   },
   overlay(g, t) { titleCard(g, t, { static: true }); },
 });
@@ -45,7 +46,7 @@ registerShot('s02', { kind: '3d',
   init(T) { return base(T, 's02', { target: [-1, 0, 0] }); },
   draw(s, t, info) {
     place(s.elk, -0.6, 0, R * 0.55); s.elk.anim([{ clip: 'Idle_2', t: t + 0.8 }]);
-    camMove(s.stage, t, [[0, { pos: [2.6, 1.3, 7.6], look: [-0.4, 1.9, 0], fov: 38 }], [info.dur, { pos: [1.6, 1.0, 6.8], look: [-0.4, 1.9, 0], fov: 38 }]]);
+    camMove(s.stage, t, [[0, { pos: [2.6, 1.0, 9.4], look: [-0.4, 3.1, 0], fov: 40 }], [info.dur, { pos: [1.8, 0.9, 8.6], look: [-0.4, 3.1, 0], fov: 40 }]]);
   },
   overlay(g, t, info) { tapeCard(g, t - 0.1, { corner: 'RED CORNER', name: 'BULL ELK', color: RED, side: -1, y: 250,
     rows: [['WEIGHT', 'ABOUT 700 LB', 'adult bull'], ['HEIGHT', 'ABOUT 5 FT', 'at the shoulder']] }); },
@@ -58,7 +59,7 @@ registerShot('s03', { kind: '3d',
     const hb = at(info, 'antlers', 0.6);
     place(s.elk, -0.4, 0, R * 0.35);
     s.elk.anim(t > hb && t < hb + 0.8 ? [{ clip: 'Attack_Headbutt', t: t - hb, loop: false }] : [{ clip: 'Idle', t: t + 1.7 }]);
-    camMove(s.stage, t, [[0, { pos: [2.3, 0.7, 5.4], look: [-0.2, 2.6, 0.6], fov: 40 }], [info.dur, { pos: [1.6, 0.8, 4.9], look: [-0.2, 2.6, 0.6], fov: 40 }]]);
+    camMove(s.stage, t, [[0, { pos: [2.4, 1.4, 7.0], look: [-0.3, 3.7, 0.4], fov: 40 }], [info.dur, { pos: [1.8, 1.4, 6.4], look: [-0.3, 3.7, 0.4], fov: 40 }]]);
   },
   overlay(g, t) { tapeCard(g, t - 0.1, { corner: 'SPECIAL WEAPON', name: 'ANTLERS', color: RED, side: -1, y: 250,
     rows: [['LENGTH', 'ABOUT 5 FT', 'per antler, typical bull'], ['WEIGHT', 'ABOUT 30 LB', 'the pair']] }); },
@@ -71,21 +72,21 @@ registerShot('s04', { kind: '3d',
     const w = s.w[0], k = ease.out(prog(t, 0, 1.6));
     place(w, lerp(3.2, 0.9, k), lerp(-2.5, 0.4, k), -R * lerp(0.95, 0.45, k));
     w.anim(k < 1 ? [{ clip: 'Walk', t, w: 1 - prog(t, 1.2, 1.6) }, { clip: 'Idle', t, w: prog(t, 1.2, 1.6) }] : [{ clip: 'Idle', t }]);
-    camMove(s.stage, t, [[0, { pos: [-1.2, 0.8, 6.6], look: [1.0, 1.0, 0], fov: 38 }], [info.dur, { pos: [-1.0, 0.7, 5.6], look: [1.0, 1.0, 0], fov: 38 }]]);
+    camMove(s.stage, t, [[0, { pos: [-1.2, 0.8, 7.0], look: [1.0, 1.8, 0], fov: 40 }], [info.dur, { pos: [-1.0, 0.7, 6.2], look: [1.0, 1.8, 0], fov: 40 }]]);
   },
   overlay(g, t) { tapeCard(g, t - 0.1, { corner: 'BLUE CORNER', name: 'GRAY WOLF', color: BLUE, side: 1, y: 250,
-    rows: [['WEIGHT', 'ABOUT 110 LB', 'avg. Yellowstone male'], ['TOP SPEED', 'ABOUT 35 MPH', '']] }); },
+    rows: [['WEIGHT', 'ABOUT 110 LB', 'average male'], ['TOP SPEED', 'ABOUT 35 MPH', 'NPS Yellowstone']] }); },
 });
 
 // ---------------------------------------------------------------- s05: "and he never fights alone" — the pack arrives
 registerShot('s05', { kind: '3d',
   init(T) { return base(T, 's05'); },
   draw(s, t, info) {
-    place(s.elk, -4.2, 1.2, R * 0.9); s.elk.anim([{ clip: 'Idle_2', t }]);
-    const spots = [[1.4, 0.8], [2.6, -0.8], [3.0, 1.9], [4.0, 0.3], [4.6, -1.8], [5.4, 1.4]];
+    place(s.elk, -2.4, 2.0, R * 0.8); s.elk.anim([{ clip: 'Idle_2', t }]);
+    const spots = [[0.6, 0.8], [1.6, -0.9], [2.0, 2.0], [2.8, 0.4], [3.2, -2.0], [3.6, 1.6]];
     s.w.forEach((w, i) => { const t0 = i === 0 ? -5 : 0.05 + i * 0.12, k = ease.out(prog(t, t0, t0 + 1.0)); const [x, z] = spots[i];
       place(w, lerp(x + 9, x, k), lerp(z - 3, z, k), -R + 0.25 * (1 - k)); w.anim(k < 1 ? [{ clip: 'Gallop', t: t + i * 0.2 }] : [{ clip: 'Idle_2_HeadLow', t: t + i }]); });
-    camMove(s.stage, t, [[0, { pos: [1.5, 1.1, 6.0], look: [1.6, 1.0, 0], fov: 40 }], [0.9, { pos: [1.0, 2.6, 12.5], look: [1.0, 1.0, 0], fov: 40 }], [info.dur, { pos: [0.9, 2.7, 12.0], look: [1.0, 1.0, 0], fov: 40 }]]);
+    camMove(s.stage, t, [[0, { pos: [1.5, 1.1, 6.0], look: [1.6, 1.0, 0], fov: 40 }], [0.9, { pos: [0.6, 3.2, 14.5], look: [1.2, 1.6, 0], fov: 42 }], [info.dur, { pos: [1.1, 3.2, 14.0], look: [1.2, 1.6, 0], fov: 42 }]]);
   },
   overlay(g, t, info, s) { dust(g, s.stage, s.w.slice(1).map((w, i) => [w.position.x, w.position.z, 0.9 + i * 0.12, 0.8]).filter(p => t > p[2]), t); },
 });
@@ -115,7 +116,7 @@ registerShot('s07', { kind: '3d',
     const back = ease.out(prog(t, down + 0.1, down + 0.9));
     s.w.forEach((w, i) => { const z = -1.5 + i * 1.1, x = 1.6 + (i % 2) * 1.2 + back * (0.9 + i * 0.2);
       place(w, x, z, -R + (i - 1.5) * 0.12); w.anim(back > 0 && back < 1 ? [{ clip: 'Idle_HitReact1', t: (t - down) * 0.8, loop: false }] : [{ clip: 'Idle_2_HeadLow', t: t + i }]); });
-    camMove(s.stage, t, [[0, { pos: [-0.2, 1.0, 9.6], look: [-0.2, 1.3, 0], fov: 40 }], [down, { pos: [-0.6, 0.8, 8.4], look: [-0.6, 1.4, 0], fov: 40 }], [info.dur, { pos: [-1.0, 0.7, 7.0], look: [-1.2, 1.5, 0], fov: 40 }]]);
+    camMove(s.stage, t, [[0, { pos: [-0.2, 1.0, 11.6], look: [-0.2, 2.4, 0], fov: 40 }], [down, { pos: [-0.6, 0.9, 10.4], look: [-0.6, 2.4, 0], fov: 40 }], [info.dur, { pos: [-1.0, 0.8, 9.2], look: [-1.0, 2.4, 0], fov: 40 }]]);
     shakeCam(s.stage, t, [{ fx: 'shake', at: down, amp: 0.05, dur: 0.3 }]);
   },
   overlay(g, t, info, s) { roundBanner(g, t - 0.05, 2, { dur: 1.4, sub: 'STANDING HIS GROUND' }); const down = at(info, 'antlers', info.dur * 0.6); dust(g, s.stage, [[-1.2, 0.2, down, 1.2]], t); },
@@ -134,7 +135,7 @@ registerShot('s08', { kind: '3d',
     place(w, lerp(2.4, 0.4, inK) + outK * 2.6, 0.2, -R);
     w.anim(t < hit - 1.0 ? [{ clip: 'Idle_2_HeadLow', t }] : t < hit ? [{ clip: 'Attack', t: (t - (hit - 1.0)) * 1.1, loop: false }] : t < hit + 0.7 ? [{ clip: 'Idle_HitReact2', t: t - hit, loop: false }] : [{ clip: 'Idle', t: t - hit }]);
     place(w2, 3.8, -1.6, -R - 0.2); w2.anim([{ clip: 'Idle_2_HeadLow', t: t + 1 }]);
-    camMove(s.stage, t, [[0, { pos: [0.4, 0.9, 7.6], look: [0.2, 1.2, 0], fov: 40 }], [hit, { pos: [0.3, 0.8, 6.4], look: [0.2, 1.2, 0], fov: 40 }], [info.dur, { pos: [0.7, 1.0, 7.4], look: [0.6, 1.2, 0], fov: 40 }]]);
+    camMove(s.stage, t, [[0, { pos: [0.4, 1.0, 9.6], look: [0.4, 2.2, 0], fov: 40 }], [hit, { pos: [0.3, 0.9, 8.4], look: [0.3, 2.1, 0], fov: 40 }], [info.dur, { pos: [0.7, 1.0, 9.2], look: [0.7, 2.2, 0], fov: 40 }]]);
     shakeCam(s.stage, t, [{ fx: 'shake', at: hit, amp: 0.1, dur: 0.35 }]);
   },
   overlay(g, t, info, s) {
@@ -157,7 +158,7 @@ registerShot('s09', { kind: '3d',
     place(w, lerp(2.0, 0.9, inK) + outK * 1.8 + flee * 7, lerp(1.4, 0.9, inK), t < hit + 0.9 ? -R - 0.3 : R);
     w.anim(t < hit ? [{ clip: t < hit - 0.9 ? 'Idle_2_HeadLow' : 'Attack', t: t < hit - 0.9 ? t : t - (hit - 0.9), loop: t < hit - 0.9 }] : t < hit + 0.9 ? [{ clip: 'Idle_HitReact1', t: (t - hit) * 0.7, loop: false }] : [{ clip: 'Gallop', t }]);
     s.w.slice(1).forEach((x, i) => { place(x, 3.6 + i * 1.2, -1.4 - i * 0.9, -R); x.anim([{ clip: t < hit + 0.3 ? 'Idle_2_HeadLow' : 'Idle_HitReact2', t: t < hit + 0.3 ? t + i : t - hit - 0.3, loop: t < hit + 0.3 }]); });
-    camMove(s.stage, t, [[0, { pos: [2.6, 1.4, 7.4], look: [0.3, 1.3, 0], fov: 40 }], [info.dur, { pos: [1.6, 1.2, 8.6], look: [0.6, 1.2, 0], fov: 40 }]]);
+    camMove(s.stage, t, [[0, { pos: [2.6, 1.4, 9.0], look: [0.5, 2.1, 0], fov: 40 }], [info.dur, { pos: [1.8, 1.3, 10.0], look: [0.8, 2.0, 0], fov: 40 }]]);
     shakeCam(s.stage, t, [{ fx: 'shake', at: hit, amp: 0.08, dur: 0.3 }]);
   },
   overlay(g, t, info, s) { const hit = at(info, 'killed', 0.9) + 0.1; impact(g, s.stage, [0.4, 1.5, 0.8], t - hit, { size: 1.0, rot: -0.3 }); dust(g, s.stage, [[1.6, 1.0, hit + 0.2, 1], [3.5, 1.0, hit + 1.2, 1]], t); },
@@ -195,7 +196,7 @@ registerShot('s11', { kind: '3d',
     const go = at(info, 'fails', info.dur * 0.35);
     s.w.forEach((w, i) => { const k = prog(t, go + i * 0.15, go + i * 0.15 + 2.8), turn = ease.inOut(prog(t, go + i * 0.15 - 0.3, go + i * 0.15 + 0.2));
       place(w, 1.8 + (i % 2) * 1.1 + k * 9, -1.5 + i * 1.1 - k * 4, -R + turn * (Math.PI * 0.85)); w.anim([{ clip: turn < 0.5 ? 'Idle_2_HeadLow' : 'Walk', t: t * (1 + i * 0.05) }]); });
-    camMove(s.stage, t, [[0, { pos: [-0.4, 1.4, 10.0], look: [0.4, 1.2, 0], fov: 40 }], [info.dur, { pos: [-1.8, 1.1, 8.0], look: [-0.8, 1.5, 0], fov: 40 }]]);
+    camMove(s.stage, t, [[0, { pos: [-0.4, 1.4, 11.5], look: [0.4, 2.2, 0], fov: 40 }], [info.dur, { pos: [-1.8, 1.2, 9.5], look: [-0.8, 2.4, 0], fov: 40 }]]);
   },
   overlay(g, t, info) { const m = at(info, 'most', 0.4), f = at(info, 'fails', info.dur * 0.35);
     stamp(g, t - m, 'IN MOST REAL ENCOUNTERS', t > f ? 'THE HUNT FAILS' : '…', { y: 330, size2: 100 }); },
@@ -207,12 +208,12 @@ registerShot('s12', { kind: '3d',
   draw(s, t, info) {
     const winter = at(info, 'late', info.dur * 0.35), back = at(info, 'back', info.dur * 0.8) - 1.2, dur = info.dur;
     s.set.setSnow(ease.inOut(prog(t, winter, winter + 1.2)) * 0.7);
-    place(s.elk, ...F1.elk, R);
+    place(s.elk, ...F1.elk, F1.elkRy);
     s.elk.anim(t < winter ? [{ clip: 'Idle_2', t }] : [{ clip: 'Idle_Headlow', t: (t - winter) * 0.6 }]);   // worn out: head low, slow breaths
     s.w.forEach((w, i) => { const k = ease.out(prog(t, back + i * 0.15, dur - 0.25)); const [x, z] = F1.wolves[i];
-      place(w, lerp(x + 7, x, k), z, -R - 0.12 * (i - 1)); w.anim(k < 0.98 ? [{ clip: 'Walk', t: t + i * 0.3 }] : [{ clip: 'Idle_2_HeadLow', t: t + i * 0.9 - dur }]); });
+      place(w, lerp(x + 7, x, k), z, k < 0.9 ? -R : faceTo(F1.wolves[i], F1.elk)); w.anim(k < 0.98 ? [{ clip: 'Walk', t: t + i * 0.3 }] : [{ clip: 'Idle_2_HeadLow', t: t + i * 0.9 - dur }]); });
     // settle exactly on frame 1's camera at the end (loop)
-    camMove(s.stage, t, [[0, { pos: [-1.8, 1.5, 7.0], look: [-2.2, 1.9, 0], fov: 40 }], [winter, { pos: [-1.6, 1.4, 7.6], look: [-2.0, 1.8, 0], fov: 40 }], [back + 0.4, { pos: [-0.4, 1.3, 9.6], look: [-0.6, 1.6, 0], fov: 40 }], [dur - 0.05, F1CAM]]);
+    camMove(s.stage, t, [[0, { pos: [-0.6, 1.5, 8.2], look: [-1.2, 2.0, 1.3], fov: 40 }], [winter, { pos: [-0.5, 1.5, 8.8], look: [-1.1, 1.9, 1.3], fov: 40 }], [back + 0.4, { pos: [0.0, 1.6, 11.6], look: [-0.2, 1.4, 0.4], fov: 42 }], [dur - 0.05, F1CAM]]);
   },
   overlay(g, t, info) {
     const win = at(info, 'winner', 0.1), winter = at(info, 'late', info.dur * 0.35), dur = info.dur;

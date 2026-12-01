@@ -1,65 +1,321 @@
 {
- "duration": 50.4,
+ "duration": 47.72,
  "shots": [
   {
    "id": "s01",
-   "start": 0,
-   "end": 3.6
+   "start": 0.0,
+   "end": 3.82,
+   "line": "A 700-pound bull elk... versus a wolf pack. Who wins?",
+   "sfx": [
+    {
+     "name": "toon3d:riser",
+     "gain": -16,
+     "at": 0.0
+    },
+    {
+     "name": "toon3d:impact",
+     "gain": -9,
+     "word": "wins",
+     "offset": -0.05
+    },
+    {
+     "name": "toon3d:crowd",
+     "gain": -16,
+     "word": "wins",
+     "offset": 0.1
+    }
+   ]
   },
   {
    "id": "s02",
-   "start": 3.6,
-   "end": 8.2
+   "start": 3.82,
+   "end": 8.28,
+   "line": "In the red corner: the bull elk. About 700 pounds, and 5 feet tall at the shoulder.",
+   "sfx": [
+    {
+     "name": "toon3d:whoosh",
+     "gain": -12,
+     "at": 0.0
+    },
+    {
+     "name": "toon3d:stamp",
+     "gain": -12,
+     "at": 0.45
+    },
+    {
+     "name": "toon3d:pop",
+     "gain": -14,
+     "at": 0.8
+    }
+   ],
+   "in": {
+    "type": "flash"
+   }
   },
   {
    "id": "s03",
-   "start": 8.2,
-   "end": 12.2
+   "start": 8.28,
+   "end": 12.24,
+   "line": "His weapon: antlers about 5 feet long, weighing around 30 pounds.",
+   "sfx": [
+    {
+     "name": "toon3d:whoosh",
+     "gain": -12,
+     "at": 0.0
+    },
+    {
+     "name": "toon3d:swoosh",
+     "gain": -10,
+     "word": "antlers"
+    },
+    {
+     "name": "toon3d:pop",
+     "gain": -14,
+     "at": 0.8
+    }
+   ]
   },
   {
    "id": "s04",
-   "start": 12.2,
-   "end": 17.8
+   "start": 12.24,
+   "end": 17.76,
+   "line": "In the blue corner: the gray wolf. About 110 pounds, with a top speed of about 35 miles an hour.",
+   "sfx": [
+    {
+     "name": "toon3d:whoosh",
+     "gain": -12,
+     "at": 0.0
+    },
+    {
+     "name": "toon3d:stamp",
+     "gain": -12,
+     "at": 0.45
+    },
+    {
+     "name": "toon3d:footsteps",
+     "gain": -20,
+     "at": 0.1
+    }
+   ],
+   "in": {
+    "type": "flash"
+   }
   },
   {
    "id": "s05",
-   "start": 17.8,
-   "end": 19.6
+   "start": 17.76,
+   "end": 19.36,
+   "line": "And he never fights alone.",
+   "sfx": [
+    {
+     "name": "toon3d:rumble",
+     "gain": -12,
+     "at": 0.0
+    },
+    {
+     "name": "toon3d:crowd",
+     "gain": -15,
+     "word": "alone",
+     "offset": 0.1
+    }
+   ]
   },
   {
    "id": "s06",
-   "start": 19.6,
-   "end": 23.2
+   "start": 19.36,
+   "end": 22.46,
+   "line": "Round one. The pack tests the herd, hunting for the weakest.",
+   "sfx": [
+    {
+     "name": "toon3d:bell",
+     "gain": -8,
+     "at": 0.05
+    },
+    {
+     "name": "toon3d:whoosh",
+     "gain": -14,
+     "at": 0.05
+    }
+   ],
+   "in": {
+    "type": "whipBlur",
+    "dir": 1
+   }
   },
   {
    "id": "s07",
-   "start": 23.2,
-   "end": 26.4
+   "start": 22.46,
+   "end": 25.54,
+   "line": "Round two. A healthy bull stands his ground. Antlers down.",
+   "sfx": [
+    {
+     "name": "toon3d:bell",
+     "gain": -8,
+     "at": 0.05
+    },
+    {
+     "name": "toon3d:thud",
+     "gain": -8,
+     "word": "antlers"
+    },
+    {
+     "name": "toon3d:crowd",
+     "gain": -14,
+     "word": "down",
+     "offset": 0.15
+    }
+   ]
   },
   {
    "id": "s08",
-   "start": 26.4,
-   "end": 30.4
+   "start": 25.54,
+   "end": 28.76,
+   "line": "Round three. Get too close, and he punches with his front hooves.",
+   "sfx": [
+    {
+     "name": "toon3d:bell",
+     "gain": -8,
+     "at": 0.05
+    },
+    {
+     "name": "toon3d:punch",
+     "gain": -6,
+     "word": "punches",
+     "offset": 0.15
+    },
+    {
+     "name": "toon3d:impact",
+     "gain": -10,
+     "word": "punches",
+     "offset": 0.17
+    },
+    {
+     "name": "toon3d:crowd",
+     "gain": -11,
+     "word": "hooves",
+     "offset": 0.1
+    },
+    {
+     "name": "toon3d:boing",
+     "gain": -14,
+     "word": "hooves",
+     "offset": 0.35
+    }
+   ]
   },
   {
    "id": "s09",
-   "start": 30.4,
-   "end": 33.4
+   "start": 28.76,
+   "end": 30.9,
+   "line": "Wolves have been killed trying to bring down elk.",
+   "sfx": [
+    {
+     "name": "toon3d:swoosh",
+     "gain": -10,
+     "word": "killed",
+     "offset": -0.2
+    },
+    {
+     "name": "toon3d:punch",
+     "gain": -7,
+     "word": "killed",
+     "offset": 0.1
+    },
+    {
+     "name": "toon3d:gasp",
+     "gain": -12,
+     "word": "bring"
+    }
+   ]
   },
   {
    "id": "s10",
-   "start": 33.4,
-   "end": 39.4
+   "start": 30.9,
+   "end": 37.22,
+   "line": "Here's the twist... a bigger pack doesn't help. Past 4 wolves, success levels off. The extras slack off.",
+   "sfx": [
+    {
+     "name": "toon3d:suspense",
+     "gain": -14,
+     "at": 0.0
+    },
+    {
+     "name": "toon3d:stamp",
+     "gain": -9,
+     "word": "twist"
+    },
+    {
+     "name": "toon3d:pop",
+     "gain": -12,
+     "word": "4"
+    },
+    {
+     "name": "toon3d:boing",
+     "gain": -14,
+     "word": "slack"
+    }
+   ],
+   "in": {
+    "type": "whipBlur",
+    "dir": 1
+   }
   },
   {
    "id": "s11",
-   "start": 39.4,
-   "end": 44.4
+   "start": 37.22,
+   "end": 41.96,
+   "line": "So in most real encounters, the hunt fails, and the wolves go after calves or weaker elk instead.",
+   "sfx": [
+    {
+     "name": "toon3d:whoosh",
+     "gain": -12,
+     "word": "most"
+    },
+    {
+     "name": "toon3d:stamp",
+     "gain": -9,
+     "word": "fails"
+    },
+    {
+     "name": "toon3d:footsteps",
+     "gain": -20,
+     "word": "wolves"
+    }
+   ]
   },
   {
    "id": "s12",
-   "start": 44.4,
-   "end": 50.4
+   "start": 41.96,
+   "end": 47.72,
+   "line": "The winner: a healthy bull elk... until late winter, when he's worn out. Then the wolves come back.",
+   "sfx": [
+    {
+     "name": "toon3d:success",
+     "gain": -9,
+     "word": "winner"
+    },
+    {
+     "name": "toon3d:crowd",
+     "gain": -12,
+     "word": "winner",
+     "offset": 0.25
+    },
+    {
+     "name": "toon3d:wind",
+     "gain": -18,
+     "word": "late",
+     "dur": 3.0
+    },
+    {
+     "name": "toon3d:suspense",
+     "gain": -14,
+     "word": "back",
+     "offset": -0.6
+    }
+   ],
+   "in": {
+    "type": "flash"
+   }
   }
  ]
 }
