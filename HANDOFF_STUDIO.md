@@ -85,6 +85,12 @@ YouTube Partner Program bar doubles on **Feb 1, 2027** (8,000 watch hours / 2,00
 3. **Cloud session `session_01D7r6bCCLWLnTCpqi7Wd2tG`:** claude-animated-shorts kit test, **paused by the owner**. Archive it unless he wants the code-only baseline.
 4. **Creator research:** `research/zelva/` (frames + notes from watching Zelva in Chrome). It may or may not have run.
 
+**Dec 1 update: the Zelva-style experiment is CLOSED.**
+- 4 free cloud SDXL Shorts were built: branches `justinclips/zelva-{petrov-button,annie-niagara,togo-serum-run,garbo-double-agent}`.
+- The owner judged them "nowhere near" the reference. **Decision: stay with Toon 3D.**
+- The code-drawn prototype (`proto/flat2d`) is also dropped. All those sessions are archived.
+- Don't re-propose image-model or code-drawn painted styles unless the owner asks.
+
 ## 7. Ideas queued (not started)
 
 - **Long-form "sleep" video for watch hours:** "2 Hours of the Weirdest True History to Fall Asleep To", built from Justin topics with a calm voice and slow visuals. From the Blake Ryan video: long and sleep content gives high RPM and watch hours. Avoid his copyrighted-footage and ad-spam tactics.
