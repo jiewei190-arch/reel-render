@@ -1,0 +1,520 @@
+## COLD OPEN | The end state | Did the best friend in the MCU really forget everything?
+> Peter Parker is alone.
+= apartment (existing) | peter | back view at the window, city lights, shoulders low | slow push-in, wide | peter parker
+> New apartment. Homemade suit. A city that cheers for Spider-Man, and has never heard of Peter Parker.
+= apartment | — | sewing table, half-stitched suit, mask sketch | insert, slow pan |
+= canyon (city swing) | spidey | swinging past towers at dusk | wide, tracking |
+= newsSet (new) | crowd cut-outs on a screen | a cheering crowd graphic on a TV in a shop window | medium |
+> Across town, Ned Leeds is at his desk. Headset on. Snacks within reach.
+= nedRoom (existing) | nedDesk | seated at the desk, typing, back three-quarter | wide establishing | ned leeds
+= nedRoom | — | headset, monitors glowing, snack wrappers, soda can | insert, slow push |
+> He's the guy in the chair. There's just nobody on the other end.
+= nedRoom | nedDesk | turns to camera, big grin, thumb toward the screen | medium | guy in the chair
+= nedRoom | nedDesk | screen shows an empty "connecting…" call window; grin fades a notch | over-the-shoulder |
+> [pause] Ned was the first friend to learn Peter's secret. He hacked the suit. He opened portals.
+= nedRoom | ned | holds up a brick build, proud | medium |
+= peterRoom (new) | ned | at a laptop, cables to the suit on a chair | medium |
+= lolaHome (new) | ned | sling-ring portal sparks in front of him, eyes wide | close-up |
+> Then a spell wiped Peter out of his life.
+= spell (existing) | — | golden rune rings expand and white-out | wide, fast push |
+= nedRoom | ned | a framed photo on the shelf: Ned and an empty space beside him | insert |
+> So here's the question.
+= hallway (existing) | ned | close-up, eyebrows up, finger raised (index point) | close-up |
+> Did the best friend in the MCU really forget everything?
+= nedRoom | ned | slow push-in on his face, brow 'worried', looking off at the empty chair | slow push-in, close-up |
+= nedRoom | — | the empty second gaming chair, lit by the monitors | static, dolly-in |
+> To answer that, we have to go back. Way back.
+= void (chapter card set) | — | rewind whoosh; calendar pages fly backwards | graphic |
+> To a bedroom, a box of tiny bricks, and a guy crawling across a ceiling.
+= peterRoom | — | a big box of grey bricks on the bed | insert |
+= peterRoom | spidey | upside-down silhouette on the ceiling | low angle |
+
+## CH1 | Meet Ned | Ned shows up at Peter's with the biggest LEGO set he owns — and Peter is about to come home the wrong way.
+> Chapter one. Meet Ned.
+= void | ned | chapter card: "1 · meet ned", Ned pops in with a wave | graphic |
+> Ned Leeds goes to Midtown School of Science and Technology in Queens.
+= schoolExt (new) | classmates | generic science-high-school exterior, morning, students on the steps | wide establishing |
+= hallway | ned | walks toward camera, backpack straps, grin | medium tracking | ned leeds
+> He's smart. He's loud. And he is extremely, extremely into LEGO.
+= classroom (new) | ned | hand shoots up first | medium |
+= hallway | ned, classmates | laughs too loud; classmates turn | wide |
+= nedRoom | ned | arms wide in front of his brick shelf | medium |
+> His best friend is Peter Parker. They eat lunch together, study together, and build things together.
+= cafeteria (new) | peter, ned | lunch trays, sharing a tablet | medium two-shot | best friends
+= classroom | peter, ned | lab partners, goggles on | medium |
+= peterRoom | peter, ned | building bricks on the floor | top-down |
+> For a while, that's the whole friendship. Two nerds and a floor covered in bricks.
+= peterRoom | peter, ned | top-down wide, bricks everywhere | top-down wide |
+= peterRoom | — | someone steps on a brick (sock foot, wince) | insert |
+> In the MCU, Ned is played by Jacob Batalon, and he plays him like a golden retriever who got into a very good school.
+= void | ned | cast card: "ned leeds · played by jacob batalon" (text only, no photo) | graphic |
+= hallway | ned | bounding down the hall, waving at everyone | wide |
+= classroom | ned | wears goggles upside down, beams | close-up |
+> He laughs at his own jokes before he finishes them. He has strong opinions about minifigures. He's the friend who texts you twelve times, and every single one is a link.
+= cafeteria | ned | laughing, can't finish the sentence | close-up |
+= nedRoom | ned | holds up two tiny brick-people, comparing, serious | insert |
+= peterRoom | peter | phone buzzing nonstop on the desk, 12 notifications | insert |
+> Ned's big project is the LEGO Death Star. Thousands of pieces. The kind of set you plan your whole weekend around.
+= nedRoom | ned | heaves a huge grey box onto the desk | medium |
+= nedRoom | — | the box: generic grey ball-shaped station, "thousands of pieces" (our design, no logos) | insert |
+= nedRoom | ned | rubs hands together, schemes | close-up |
+> Here's what matters. Before Spider-Man, before Stark, before the multiverse, Ned is just Peter's friend.
+= cafeteria | peter, ned | fist bump | close-up insert |
+= hallway | peter, ned | walking side by side, no suit in sight | wide tracking |
+> Nobody asked him to be. Nobody paid him. Remember that. It matters at the very end.
+= peterRoom | peter, ned | laughing on the floor | medium |
+= void | — | a sticky note flies in: "remember this" | graphic |
+> And it's about to get a lot more complicated. Because one night, Ned is waiting in Peter's room with that set.
+= peterRoom | ned | sits on Peter's bed, box on his lap, swinging his feet | wide |
+= peterRoom | ned | checks his phone, "where are you?" | close-up |
+> And Peter comes home through the ceiling.
+= peterRoom | spidey | the window slides up; a red-and-blue foot appears, upside down | low angle |
+
+## CH2 | The ceiling | Ned wants in — and he already knows the job title.
+> Chapter two. The ceiling.
+= void | spidey | chapter card: "2 · the ceiling", Spidey hangs upside down into frame | graphic |
+> This is Spider-Man: Homecoming, from 2017. Peter has been sneaking out as Spider-Man after school.
+= void | — | film card: "spider-man: homecoming (2017)" in our tag style, no logo | graphic | homecoming · 2017
+= peterRoom | peter | climbs out of the window with a backpack | medium |
+= canyon | spidey | small swing over a Queens street | wide |
+> He's careful. Mostly.
+= peterRoom | peter | tiptoes, then knocks a lamp | wide |
+> One night he crawls in through his bedroom window, across the ceiling, in the full suit.
+= peterRoom | spidey | crawls across the ceiling, upside down | wide from floor |
+= peterRoom | spidey | close: mask lenses, quiet | close-up, upside down |
+> And then he realizes Ned is sitting right there.
+= peterRoom | ned | on the bed, frozen, mouth 'o' | medium |
+= peterRoom | spidey, ned | two-shot: upside-down Spidey, Ned below | wide |
+> [pause] The set hits the floor.
+= peterRoom | — | slow-motion: grey brick ball falls | insert, high-speed |
+= peterRoom | — | crash: bricks explode across the floor | top-down |
+> Thousands of pieces. Weeks of plans. Gone in one second.
+= peterRoom | ned | stares at the floor, hands still holding air | close-up |
+= peterRoom | — | one brick rolls to a stop | macro insert |
+> Ned doesn't scream. He just looks like a man watching his whole weekend die.
+= peterRoom | ned | single tear, perfectly still | close-up |
+> Fun fact. The crew reportedly went through seven of those sets to get the shot. Somewhere, a LEGO accountant is still crying.
+= void | — | counter graphic: seven grey boxes stack up, "×7" | graphic | ×7
+= void | — | a tiny accountant figure (generic brick-person) weeps into a calculator | graphic |
+= peterRoom | ned | sweeps bricks into a pile, sighing | wide |
+> That's how Ned Leeds finds out his best friend is Spider-Man. Not with a dramatic reveal. With a guy on the ceiling.
+= peterRoom | spidey, ned | Spidey drops to the floor, pulls off the mask: Peter | medium |
+= peterRoom | ned | eyes huge, pointing (index point) | close-up |
+= peterRoom | peter | sheepish shrug, mask in hand | close-up |
+> And Ned does not panic. He does not call anyone. Ned asks questions. A lot of questions.
+= peterRoom | ned | hands up, deep breath | medium |
+= peterRoom | ned | question marks pop over his head, faster and faster | medium, graphic overlay |
+= peterRoom | peter | rubs temples | reaction close-up |
+> About the webs. About the suit. About whether there are other people like him.
+= peterRoom | ned | holds up a web cartridge | insert |
+= peterRoom | ned | pokes the suit's fabric | insert |
+= peterRoom | ned | whispers, hand cupped | close-up |
+> Peter makes him promise to keep it secret. And here's the thing. He does.
+= peterRoom | peter, ned | pinky promise | insert |
+= hallway | ned | zips his lips, throws away the key | close-up |
+> Ned is a terrible liar. He's bad at whispering. And he still keeps it.
+= hallway | ned, classmates | tries to look casual, leaning on a locker; slips | wide |
+= hallway | ned | whispers so loudly the whole hallway turns | wide |
+= hallway | ned | thumbs-up, sweating | close-up |
+> But keeping the secret isn't enough for Ned. He wants a job. And he already knows the title.
+= peterRoom | ned | leans in, hands steepled, serious | close-up |
+= peterRoom | peter | "oh no" face | reaction |
+
+## CH3 | The guy in the chair | For five years, Ned doesn't exist.
+> Chapter three. The guy in the chair.
+= void | ned | chapter card: "3 · the guy in the chair", Ned spins into frame on a chair | graphic |
+> Every heist movie has one. The friend at the computer, headset on, telling the hero which door to go through.
+= heistBoard (new) | — | generic heist blueprint, red string, "the guy in the chair" sticky | insert, pan |
+= nedRoom | nedDesk | headset on, finger raised to the earpiece | close-up |
+= nedRoom | — | monitor: blueprint map, a blinking door icon | insert |
+> Ned wants to be that guy. He says it out loud. Guy in the chair.
+= peterRoom | ned | stands on the bed, arms up | low angle |
+= nedRoom | nedDesk | spins once in the chair, grins | medium | guy in the chair
+> Peter's suit is a gift from Tony Stark. Stark's head of security, Happy Hogan, is supposed to keep an eye on the kid. Mostly he ignores his texts.
+= peterRoom | happy | original design: dark suit, phone buzzing, he sighs and pockets it | medium | happy hogan
+= peterRoom | peter | texting a wall of messages, all "read" | insert |
+> The suit is packed with tech, and most of it is locked behind something called the Training Wheels Protocol. Stark even put a tracker in it.
+= peterRoom | — | the suit laid on the bed, a gift box with a generic "S" ribbon (no logos) | insert |
+= peterRoom | — | holographic padlock pops over the suit | graphic insert |
+= peterRoom | peter | reads a floating "training wheels protocol" panel, unimpressed | close-up | training wheels protocol
+> So on the class trip to Washington, D.C., Ned and Peter hack it. Tracker off. Training wheels off.
+= hotelRoom (new) | peter, ned | laptop on a hotel bed, cables to the suit, both hunched over | medium two-shot | washington, d.c.
+= hotelRoom | — | the holographic padlock shatters | graphic insert |
+= peterRoom | ned | typing fast, tongue out | close-up |
+> Suddenly the suit has an AI voice. And she ends up with a name. Karen.
+= peterRoom | — | a soft voice waveform glows in the mask lenses | insert |
+= peterRoom | peter | gives a little wave to the mask | medium | karen
+> It unlocks hundreds of web combinations. And one friend helped him get all of it.
+= peterRoom | — | a menu of web types scrolls fast | graphic insert |
+= peterRoom | ned | proud, arms crossed | medium |
+> On that same trip, a piece of alien tech in Ned's backpack goes off at the Washington Monument. Ned and his classmates end up trapped in the elevator.
+= monument (new) | — | a generic white obelisk under a blue sky | wide establishing |
+= monument | ned | backpack on the X-ray belt; it glows purple | insert |
+= monumentElevator (new) | ned, classmates | stuck elevator, lights flicker | medium |
+= monumentElevator | ned | hugs his backpack, scared | close-up |
+> And Spider-Man has to climb the outside of the monument to get him out.
+= monument | spidey | climbs the obelisk, tiny against the sky | wide, low angle |
+= monumentElevator | spidey, ned | Spidey reaches in through the hatch | medium |
+> So now Ned has done both sides of the job. The guy in the chair, and the guy in the elevator.
+= void | ned | split screen: Ned in a chair / Ned in an elevator | graphic |
+= monumentElevator | ned | gives a weak thumbs-up | close-up |
+> Then comes the homecoming dance. Peter leaves to stop the villain. Ned stays behind. Outside, Ned even grabs Peter's web-shooter and webs a bad guy by the school buses.
+= schoolExt | ned | night, by yellow buses, fires a web-shooter, eyes shut | medium |
+= schoolExt | — | a generic goon (original design) stuck to a bus by webbing | wide |
+= gym (new) | ned, classmates | dance, paper streamers, disco ball | wide |
+= gym | peter | slips out the side door | medium |
+= gym | ned | alone at the snack table, sees him go | close-up |
+> He sneaks into the school's computer lab and plays guy in the chair for real.
+= computerLab (new) | ned | creeps in, closes the door | wide |
+= computerLab | ned | headset on, map on screen | medium | guy in the chair
+> He gets caught by a teacher. He tells a very bad lie, one we will not repeat. And somehow, the lie works.
+= computerLab | teacher, ned | teacher in the doorway, arms crossed | medium |
+= computerLab | ned | sweating, frozen grin | close-up |
+= computerLab | teacher | shrugs, leaves | wide |
+> By the end of Homecoming, Ned isn't just Peter's best friend. He's crew.
+= rooftop (existing) | spidey, ned | sitting on the edge together, city behind | wide |
+= rooftop | ned | bumps Spidey's shoulder | medium |
+> He even has the title. Self-proclaimed, but still.
+= hallway | ned | taps a homemade name badge: "guy in the chair" | insert |
+> He's the only person in Peter's life who gets both halves of him.
+= hallway | peter, ned | split light: half hallway, half rooftop | graphic medium |
+> Which makes what happens next so strange. Because for five years, Ned doesn't exist.
+= hallway | ned | fades to dust-like particles (soft, non-violent) | medium |
+= void | — | a "5 years" counter spins up | graphic |
+
+## CH4 | Five years and a field trip | Mysterio saves his last trick for after he's gone.
+> Chapter four. Five years and a field trip.
+= void | ned, betty | chapter card: "4 · five years and a field trip", a paper plane flies across | graphic |
+> Between movies, the Snap happens. Half of all life disappears.
+= city (canyon set) | — | the skyline, half the windows go dark | wide |
+= hallway | classmates | half the lockers' owners vanish into particles | wide |
+> Peter and Ned are both among the people who vanish.
+= void | peter, ned | two portrait tags fade out one by one | graphic |
+> Five years later, they come back. Same age. Into a world that kept going without them.
+= gym | ned, classmates | particles reform into people, blinking | wide |
+= hallway | ned | a "five years later" calendar on the wall, Ned scratches his head | medium |
+> At the very end of Avengers: Endgame, when Peter walks back into school, Ned is there to welcome him back. No lines. Just Ned.
+= hallway | peter, ned | run toward each other | wide |
+= hallway | peter, ned | big hug, Ned lifts Peter off the floor | medium |
+> Then comes Spider-Man: Far From Home. Summer trip. Europe. Venice, then Prague, then London. Peter makes a few extra stops on his own, but that's his problem.
+= void | — | film card: "spider-man: far from home (2019)" | graphic | far from home · 2019
+= plane (new) | ned, peter | plane window, a map line draws across Europe | insert |
+= europeStreet (new) | ned, peter, classmates | canal-side old town (generic, not a real landmark) | wide |
+= europeStreet | — | map pins pop: venice, prague, london | graphic |
+= europeStreet | peter | sneaks off alone down a side street | wide |
+> Peter wants to tell MJ he likes her. A one-eyed spy boss has other plans. He even quietly changes the class itinerary.
+= europeStreet | peter | looks at MJ across a café table, lovesick | medium |
+= phoneScreen (new) | — | phone rings: caller ID "unknown · eyepatch icon" (no character art) | insert |
+> And Ned? Ned falls in love. With Betty Brant.
+= plane | ned, betty | side by side, they lock eyes | medium two-shot | betty brant
+= plane | ned | hearts pop over him | close-up |
+> This is the funniest subplot in the movie. Ned and Betty become a couple almost overnight.
+= europeStreet | ned, betty | matching sunglasses, holding hands | wide |
+= europeStreet | peter | third wheel, deadpan | reaction |
+> And later they break up, very politely, like two diplomats ending a treaty.
+= europeStreet | ned, betty | shake hands formally at a café table | medium |
+= europeStreet | — | a tiny paper treaty stamped "mutual" | insert |
+> Somewhere in Venice, there is a gondola that has seen things.
+= europeStreet | — | an empty gondola bobbing on a canal, a heart-shaped balloon drifting off | wide |
+> Meanwhile, Peter is fighting Mysterio. A guy who uses drones and illusions to look like a hero.
+= europeStreet | illusionist | an original caped illusionist in a fishbowl helmet rises from green smoke (our own design, no logos) | low angle | mysterio
+= europeStreet | — | the illusion glitches; drones behind it | insert |
+> Peter trusts him. Peter hands him control of Stark's tech glasses, called EDITH. They control an army of drones.
+= europeStreet | peter, illusionist | Peter holds out a pair of sunglasses | medium |
+= europeStreet | — | sunglasses close-up, HUD lines | insert | edith
+= europeStreet | — | a swarm of drones lights up the sky | wide |
+> That goes badly.
+= europeStreet | peter | facepalm | close-up |
+> And Ned is mostly sidelined. For once, the guy in the chair is on vacation.
+= europeStreet | ned | on a café chair with a smoothie, sunglasses on | medium | guy in the chair (on vacation)
+= nedRoom | — | the empty gaming chair back home, dust settling | insert |
+> In London, the fight comes to them anyway. Drones, illusions, a whole city lit up. The class trip ends the way all class trips end. With a giant fake monster.
+= bridgeNight (new) | ned, mj, betty | ducking on a bridge at night, drones overhead | wide |
+= bridgeNight | — | a giant swirling illusion-monster over the river (our design) | wide, low angle |
+> It's the last normal summer Ned ever gets. Because Mysterio has one more trick.
+= europeStreet | ned, betty | sunset, waving at the camera | wide |
+= europeStreet | illusionist | his helmet reflection smirks, then fades | close-up |
+
+## CH5 | The whole world finds out | Ned's life goes from weird to cosmic.
+> Chapter five. The whole world finds out.
+= void | — | chapter card: "5 · the whole world finds out", a TV static burst | graphic |
+> In the mid-credits scene of Far From Home, a doctored video goes public.
+= newsSet | newscaster | an original loud newscaster at a desk, finger jab | medium |
+= newsSet | — | screen: a blurry clip of Spider-Man and the illusionist | insert |
+> It frames Spider-Man for Mysterio's death. And it reveals his name. Peter Parker.
+= newsSet | — | a red "breaking" lower third (our design) | insert |
+= newsSet | — | screen zooms on the name: "peter parker" | insert, crash zoom | peter parker
+> In one second, Peter's secret is everyone's secret.
+= hallway | classmates | every phone in the hallway lights up | wide |
+= city | — | billboard screens all show the same name | wide |
+> And everyone close to him is suddenly part of the story.
+= hallway | ned | turns slowly; everyone is staring at him | medium |
+> For a guy who once dropped a Death Star because of a surprise, this is a lot.
+= hallway | ned | flashback inset of the falling brick ball; Ned gulps | medium |
+> Spider-Man: No Way Home picks up right there. Peter, MJ, Ned and Aunt May get questioned by the authorities.
+= void | — | film card: "spider-man: no way home (2021)" | graphic | no way home · 2021
+= interrogation (new) | ned | small room, one lamp, Ned at a table, hands folded | medium |
+= interrogation | ned | tries a nervous smile | close-up |
+= interrogation | may | calm, arms crossed | medium | aunt may
+> The legal case falls apart. The damage doesn't.
+= interrogation | — | papers stamped "dropped" | insert |
+= hallway | ned | walks past whispering classmates | wide tracking |
+> Then the college letters arrive. Peter, MJ and Ned all applied to MIT.
+= kitchen (new) | peter, mj, ned | three envelopes on a table | insert |
+= kitchen | peter, mj, ned | open them at the same time | medium |
+> All three are rejected. Because of the controversy.
+= kitchen | ned | reads, face falls | close-up |
+= kitchen | mj | folds hers, quiet | close-up |
+> Imagine the college essay. Hobbies: LEGO. Weaknesses: my best friend is internationally famous.
+= void | ned | a typed essay page, the cursor blinking after "weaknesses:" | graphic |
+> Read that again. Ned didn't wear the suit. Ned didn't fight Mysterio.
+= void | ned | checklist graphic: "wore the suit ✗  fought mysterio ✗" | graphic |
+> Ned's only crime was being Peter's friend. And it cost him the school he wanted.
+= void | ned | last line: "was peter's friend ✓" | graphic |
+= kitchen | ned | puts the letter down, shrugs bravely | medium |
+> Peter can't live with that. So he goes to the one person who might fix it with magic.
+= peterRoom | peter | stares at the wall, guilt | close-up |
+= sanctum (new) | peter | small figure at a huge round window, snow outside | wide, low angle |
+> And Ned's life goes from weird to cosmic.
+= void | ned | Ned's tag spins; stars appear behind it | graphic |
+
+## CH6 | Ned does magic | The sling ring is coming back.
+> Chapter six. Ned does magic.
+= void | ned | chapter card: "6 · ned does magic", sparks spell out the title | graphic |
+> Peter asks Doctor Strange for a spell to make the world forget he's Spider-Man.
+= sanctum | peter, strange | Strange (original caricature: cape, goatee shape, no likeness) listens | medium two-shot | doctor strange
+= sanctum | strange | raises both hands, rune rings ignite | low angle |
+> Strange agrees. Then, mid-spell, Peter keeps adding exceptions. Not MJ. Not Ned. Not May.
+= spell | peter | inside the golden rings | wide |
+= spell | peter | holds up one finger: "wait" | close-up |
+= spell | — | the rings stutter and flicker | insert |
+= spell | strange | irritated side-eye | reaction |
+> The spell breaks. And instead of forgetting, the multiverse starts leaking.
+= spell | — | rings crack apart | wide |
+= sanctumBasement (new) | — | a glowing crack in the air | medium |
+> People from other universes who know who Spider-Man is start showing up. Including some villains.
+= city | — | portal cracks across the sky | wide |
+= sanctumBasement | — | a row of locked glowing cells, shapes behind the glass (original silhouettes) | wide |
+> Peter ends up with Strange's sling ring. That's the ring sorcerers use to open portals.
+= sanctum | — | the sling ring on Peter's palm | macro insert | sling ring
+= void | — | diagram: ring + hand twirl = portal | graphic |
+> Later, at the home of his grandmother, his lola, that's Tagalog for grandmother, Ned puts the ring on. Just to try.
+= lolaHome (new) | ned, lola | cosy living room, his grandmother on the sofa (original design, no likeness) | wide | ned's lola
+= lolaHome | ned | slides the ring on, deep breath | close-up |
+> And it works.
+= lolaHome | ned | a sparking orange circle opens in front of him | medium |
+= lolaHome | ned | mouth 'o', eyebrows to the ceiling | close-up |
+> Ned Leeds, guy in the chair, opens a portal. Then another.
+= lolaHome | ned | two portals at once, grinning | wide |
+= lolaHome | lola | calmly sips tea | reaction |
+> He and MJ are trying to find Peter. Instead, by accident, they find two other Peters from two other universes.
+= lolaHome | — | a portal shows a rooftop; a different masked figure steps through (original suit design) | wide |
+= lolaHome | ned | counts on fingers: one, two | close-up |
+> Think about that. Sorcerers train for years to do this. Ned did it in a living room. In socks.
+= sanctum | — | a dusty book on a pedestal, "years of training" bookmark | insert |
+= lolaHome | ned | leans back on the sofa, hands behind his head | medium |
+> And fans noticed something. In the comics, Ned Leeds has a long, strange history. In the eighties, he was revealed as the villain Hobgoblin, and later that got retconned. And one storyline even makes him the apprentice of a sorcerer.
+= void | — | comic-panel-shaped frames (blank, our colours) slide in | graphic |
+= void | ned | Ned in a wizard hat, sparkles | graphic | in the comics
+> So when MCU Ned started opening portals, a lot of people thought: oh. This is going somewhere.
+= nedRoom | ned | holds his hand up, sparks flicker on his fingertips | close-up |
+= nedRoom | — | the empty chair, a faint spark hovering over it | insert |
+
+## CH7 | Everyone forgets | You don't even know there's a gap. Or do you?
+> Chapter seven. Everyone forgets.
+= void | — | chapter card: "7 · everyone forgets", the letters erase themselves | graphic |
+> Things fall apart fast. Aunt May dies.
+= peterRoom | — | an empty chair at the kitchen table, a cardigan on it | insert |
+= rooftop | peter | sits alone, rain | wide |
+> The final battle is at the Statue of Liberty, under scaffolding, with three Spider-Men.
+= statue (new) | — | a big green statue under scaffolding at night (generic silhouette) | wide establishing |
+= statue | spidey | three Spideys in different original suit colours land on the scaffold | wide |
+> Ned and MJ are right there in the middle of it. And Ned, fumbling with the sling ring, accidentally frees Doctor Strange from the Mirror Dimension.
+= statue | ned, mj | crouched behind a crate on the scaffold | medium |
+= statue | ned | waves the ring wildly; a portal pops open | close-up |
+= statue | strange | tumbles out of the portal onto the scaffold | wide |
+> Guy in the chair. Accidental rescuer of wizards. The resume is getting weird.
+= void | ned | a resume graphic, lines ticking in | graphic |
+> The cracks in the multiverse are getting worse. There's only one way out.
+= statue | — | the sky cracks wider | wide |
+= statue | peter | looks up, decides | close-up |
+> Strange casts a new spell. This time there are no exceptions. Everyone forgets Peter Parker.
+= spell | strange | huge rings, arms wide | low angle |
+= spell | — | the rings sweep across the whole city | wide aerial |
+= void | — | Peter's tag dissolves letter by letter | graphic |
+> MJ. Ned. The whole world.
+= statue | mj | eyes go blank, softly | close-up |
+= statue | ned | eyes go blank, softly | close-up |
+> Before it happens, Peter promises MJ and Ned he'll find them and explain everything.
+= statue | peter, mj, ned | a three-way huddle in the wind | medium |
+> Two weeks later, he goes to see them. MJ works at a little shop. She has a bandage on her forehead from the battle. Ned is there too.
+= coffeeShop (new) | mj | behind the counter, apron, small bandage on her forehead | medium |
+= coffeeShop | ned | at the counter, chatting | medium |
+= coffeeShop | peter | walks in, bell over the door | wide |
+> Peter has a whole speech ready.
+= coffeeShop | peter | practises under his breath | close-up |
+> They look at him like a stranger. Polite. Friendly. Blank.
+= coffeeShop | ned | smiles politely | close-up |
+= coffeeShop | mj | "can I get you something?" smile | close-up |
+> They're talking about MIT. After everything, they're going after all.
+= coffeeShop | ned, mj | a college pennant (generic "mit" text) taped on the register | insert |
+> [pause] And Peter decides not to tell them.
+= coffeeShop | peter | swallows, smiles back | close-up |
+= coffeeShop | peter | walks out; the door bell rings | wide |
+> He gets a small apartment, makes a homemade suit, and swings off alone.
+= apartment | peter | at the sewing machine | medium |
+= canyon | spidey | swings into the snow | wide |
+> No Stark tech. No Karen. No guy in the chair. Just a sewing machine and a lot of thread.
+= apartment | — | spools of red and blue thread, a pin cushion | insert |
+= nedRoom | — | (far away) the empty gaming chair | insert |
+> It's one of the saddest endings in the whole MCU. And for Ned, it might be worse than sad.
+= coffeeShop | ned | through the window, laughing with MJ, unaware | wide, outside looking in |
+> He had a best friend for years, and he doesn't even know there's a gap.
+= nedRoom | ned | sitting on the bed, a gap on the shelf where a photo used to be | medium |
+= nedRoom | — | dust outline of a missing picture frame | insert |
+> Or does he?
+= nedRoom | ned | tilts his head, frowns | close-up |
+
+## CH8 | Brand New Day | The facts point in different directions.
+> Chapter eight. Brand New Day.
+= void | — | chapter card: "8 · brand new day", sunrise gradient | graphic |
+> Spider-Man: Brand New Day came out in July 2026. Spoilers from here on.
+= void | — | film card: "spider-man: brand new day (2026)" | graphic | brand new day · 2026
+= void | ned | spoiler sign, Ned covers his eyes | graphic | spoilers
+> So what do we actually know about Ned now? Facts only. No guesses. No wishful thinking. Just what's on screen and what the cast has said.
+= void | ned | Ned in a detective hat with a clipboard | graphic | facts only
+> Fact one. Ned built an app called the Spidey Tracker.
+= nedRoom | nedDesk | the app on the big monitor: a map with a red dot | insert | spidey tracker
+= nedRoom | nedDesk | refreshes the screen, excited | close-up |
+> He built it hoping to learn who Spider-Man is. Why? To thank him. He isn't sure for what.
+= nedRoom | nedDesk | pauses, puzzled at his own screen | medium |
+= nedRoom | — | sticky notes all over the monitor frame | insert |
+> Fact two. Ned and MJ graduated from MIT. They share an apartment in New York. And at their housewarming, a neighbor shows up. A neighbor named Maynard.
+= nedApt (new) | ned, mj | housewarming, paper streamers, boxes half-unpacked | wide |
+= nedApt | peter | in the doorway with a plant, fake smile | medium | "maynard"
+= nedApt | ned | shakes "Maynard's" hand, friendly, no idea | close-up |
+> Maynard is Peter. The disguise is a different name. That's it. That's the disguise.
+= nedApt | peter | adjusts a name sticker that says "maynard" | insert |
+> Fact three. Jacob Batalon talked about where Ned and MJ are now.
+= void | — | interview card: "jacob batalon (actor), press interview" (text only) | graphic |
+> He said they have full lives, but there's a feeling that something's kind of missing.
+= coffeeShop | ned, mj | laughing at a table | medium |
+= coffeeShop | ned | a beat: looks at the empty third chair | close-up | "something's kind of missing"
+> His words. Four of them.
+= void | — | four word tiles click into place | graphic |
+> Fact four, and this is the big one. Peter sees Ned again.
+= hallway | peter | spots Ned down the corridor | wide |
+= hallway | ned | turns around | medium |
+> And to reintroduce himself, Peter uses their old handshake.
+= hallway | peter, ned | hands only: the handshake | insert, slow |
+= hallway | ned | a flicker of recognition, then confusion | close-up |
+> Hold on, though. Those facts point in different directions.
+= void | — | three arrows spin like compass needles | graphic |
+> Some say Ned remembers something. Others say he doesn't remember Peter at all. And the movie never states that his memory comes back.
+= void | ned | Ned's tag splits: "remembers?" / "forgot?" | graphic |
+> And that's exactly where the theory lives.
+= nedRoom | ned | turns off the lamp, leans into the screen glow | medium |
+
+## CH9 | The theory | There's a difference between remembering a friend and remembering a feeling.
+> Chapter nine. The theory.
+= void | — | chapter card: "9 · the theory", a corkboard drops in | graphic |
+> This part is fan theory. Not canon. Just us, reading the clues.
+= void | — | big stamp: "fan theory" | graphic | fan theory
+= nedRoom | — | the corkboard: red string between photos-shaped cards | insert |
+> Let's lay it out like a proper conspiracy board. Three clues for. Three clues against.
+= nedRoom | ned | pins red string, a marker in his mouth | medium |
+> The theory goes like this. The spell erased Peter Parker. But it didn't erase everything Peter Parker left behind.
+= spell | — | rings wipe across a drawing of Peter; the drawing goes blank | graphic |
+= nedRoom | — | Ned's room stays full: the bricks, the headset, the chair | wide |
+> Clue one, for. The Spidey Tracker.
+= nedRoom | — | corkboard card "for #1: spidey tracker" | insert | for
+> Out of eight million people in New York, the one building a Spider-Man tracking app is the guy who used to be Spider-Man's tech support.
+= city | — | a dense crowd of tiny people from above | wide aerial |
+= city | — | one window glowing in a tall block | slow zoom |
+= nedRoom | nedDesk | at the tracker, eyes locked on the dot | close-up |
+> That's a muscle-memory kind of hobby.
+= nedRoom | ned | flexes an arm, deadpan | medium |
+> And muscle memory is a real clue. Jacob Batalon has said he thinks the handshake worked on muscle memory. His hands remembered, even if his head didn't.
+= hallway | peter, ned | handshake replay, the hands glow faintly | insert, slow |
+= void | ned | diagram: a head with a fog cloud, a hand with a little lightbulb | graphic |
+> Clue two, for. The sling ring. Ned did real magic in No Way Home.
+= nedRoom | — | corkboard card "for #2: sling ring" | insert |
+= lolaHome | ned | flashback tint: the first portal | medium |
+> And in the comics, Ned becomes a sorcerer. If anyone could resist a memory spell even a little, it's the guy with magic already in him.
+= void | ned | wizard-hat Ned again, sparkle | graphic |
+= spell | ned | golden rings sweep past him; a tiny spark stays on his finger | close-up |
+= nedRoom | ned | stares at the spark | close-up |
+> Clue three, for. Something's missing. People who lose something important usually feel the hole.
+= nedRoom | — | corkboard card "for #3: something's missing" | insert |
+= nedRoom | ned | hand on his chest, frowns | close-up |
+> Now, against.
+= nedRoom | — | the corkboard flips to the "against" side | insert | against
+> Clue four, against. The handshake. If Ned really remembered Peter, Peter wouldn't need a secret handshake to get back in.
+= hallway | peter, ned | handshake replay, freeze frame | insert |
+= void | — | graphic: a door with a keypad labelled "handshake" | graphic |
+> You don't need a password with someone who already knows you.
+= hallway | ned | squints at Peter: "do I know you?" | close-up |
+> Clue five, against. The spell is the whole point of No Way Home.
+= spell | — | rings at full power | wide |
+> If Ned could just shrug it off, the ending stops meaning anything. The movie would be undoing its own sacrifice.
+= rooftop | peter | alone in the snow | wide |
+= void | — | a "sacrifice" tag gets an "undo" arrow, then gets crossed out | graphic |
+> Clue six, against. The Tracker is about Spider-Man, not Peter. And Spider-Man is famous.
+= nedRoom | — | corkboard card "against #3: tracker is for fans" | insert |
+= city | spidey | swings past a billboard full of fans' phones | wide |
+> Half of Queens probably has that app.
+= city | — | a dozen phones in a crowd showing red dots | insert |
+> So where does that leave us?
+= nedRoom | ned | stands in front of the board, chin in hand | medium |
+> [pause] Ned doesn't remember. Not the name. Not the face. Not the ceiling.
+= nedRoom | ned | slow push-in, neutral | close-up |
+= peterRoom | — | the scattered bricks from chapter 2, faded | insert |
+> But there's a difference between remembering a friend and remembering a feeling.
+= nedRoom | ned | looks at the empty chair | medium |
+
+## CH10 | The guy in the chair | If Ned ever picks up a sling ring again…
+> Chapter ten. The guy in the chair.
+= void | ned | chapter card: "10 · the guy in the chair", the empty chair spins into frame | graphic |
+> Look at Ned's life after the spell. No memory of Peter. No reason to care about Spider-Man.
+= nedRoom | ned | at the window, city lights | wide |
+= coffeeShop | ned | sipping a drink, ordinary day | medium |
+> And what does he do? He sits at a desk, builds a tool to keep track of Spider-Man, and keeps watch.
+= nedRoom | nedDesk | sits down, headset on | medium |
+= nedRoom | — | the tracker dot moves across the map | insert |
+= nedRoom | nedDesk | leans in, focused | close-up |
+> Nobody told him to. There's no suit to hack. No secret to keep. He just does it.
+= nedRoom | nedDesk | shrugs at nobody, keeps typing | medium |
+> He's the guy in the chair. With nobody in the suit to talk to.
+= nedRoom | nedDesk | wide: alone at the desk, the room dark | wide | guy in the chair
+= rooftop | spidey | alone on the roof, a little earpiece light blinking | wide |
+> [pause] The spell erased the friendship. It couldn't erase the job.
+= nedRoom | nedDesk | slow push-in, soft grin | close-up |
+= void | — | "friendship" tag erases; "the job" tag stays | graphic |
+> Because the job was never really about Peter's secret.
+= peterRoom | peter, ned | flashback: the bricks on the floor, laughing | medium |
+> Ned was the guy in the chair because that's who Ned is. The guy who shows up. The guy who helps.
+= monumentElevator | ned | flashback: thumbs-up | close-up |
+= computerLab | ned | flashback: headset | close-up |
+= lolaHome | ned | flashback: the portal | medium |
+> Even when he doesn't know who he's helping.
+= rooftop | spidey | on the roof; an earpiece crackles; Spidey looks up | close-up |
+> Think back to chapter one. Before the suit, before the secret, Ned was already Peter's friend. Nobody asked him. Nobody paid him. That was true then. It's still true now.
+= peterRoom | peter, ned | flashback tint: the floor of bricks, both laughing | top-down |
+= void | — | the "remember this" sticky note from chapter 1 flutters back in | graphic |
+> So. Did the best friend in the MCU really forget everything?
+= nedRoom | ned | close-up, same angle as the cold open | close-up |
+> Yes. He forgot the name. The face. The space station. Europe. The portals.
+= void | — | memory cards flip face-down one by one | graphic |
+= peterRoom | — | brick ball | insert |
+= lolaHome | — | portal | insert |
+> But he didn't forget how to be Peter's best friend. That part was never stored in his memory.
+= nedRoom | ned | taps his chest, not his head | close-up |
+= hallway | peter, ned | handshake, warm light | insert |
+> Oh. One more thing.
+= void | ned | Ned leans back into frame, finger up (index point) | graphic |
+> Ned already knows how to use a sling ring. Even if he doesn't remember learning.
+= nedRoom | ned | twirls his hand absent-mindedly; a tiny spark | close-up |
+= nedRoom | — | a single orange spark drifts onto the empty chair | insert, slow |
+> And if he ever picks one up again… [pause] that's another video.
+= nedRoom | ned | looks at his hand, then at the camera, grin | close-up |
+= void | — | end card: "the entire history of ned leeds", subscribe button (our design) | graphic |
