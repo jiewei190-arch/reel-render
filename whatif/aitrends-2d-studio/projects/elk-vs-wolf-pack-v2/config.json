@@ -1,0 +1,23 @@
+{
+ "title": "Elk vs Wolf Pack v2",
+ "aspect": "9:16",
+ "resolution": "1080p",
+ "fps": 24,
+ "style": "toon",
+ "voiceover": "input/silence.wav",
+ "duration": 38.4,
+ "captions": false,
+ "bars": null,
+ "fadeIn": 0.0,
+ "fadeOut": 0,
+ "music": {
+  "enabled": true,
+  "file": "input/music.wav",
+  "gainDb": 2
+ },
+ "sfx": {
+  "enabled": true,
+  "gainDb": 0
+ },
+ "loudness": -14
+}
