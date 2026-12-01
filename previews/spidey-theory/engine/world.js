@@ -105,7 +105,7 @@ export class Card {
     this.mesh = new THREE.Mesh(geo, new THREE.MeshBasicMaterial({ map: this.tex, transparent: true, alphaTest: 0.02, color: tint, toneMapped: false }));
     this.shadow = new THREE.Mesh(new THREE.CircleGeometry(1, 24), new THREE.MeshBasicMaterial({ color: '#000', transparent: true, opacity: 0.32, depthWrite: false }));
     this.shadow.rotation.x = -Math.PI / 2; this.shadow.scale.set(0.5 * height / 1.9, 0.16 * height / 1.9, 1); this.shadow.position.y = 0.012;
-    this.group = new THREE.Group(); this.group.add(this.mesh); this.group.add(this.shadow);
+    this.group = new THREE.Group(); this.group.add(this.mesh); this.group.add(this.shadow); this.mesh.userData.isCard = true; this.shadow.userData.isCard = true;
   }
   setRes(res) { const [x0, y0, x1, y1] = this.region; this.res = res; this.cv.width = Math.round((x1 - x0) * res); this.cv.height = Math.round((y1 - y0) * res); if (this.tex) { this.tex.dispose(); this.tex = new THREE.CanvasTexture(this.cv); this.tex.colorSpace = THREE.SRGBColorSpace; this.mesh.material.map = this.tex; } }
   draw(st) { const c = this.cv.getContext('2d'), [x0, y0] = this.region; c.setTransform(1, 0, 0, 1, 0, 0); c.clearRect(0, 0, this.cv.width, this.cv.height);

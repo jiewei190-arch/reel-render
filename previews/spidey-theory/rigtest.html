@@ -1,7 +1,7 @@
 <!doctype html><html><body style="margin:0;background:#d8c8a8"><canvas id="c" width="1920" height="1080"></canvas><script type="module">
 import { drawPuppet, CAST, POSES } from './engine/puppet.js';
 const ctx = document.getElementById('c').getContext('2d');
-const L = [[CAST.peter, 'rest', 'neutral', 'flat', [0, 0]], [CAST.peter, 'ok', 'raised', 'smile', [0.4, 0]], [CAST.peter, 'palms', 'worried', 'frown', [0, 0.3]], [CAST.ned, 'rest', 'neutral', 'smile', [0, 0]], [CAST.ned, 'recoil', 'shock', 'o', [-0.5, 0]], [CAST.ned, 'point', 'smug', 'grin', [0.6, 0]]];
-L.forEach(([S, p, b, m, lk], i) => { ctx.save(); ctx.translate(170 + i * 310, 1040); ctx.scale(0.62, 0.62); drawPuppet(ctx, S, { t: 1 + i, pose: POSES[p], brow: b, mouth: m, look: lk }); ctx.restore(); });
+const L = [[CAST.spidey, 'hips', 'neutral', 'flat', [0, 0]], [CAST.spidey, 'point', 'angry', 'flat', [0, 0]], [CAST.spidey, 'shrug', 'shock', 'flat', [0, 0]], [CAST.peter, 'palms', 'worried', 'frown', [0, 0.3]], [CAST.ned, 'rest', 'neutral', 'grin', [0, 0]], [CAST.nedDesk, 'recoil', 'shock', 'o', [-0.5, 0]], [CAST.mj, 'hips', 'smug', 'smile', [0.4, 0]]];
+L.forEach(([S, p, b, m, lk], i) => { ctx.save(); ctx.translate(140 + i * 272, 1040); ctx.scale(0.6, 0.6); drawPuppet(ctx, S, { t: 1 + i, pose: POSES[p], brow: b, mouth: m, look: lk }); ctx.restore(); });
 window.READY = true;
 </script></body></html>
