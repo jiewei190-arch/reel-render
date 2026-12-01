@@ -1,29 +1,38 @@
-# Sources & fact check: The ENTIRE History of Pirates (pilot segment)
+# Sources & fact check: Blackbeard pilot (v1)
 
-Fact checks were run on 2026-12-01 by reading the pages listed below. Britannica and NCpedia returned HTTP 403 to automated fetches, so they could not be used. The second source for the Blackbeard claims is the North Carolina Queen Anne's Revenge Project (qaronline.org, run by the NC Dept. of Natural & Cultural Resources). Where Wikipedia relies on Captain Charles Johnson's *A General History of the Pyrates* (1724), that primary text is named. **It was not re-read in this session.** A claim marked **single-source** has only been confirmed on Wikipedia so far.
+Checked 2026-12-01 against two sources:
+- **W**: [Wikipedia, "Blackbeard"](https://en.wikipedia.org/wiki/Blackbeard)
+- **Q**: [NC Queen Anne's Revenge Project, "Blackbeard, history of a dreaded pirate"](https://www.qaronline.org/history/blackbeard-history-dreaded-pirate) (NC Dept. of Natural & Cultural Resources)
 
-| # | Claim as narrated / shown | Status | Sources |
+Britannica and NCpedia refused automated fetches (HTTP 403). Several lines were **changed after the check**; they are marked *(adjusted)* below.
+
+| Shot | Line | Status | Support |
 |---|---|---|---|
-| 1 | The Golden Age of piracy ran "from about sixteen fifty to seventeen thirty" (on screen: c. 1650–1730). | Confirmed (Wikipedia: "the period between the 1650s and the 1730s"; it splits this into buccaneering c.1650–80, the Pirate Round in the 1690s, and post-Spanish Succession 1715–30). | [Wikipedia: Golden Age of Piracy](https://en.wikipedia.org/wiki/Golden_Age_of_Piracy) (single-source) |
-| 2 | "Many pirates ... were ordinary sailors ... when a big European war wound down in 1713, out of a job." | Confirmed. The 1713 and 1714 peace treaties ending the War of the Spanish Succession left "thousands of seamen" without work. Wikipedia says "many", not "most", and the script was softened to match. | [Wikipedia: Golden Age of Piracy](https://en.wikipedia.org/wiki/Golden_Age_of_Piracy), [Wikipedia: Pirate code](https://en.wikipedia.org/wiki/Pirate_code) (single-source) |
-| 3 | Pirates raided the Caribbean and the American coast "from bases like Nassau". | Confirmed. Nassau was used as a pirate base from about 1713 until Woodes Rogers arrived in 1718. | [Wikipedia: Flying Gang / Republic of Pirates](https://en.wikipedia.org/wiki/Flying_Gang), [Wikipedia: Golden Age of Piracy](https://en.wikipedia.org/wiki/Golden_Age_of_Piracy) |
-| 4 | "Crews voted for their captain, and could vote him out." | Confirmed. Crews elected the captain and quartermaster, and a captain "judged cowardly, abusive, or incompetent could be deposed by majority vote." On screen it reads "ARTICLES", not "pirate code", because Wikipedia calls "Pirate Code" a modern term. | [Wikipedia: Pirate code](https://en.wikipedia.org/wiki/Pirate_code) (single-source); primary text: Johnson 1724, Bartholomew Roberts's articles |
-| 5 | "Loot was split in shares. One per sailor, about two for the captain." | Confirmed. Roberts's and Low's articles gave the captain 2 shares; Phillips's gave 1½. That is why the script says "about two". | [Wikipedia: Pirate code](https://en.wikipedia.org/wiki/Pirate_code) (single-source) |
-| 6 | "Edward Teach. Blackbeard." On screen: c. 1680–1718. | Confirmed: "Edward Teach (or Thatch)", born c. 1680, died 22 November 1718. | [Wikipedia: Blackbeard](https://en.wikipedia.org/wiki/Blackbeard), [QAR: Blackbeard, history of a dreaded pirate](https://www.qaronline.org/history/blackbeard-history-dreaded-pirate) |
-| 7 | "A history from 1724 says he went into battle with lit fuses under his hat." | Confirmed. Johnson wrote that Teach "stuck lighted slow matches under his hat." The art puts the fuses under the hat brim, not in the beard, to match the source. | [Wikipedia: Blackbeard](https://en.wikipedia.org/wiki/Blackbeard); primary text: Johnson, *A General History of the Pyrates* (1724) |
-| 8 | "It usually worked." (his reputation brought surrender without a fight) | Confirmed in substance: "there are no verified accounts of his ever having murdered or harmed those he held captive", and he relied on his fearsome image. | [Wikipedia: Blackbeard](https://en.wikipedia.org/wiki/Blackbeard), [QAR](https://www.qaronline.org/history/blackbeard-history-dreaded-pirate) |
-| 9 | "In 1718 he blockaded Charleston for about a week ... the ransom he demanded? A chest of medicine." On screen: MAY 1718. | Confirmed. QAR says he "blockaded the port of Charleston for nearly a week" and "demanded a chest of medicine". | [QAR](https://www.qaronline.org/history/blackbeard-history-dreaded-pirate), [Wikipedia: Blackbeard](https://en.wikipedia.org/wiki/Blackbeard) |
-| 10 | "Walking the plank? Almost no record of it in the Golden Age." Card: "few cases, all after 1730". | Confirmed: "few instances are documented, all of which took place well after the classical 'Golden Age of Piracy' which ended by 1730." The documented cases are from 1769, 1822 and 1829. | [Wikipedia: Walking the plank](https://en.wikipedia.org/wiki/Walking_the_plank) (single-source) |
-| 11 | "Buried treasure? Very rare." | Confirmed: "Pirates burying treasure was rare." William Kidd's suspected burial on Gardiners Island is the best-known case. | [Wikipedia: Buried treasure](https://en.wikipedia.org/wiki/Buried_treasure) (single-source) |
-| 12 | "His run lasted barely two years. And in November 1718, the Royal Navy came for him." On screen: OCRACOKE INLET, NORTH CAROLINA · NOV 1718. | Confirmed. He was killed at Ocracoke Inlet by sailors led by Royal Navy Lieutenant Robert Maynard. The roughly two-year span (active c. 1716/17–1718) comes from the Wikipedia career summary; re-check before publishing. | [Wikipedia: Blackbeard](https://en.wikipedia.org/wiki/Blackbeard), [QAR](https://www.qaronline.org/history/blackbeard-history-dreaded-pirate) |
+| s01–s02 | "November, 1718. North Carolina. ... about to have his last fight." | Confirmed. He was killed on 22 Nov 1718 at Ocracoke Inlet, NC, by a force under Lt Robert Maynard (W, Q). | W lead; Q |
+| s03 | "Edward Teach. Better known as Blackbeard." | Confirmed. | W, Q |
+| s04 | "Smoking fuses under his hat. A beard down to his chest." | Fuses: W quotes Johnson (1724), "stuck lighted slow matches under his hat". Beard: W describes his long black beard; the ribbon braids are an artistic touch. | W; Johnson, *A General History of the Pyrates* (1724) |
+| s05 | "The people he robbed were terrified of him." *(adjusted)* | Supported in substance: he relied "on his fearsome image to elicit the response that he desired from those whom he robbed" (W). The first draft said crews surrendered "the moment they saw him"; that is not stated in either source, so it was cut. | W |
+| s07 | "Historians have found no verified account of him harming his captives." | Confirmed. W: "there are no verified accounts of his ever having murdered or harmed those he held captive." Q quotes a *threat* to murder prisoners at Charleston, which was not carried out. | W, Q |
+| s08 | "He avoided violence. He relied on his image instead." *(adjusted)* | W: he "spurned the use of violence, relying instead on his fearsome image". The first draft said "not until that final fight"; that was wrong, because his ships' broadside killed several of La Concorde's crew in 1717 (W). It was cut. | W |
+| s11 | "Nobody knows much about his early life. Not even his real name." | Confirmed. W: "Little is known about Blackbeard's early life." Q: "Even his true name is uncertain." | W, Q |
+| s13 | "He may have started as a privateer." *(adjusted from "probably")* | W: "he may have been a sailor on privateering ships during Queen Anne's War". Q: "He is reported to have served as a privateer." | W, Q |
+| s14 | "Then the war ended. And so did the paperwork." | Q: he "turned to piracy sometime after the war's conclusion" (Queen Anne's War, 1701–1714). | Q |
+| s16 | "Around 1716, he joined the pirate Benjamin Hornigold." | Confirmed. W: "Possibly about 1716, he joined the crew of Captain Benjamin Hornigold." | W (single source for the date) |
+| s17–s18 | "In late 1717, he captured a big French ship ... renamed it Queen Anne's Revenge." | Confirmed. W: 28 Nov 1717; "Teach immediately renamed La Concorde as Queen Anne's Revenge." Q: late fall 1717. W says the capture was off Saint Vincent and Q says off Martinique, so the script gives no location. | W, Q |
+| s19 | "He gave it about forty guns." | Confirmed. W: "equipped her with 40 guns"; Q quotes a 1718 letter giving "forty Guns". W also notes a deposition giving 36, hence "about". | W, Q |
+| s21 | "Lit fuses, tucked under his hat." | As s04. | W / Johnson 1724 |
+| s22–s23 | "Fear got him what he wanted. His reputation was doing the job for him." *(adjusted)* | Interpretive summary of W's characterization (see s05/s08). | W |
+| s24–s25 | "In May 1718 ... Charleston. He blockaded the harbour for nearly a week." *(adjusted from "almost")* | Q: "blockaded the port of Charleston for nearly a week". The month is from W. | Q, W |
+| s26 | "He took hostages. And he sent one demand." | Q: they "detained the crew and passengers of one ship, the Crowley, as prisoners", then demanded a ransom. | Q |
+| s27–s28 | "Not gold. Not silver. A chest of medicine." | Confirmed. Q: "As ransom for the hostages, Blackbeard demanded a chest of medicine." | Q, W |
+| s29 | "It was delivered. The hostages went free." *(adjusted)* | Q: "Once delivered, the captives were released." W's summary adds that valuables were taken first; we did not verify this verbatim, so it is not claimed. | Q |
+| s31–s32 | "A reputation that big has one problem. Sooner or later, somebody comes to test it." | Narrative framing that sets up the next chapter, not a factual claim. The navy expedition itself (Spotswood / Maynard, Nov 1718) is confirmed by W and Q. | W, Q |
 
 ## Not stated as fact
-- "Surrender. Now." is a dramatized line. The narration introduces it as "the message" of his look, not as a recorded quotation.
-- The cold open's "Caribbean, c. 1718" storm ship is illustrative, not a specific vessel.
-- The map's dotted route is illustrative. It is not a documented voyage.
-- The pirate flag design (white skull and crossed bones on black) is generic. It is not Blackbeard's own flag; the flags attributed to him are disputed.
-- All characters, including Blackbeard's look, are original designs. They are not based on any existing artwork.
+- All characters, sets, the ribbon-braided beard, the red feather and the label style are original designs.
+- The merchant crews and the Charleston official are generic figures, not specific people.
+- The ships, flags and the map are illustrative. The skull-and-bones flag is generic; flags attributed to Blackbeard are disputed.
 
-## Before publishing the full episode
-- Get a second non-Wikipedia source for rows 1, 2, 4, 5, 10 and 11, such as Royal Museums Greenwich or an academic history (Rediker, *Villains of All Nations*; Earle, *The Pirate Wars*).
-- Read Johnson 1724 directly (public domain; on Project Gutenberg) for rows 4, 5 and 7.
+## To do before a full episode
+- Read W's Charleston, Beaufort, pardon and Ocracoke sections verbatim; the fetch tool truncated them.
+- Read Johnson (1724) directly, and add one academic source (e.g. Angus Konstam, *Blackbeard: America's Most Notorious Pirate*).

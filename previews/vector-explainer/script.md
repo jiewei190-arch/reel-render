@@ -1,20 +1,49 @@
-# The ENTIRE History of Pirates: pilot segment script
+# Blackbeard: pilot script (v1)
 
-Narrator: Kokoro `bm_george` (en-GB, speed 1.02). Blackbeard's line: Kokoro `am_onyx` (speed 0.9). Spoken numbers are spelled out for TTS ("seventeen eighteen"); on-screen text uses digits.
+Structure (per the reference study, our own words):
+- Open on the END state (Nov 1718, his last fight).
+- ONE question at 0:24 ("why was everyone so terrified?").
+- Back to the beginning.
+- Charleston.
+- Open loop.
 
-| # | Scene | Time | Narration | On-screen art / callouts |
-|---|---|---|---|---|
-| 1 | storm | 0.0–9.2 s | Around seventeen eighteen, somewhere in the Caribbean, a ship rides out a storm. Its crew isn't navy. Not anymore. | Storm at sea, ship rides wave layers, rain, 4 lightning strikes. Tag "THE CARIBBEAN · c. 1718"; arrow to the black flag: *not navy.* |
-| 2 | title | 9.2–14.5 s | This is the entire history of pirates. And it starts in the Golden Age. | Title card: THE ENTIRE HISTORY OF / PIRATES (letters drop in), crossed cutlasses, compass rose, ribbon "PART 1 · THE GOLDEN AGE · c. 1650–1730". |
-| 3 | port | 14.5–26.5 s | Many pirates didn't start out as villains. They were ordinary sailors. Underpaid, overworked, and, when a big European war wound down in seventeen thirteen, out of a job. | Port town at dusk, harbour reflections, lanterns, chimney smoke. Sailor character; callouts *underpaid*, *overworked*, stamp WAR ENDS · 1713, *unemployed.* + arrow. Sailor shrugs, worried brows. |
-| 4 | map | 26.5–37.5 s | So from about sixteen fifty to seventeen thirty, many went into business for themselves, raiding the Caribbean and the American coast from bases like Nassau. | Parchment map of the Caribbean + American coast. Year ticker 1650 → 1730, dotted route drawn from Nassau, ship icon, NASSAU pin (*pirate base*), *American coast* arrow. |
-| 5 | loot | 37.5–48.0 s | And it was weirdly organised. Crews voted for their captain, and could vote him out. Loot was split in shares. One per sailor, about two for the captain. | ARTICLES scroll with ticks (elect a captain / vote him out? / split the loot); three crew raise hands to vote. Camera swings to an opening treasure chest; coin piles: *1 share each* (3 arrows), *captain: ~2*. |
-| 6 | beard | 48.0–63.0 s | Then there's the pirate everyone pictures. Edward Teach. Blackbeard. A history from seventeen twenty four says he went into battle with lit fuses under his hat, smoking around his face. The message was simple. | Night deck, moon + lantern. Blackbeard rises into frame (blink, head turns, gestures, smouldering fuses under his hat). Name plate EDWARD TEACH → BLACKBEARD (c. 1680–1718). Callout *lit fuses!* *(per a 1724 account)*. |
-| 7 | quote | 63.0–64.9 s | **BLACKBEARD:** Surrender. Now. | Close-up on Blackbeard, fire backdrop, mouth synced to the voice: SURRENDER. / NOW. |
-| 8 | charleston | 64.9–74.2 s | It usually worked. In seventeen eighteen he blockaded Charleston for about a week. And the ransom he demanded? A chest of medicine. | Charleston harbour, MAY 1718; four ships across the harbour mouth, BLOCKADE bracket, DAY 1→7 counter, *~ a week*. Reveal: THE RANSOM: ~~GOLD~~ → *medicine.* + medicine chest. |
-| 9 | myth | 74.2–81.7 s | Quick myth check. Walking the plank? Almost no record of it in the Golden Age. Buried treasure? Very rare. | MYTH CHECK: card WALKING THE PLANK → stamp MOSTLY MYTH (*few cases, all after 1730*); card BURIED TREASURE → stamp VERY RARE. |
-| 10 | end | 81.7–91.0 s | His run lasted barely two years. And in November seventeen eighteen, the Royal Navy came for him. | Sunset at Ocracoke Inlet, NOV 1718; Blackbeard's sloop at anchor, two Royal Navy sloops close in (*Royal Navy* arrow). End card: NEXT: THE LAST FIGHT. |
+Running gag: *his reputation doing his job for him*.
+- It lands at s23 and s30.
+- It turns at s31–32: the reputation is what brings the navy.
 
-Total: 91.0 s. Word count: 208.
+Narrator: Kokoro `bm_george` (en-GB), speed 1.2, ~180 wpm. Spoken years are spelled out for TTS. Labels are lowercase tags, and there are no burned-in subtitles.
 
-Note: "Surrender. Now." is framed as the message of his look ("The message was simple"), not as a recorded quotation.
+| Shot | Time | Narration | Picture |
+|---|---|---|---|
+| s01 | 0.0–3.5 s (3.5) | November, seventeen eighteen. North Carolina. | WIDE · Blackbeard's deck at night, lanterns swaying, moon. He stands at the far end, looking out to sea. |
+| s02 | 3.5–6.9 s (3.5) | The most feared pirate alive is about to have his last fight. | MEDIUM · Blackbeard, hands to hips, smug. Fuses smoking under his hat. |
+| s03 | 6.9–9.2 s (2.3) | Edward Teach. Better known as Blackbeard. | CLOSE · his face. Tag: **blackbeard** + arrow. |
+| s04 | 9.2–12.6 s (3.4) | Smoking fuses under his hat. A beard down to his chest. | INSERT · side of the hat: the smoking fuses, angry brow. |
+| s05 | 12.6–14.9 s (2.3) | The people he robbed were terrified of him. | MEDIUM · a merchant deck in daylight: three crewmen cower (cover face / hands up / clutching). |
+| s06 | 14.9–16.6 s (1.6) | But here's the strange part. | CLOSE · Blackbeard, one brow up, head tilt. |
+| s07 | 16.6–20.7 s (4.2) | Historians have found no verified account of him harming his captives. | INSERT · map table: an open, empty ledger under a magnifying glass. |
+| s08 | 20.7–23.9 s (3.2) | He avoided violence. He relied on his image instead. | LOW ANGLE · Blackbeard raises a fist, clenched teeth: the image. |
+| s09 | 23.9–26.5 s (2.6) | So why was everyone so terrified of him? | CLOSE · a merchant, eyes darting, teeth clenched. **The question (0:24).** |
+| s10 | 26.5–29.1 s (2.5) | To find out, we have to go back to the beginning. | MAP · pull back from Ocracoke to the whole table, then dive into the Bahamas. |
+| s11 | 29.1–32.9 s (3.9) | Nobody knows much about his early life. Not even his real name. | WIDE · Caribbean port at dusk; young Teach shrugs. Tag: **teach? thatch?** |
+| s13 | 32.9–36.9 s (4.0) | He may have started as a privateer. A legal pirate, with paperwork. | MEDIUM · Teach proudly holds his paperwork (a privateer's commission). |
+| s14 | 36.9–39.7 s (2.7) | Then the war ended. And so did the paperwork. | MEDIUM · Teach, shrug, worried. |
+| s15 | 39.7–41.0 s (1.3) | The pirating didn't. | CLOSE-ish · Teach grins, hands on hips. |
+| s16 | 41.0–44.9 s (3.9) | Around seventeen sixteen, he joined the pirate Benjamin Hornigold. | TWO-SHOT · Hornigold gestures, Teach listens. Tag: **benjamin hornigold**. |
+| s17 | 44.9–48.3 s (3.5) | In late seventeen seventeen, he captured a big French ship. | WIDE · open sea: a big French merchantman, pirate sloop, cannon smoke. |
+| s18 | 48.3–51.3 s (3.0) | Teach kept it, and renamed it Queen Anne's Revenge. | HERO · the ship, low angle. Tag: **queen anne's revenge**. |
+| s19 | 51.3–53.2 s (1.9) | He gave it about forty guns. | INSERT · her side: a row of guns out of the ports. |
+| s21 | 53.2–56.5 s (3.3) | And he worked on his look. Lit fuses, tucked under his hat. | MEDIUM · Blackbeard, hand to chin, then the fuses ignite and he grins. |
+| s22 | 56.5–58.6 s (2.1) | It worked. Fear got him what he wanted. | MEDIUM · merchant crew, hands up one after another. |
+| s23 | 58.6–61.5 s (2.8) | His reputation was doing the job for him. | MEDIUM · Blackbeard smug. Tag: **his reputation** → his hat (running gag #1). |
+| s24 | 61.5–64.6 s (3.2) | Then, in May seventeen eighteen, he sailed for Charleston. | MAP · dive from the table to the Charleston pin. |
+| s25 | 64.6–67.0 s (2.4) | He blockaded the harbour for nearly a week. | WIDE · Charleston harbour, late afternoon: four pirate ships across the harbour mouth. |
+| s26 | 67.0–69.7 s (2.6) | He took hostages. And he sent one demand. | MEDIUM · a Charleston official reads the demand, worried. |
+| s27 | 69.7–71.2 s (1.5) | Not gold. Not silver. | CLOSE · the official: brows up, mouth "o". |
+| s28 | 71.2–72.7 s (1.5) | A chest of medicine. | INSERT · the medicine chest pops in, bottles glinting. Tag: **medicine**. |
+| s29 | 72.7–75.0 s (2.4) | It was delivered. The hostages went free. | WIDE · chest delivered; two freed hostages cheer. |
+| s30 | 75.0–77.6 s (2.6) | Once again, the reputation did the work. | CLOSE · Blackbeard grins. Tag: **his reputation** again (running gag #2). |
+| s31 | 77.6–80.3 s (2.7) | But a reputation that big has one problem. | WIDE · back on his deck at night; navy sloops' lanterns on the horizon. |
+| s32 | 80.3–84.3 s (4.0) | Sooner or later, somebody comes to test it. | CLOSE · Blackbeard turns to look; worry turns to a clench. Fade out. |
+
+30 shots, 84.3 s total, 247 words, average shot 2.81 s.

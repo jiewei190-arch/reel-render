@@ -1,142 +1,132 @@
-# Vector explainer pilot: "The ENTIRE History of Pirates" (opening segment)
+# Blackbeard pilot (v1): cut-out puppets on low-poly 3D sets
 
-STATE: v0 ready, ON HOLD. MAIN asked to pause pending the reference-video study notes. The HOLD arrived after this render was done. No further building until the notes come in.
+STATE: ready (v1). The earlier flat-2D pilot is archived in `v0/`.
 
-## What this is
-- A 91-second pilot opening for a long-form explainer: 1920×1080, 30 fps, H.264 + AAC, -14 LUFS.
-- It aims for the polished flat-vector motion-graphics look in the brief. Everything here is original: our characters, our layouts and real public-domain history, with no comic or film IP.
-- It is drawn 100% in code (Canvas2D in headless Chromium, then ffmpeg) for $0, with no image models and no paid APIs.
+## Deliverables
 
 | File | What |
 |---|---|
-| `pilot.mp4` / `pilot.sha256` | The segment (71 MB, x264 CRF 21 + AAC 192k), plus its checksum |
-| `thumbnail.png` | 1280×720: big Blackbeard face, one word ("FEARED"), arrow + "lit fuses?!" |
-| `contact_sheet.png` | 24 frames sampled every ~3.8 s. I checked every one; see "QA" below |
-| `script.md` | Narration per scene, timings, on-screen callouts |
-| `sources.md` | Every claim, its status and its sources (Wikipedia + QAR / Johnson 1724) |
-| `pilot.srt` | Optional subtitles, one cue per narration line; nothing is burned in |
+| `pilot.mp4` / `pilot.sha256` | 84.3 s, 1920×1080, **24 fps**, H.264 + AAC, **-14.0 LUFS** (TP -1.5 dBFS) |
+| `thumbnail.png` | 1280×720: big Blackbeard face, one lowercase word ("harmless?") in our tag, gold arrow |
+| `contact_sheet.png` | One frame per shot (all 30), checked by eye; see QA |
+| `script.md` | Shot-by-shot narration and picture |
+| `sources.md` | Every claim, its status and its sources. Four lines were corrected after the fact check |
+| `pilot.srt` | Optional subtitles (nothing burned in) |
+| `v1/` | All source: engine, sets, shots, audio pipeline, renderer |
 
-## How to rebuild
+## What changed after the reference study (MAIN's notes)
+- **Look: flat cut-out puppets placed on real low-poly 3D sets** (three.js, perspective camera).
+  - Sets are flat-shaded solids, each with a lit side and a dark side, plus soft PCF shadow maps.
+  - Each set has one mood light: warm key + hemisphere fill + fog. Lantern, window and candle glows are additive sprites with point lights.
+  - 20–40 props per set. No grain, no outlines, gentle vignette.
+- **Our own face design**, deliberately different from the reference:
+  - eyes set **apart** with curved upper lids;
+  - a small **button nose**;
+  - a broad bean-shaped head;
+  - floating rounded-bar brows.
+- Expressions use brows + lids + 6 mouths (smile, frown, flat, o, grin, clench) + head tilt.
+- One signature colour per lead:
+  - Blackbeard: crimson coat, plus a red feather and smoking fuses as his signature;
+  - merchants: blue;
+  - Charleston official: green coat, white wig;
+  - Hornigold: teal-green; young Teach: brown.
+- **Always alive:** every puppet breathes, sways and blinks. Every shot has an eased slow push/pull with real parallax, plus floating dust, flickering lanterns and rocking water. Each shot has one clear pose change (hips, point, raised fist, shrug, cover face, hands up). Labels and the medicine chest pop in with a bounce.
+- **Pacing:** 30 shots in 84 s (2.8 s average). Mostly hard cuts. Chapter changes go through the map table: pull back to the whole map, then dive into the next place (s10, s24).
+- **Text:** only name tags, 7 in total. Our tag style is distinct from the reference: lowercase Lilita One on a tilted crimson "luggage tag" with a punched gold hole, and a dotted gold arrow with a rounded head. No subtitles burned in.
+- **Writing engine:**
+  - Opens on the end state (Nov 1718).
+  - ONE question at 0:24.
+  - Back to the beginning.
+  - Short sentences, dry beats ("A legal pirate, with paperwork." / "The pirating didn't.").
+  - Running gag "his reputation did the job for him" (s23, s30), which turns at the end: a reputation that big gets tested.
+  - Ends on an open loop.
 
+## How it's built (`v1/engine/`)
+- `puppet.js` is the rig, drawn in Canvas2D:
+  - Pivot hierarchy: legs and boots, swaying torso, 2-bone arms with 4 hand shapes, head pivot (tilt).
+  - Face sets, `blinkAt()` natural blinks, and `poseAt()` pose blending (11 poses).
+  - Fake head-turn parallax; props (scroll); fuses with polygon smoke puffs.
+  - Shading is flat + one gradient + a dark side done with an even-odd path trick, so there are no offscreen buffers.
+  - Characters are specs: `CAST.blackbeard`, `teach`, `hornigold`, `official`, `merchant(n)`.
+- `world.js` is the 3D kit:
+  - Box / cylinder / cone / ico builders.
+  - Props: barrel, crate, cannon, rope coil, lantern with light and glow, mast, house, palm, hill, and a parametric ship (extruded hull, braced billowing sails, flag with skull/cross, optional gun row).
+  - Water with vertex waves, sky dome, analytic dust/ember `motes`, and polygon `smokeColumn`.
+  - **`Card`** puts a puppet into the set as a textured plane. Framing regions are full / bust / face, at a per-shot texture resolution. The card yaws toward the camera, casts a contact shadow and takes a per-set tint.
+- `sets.js` holds the set library:
+  - `deck('night'|'day')`: Blackbeard's ship / a merchant ship.
+  - `port()`: a Caribbean port at dusk.
+  - `sea()`: open sea, with QAR, a French ship and a sloop.
+  - `harbor()`: Charleston, with the town, spires, four blockading ships, a dock and a pop-up medicine chest.
+  - `mapTable()`: a parchment map texture, pins, little ship models, candle, ledger, magnifier.
+- `shots.js` is one entry per narration line: set, camera keys (or a camera function for map dives), cast with state functions, a tag, and set tweaks.
+- `player.html` renders WebGL offscreen, composites it onto a 2D canvas, then adds the vignette, the tags and the fades.
+- `render.mjs` drives headless Chromium (SwiftShader WebGL): one frame per `renderFrame(f)`, screenshots piped to ffmpeg, parallel workers. Rendering is deterministic: everything is a pure function of time.
+- `audio/`:
+  - `voice.py`: Kokoro `bm_george`, one line per shot; it writes `tl.json`, which drives all shot timings.
+  - `music.py`: an original synthesized 6/8 shanty bed plus SFX (deck, sea, harbour and port ambiences; fuse sizzle and ignition; map-dive whooshes; tag pops; chest sparkle).
+  - `mix.py`: sidechain ducking, loudness loop to -14 LUFS. Measured voice-over-music during speech: **median 18 dB** (range 12.5–24.9 dB).
+
+Rebuild:
 ```
-cd previews/vector-explainer
-pip install kokoro-onnx soundfile scipy    # plus kokoro-v1.0.onnx + voices-v1.0.bin in $KOKORO_DIR (default /home/user/models)
-python3 audio/voice.py                     # script.json -> build/vo.wav + build/tl.json (scene windows, line times, 30 fps mouth envelope)
-python3 audio/music.py                     # synthesized music bed + SFX, timed from tl.json
-python3 audio/mix.py                       # ducked mix -> build/mix.wav at -14.0 LUFS, TP <= -1.3 dBFS
-PLAYWRIGHT_BROWSERS_PATH=/opt/pw-browsers node render.mjs --workers 3   # -> build/video_silent.mp4
-node render.mjs --stills 3,12.5,40         # spot-check frames + sheet;   node render.mjs --thumb  -> thumbnail.png
-ffmpeg -i build/video_silent.mp4 -i build/mix.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -shortest -movflags +faststart pilot.mp4
+cd previews/vector-explainer/v1 && npm i            # three@0.170.0
+python3 audio/voice.py && python3 audio/music.py && python3 audio/mix.py
+PLAYWRIGHT_BROWSERS_PATH=/opt/pw-browsers node render.mjs --workers 3       # -> build/video_silent.mp4
+node render.mjs --stills 8.1,25.2 ; node render.mjs --thumb                  # spot checks / thumbnail
+ffmpeg -i build/video_silent.mp4 -i build/mix.wav -map 0:v -map 1:a -c:v libx264 -preset slow -crf 20 -c:a aac -b:a 192k -shortest -movflags +faststart ../pilot.mp4
 ```
-
-The script drives everything. Edit `audio/script.json`, rerun `voice.py`, and every scene re-times itself. Each scene reads its own line times as `at(G, line, fraction)`, so callouts land on the words.
-
-## How the style is built (reusable pieces)
-
-**`engine/core.js`: math and camera**
-- Easing set (`back`/`elastic` give the motion-graphics overshoot), `ramp`, deterministic hash/noise/fbm, and colour mixing.
-- A parallax camera: `cam.layer(depth, fn)`. Depth 0.05 is sky, 1.0 is the subject and 1.2 is the foreground. One pan/zoom then moves every layer at its own rate, with optional fbm handheld shake.
-
-**`engine/fx.js`: the lighting and particle modules**
-- `vshape(ctx, path, {fill, shade, rim, hi, line})` is the heart of the look. Each shape is a gradient fill plus three clipped "crescent" layers: a multiply shade from the key side, an additive warm rim and an additive cool fill rim. Each crescent is the shape minus an offset copy of itself. That gives every prop and body part soft shading and rim light from one call.
-- Glow: radial additive `glow()` and blur-and-add `bloom()`.
-- Particles: `rain`, `embers`, `smoke`, `dust`, `rays` (god rays), and `flash` + `bolt` for lightning. They are all analytic, so position is a function of (seed, t). There is no simulation state, so any frame renders identically in any order, and workers can split the timeline freely.
-- Post: `vignette`, `wash` (colour grade), and `grain` (seeded per frame).
-- Typography callouts: `arrow` is a hand-drawn bezier that draws itself on, with wobble and a popping head. `label` is handwritten text with a type-on reveal and overshoot. `stamp` is a rubber stamp that slams in with distressed edges.
-
-**`engine/rig.js`: the character rig**
-- One parametric 2D rig draws every character from a SPEC (colours, hat type, beard style, braids, fuses, bandolier) plus a per-frame STATE. `BLACKBEARD` and `SAILOR(n)` (4 variants) are just specs.
-- Body: a pivot hierarchy. Torso, then 2-bone arms (shoulder and elbow pivots, three hand shapes), then the head pivot (rotation).
-- Named arm poses (`rest`, `hips`, `point`, `present`, `shrug`, `raise`, `menace`, `vote`) are blended with `poseAt(t, keys)`. Breathing and sway are added automatically.
-- Face sets:
-  - Eyes: look direction, highlights, blink lids. `blinkAt(t, seed)` gives natural random blinks with occasional doubles.
-  - Brows: `neutral`, `angry`, `raised`, `worried`, `smug`. Angry and worried also slant the upper lid.
-  - Mouths: `closed`, `grin`, `frown`, `shout`, with an openness value.
-- Fake 3D head turn: `turn` shifts each facial feature by its depth (nose 32, eyes 20, beard 8, ears -12), so heads turn without redrawing.
-- Lip sync: `audio/voice.py` writes a 30 fps RMS envelope, and `G.mouth(voiceId)` returns openness only while that character's line plays. Blackbeard's "Surrender. Now." is driven this way.
-
-**`engine/props.js` + `scenes/`: the scene library**
-- Props:
-  - Sky gradients, rim-lit cloud banks and multi-sine wave layers with crest highlights.
-  - A parametric sailing ship: hull, gunports, lit stern windows, billowing shaded sails, rigging, and a rippling flag with skull or cross emblem. Mast count is configurable.
-  - Town silhouettes: seeded, with flickering windows and chimney smoke.
-  - Lanterns, a treasure chest with an opening lid and glow, coins with sparkle, and medicine bottles.
-- Scenes (each is ~60–100 lines):
-  - `storm` (sea, rain, lightning)
-  - `title`
-  - `port` (dusk town)
-  - `map` (parchment Caribbean with lon/lat-projected coastlines, dotted route, pin, year ticker)
-  - `loot` (articles scroll, crew vote, chest and share callouts)
-  - `beard` (character intro with name plate)
-  - `quote` (lip-synced close-up)
-  - `charleston` (blockade, day counter, ransom reveal)
-  - `myth` (myth/fact cards with stamps)
-  - `end`
-- They are written to be re-skinned. Most future episodes need new props and specs, not new engine code.
-
-**Audio (all local, $0)**
-- Voice: Kokoro ONNX `bm_george` (narrator) and `am_onyx` (Blackbeard), both Apache-2.0 weights.
-- `audio/music.py` synthesizes an original 6/8 shanty-flavoured bed in D minor:
-  - Karplus-Strong plucks, bass, a soft pad, a frame drum and a whistle motif.
-  - The arrangement follows the timeline: sparse under the storm, full under the title, dropped under the quote.
-- SFX are also synthesized: rain, wind, thunder synced to the lightning frames, transition whooshes, coin clinks, stamp thuds, harbour wash and a fuse sizzle.
-- `audio/mix.py`:
-  - Voice chain: high-pass, compression, a light presence boost and a little room.
-  - Music is side-chain ducked under the voice.
-  - The loop is measure → gain → limiter → re-measure, landing at **-14.0 LUFS integrated, -1.3 dBTP**.
 
 ## Render time
-- On this 4-vCPU cloud container (software rendering, no GPU), with 3 Chromium workers: **7 min 18 s** for 2,729 frames (~6.7 fps overall).
-- Audio (TTS ~30 s + music/SFX ~4 s + mix ~10 s) adds under a minute.
-- Single stills take ~0.4 s each, so the edit-check loop is fast.
-- On an 8–16 core desktop, expect roughly 2–3× faster.
+- **9 min 20 s** for 2,024 frames on this 4-vCPU container, about **3.5 fps** with 3 workers.
+- WebGL runs in software (SwiftShader), so 2048² soft shadow maps dominate the cost.
+- Stills take ~0.4 s each.
+- Audio adds under a minute.
+- On a desktop with a real GPU (`--gl` hardware ANGLE), expect 5–10× faster.
 
-## What a full 15–20 minute episode would take
-- **Script and facts: ~1 day.**
-  - ~2,600–3,200 words, about 20 sections: buccaneers → Pirate Round → Nassau → the big names (Kidd, Bonny & Read, Roberts, Every, Blackbeard's last fight) → the end of the Golden Age → myths.
-  - Add a second non-Wikipedia source per claim. Rediker and Earle are good candidates, as is Johnson 1724 read directly.
-- **Art: ~2–4 days.**
-  - About 120–180 shots. At this pilot's density (one scene per 8–10 s), that is 100–130 scene instances.
-  - Most reuse the existing library with new parameters: ships, sea, ports, maps, cards, stamps.
-  - New work needed: ~6–10 new character specs (the rig already supports variants), and new set pieces (gallows, courtroom, naval battle with cannon smoke and muzzle flashes, a Nassau overview).
-  - Also new: 3–4 more rig poses (walk cycle, sword swing, sit) and a two-character dialogue framing.
-  - The most valuable engine addition is a small shot DSL (`shots.json` with camera keys and callout timings), so scenes stop being hand-coded per line.
-- **Voice: ~1 h.** Kokoro handles long scripts; synthesize line by line as now. A Chatterbox pass (origin/voice-test) for the narrator is worth A/B-ing.
-- **Render: ~1.2–1.5 h** on this box for 20 min (~36k frames at ~7 fps). Under 40 min on a 16-core desktop. It parallelizes freely because frames are stateless.
-- **QA: ~0.5 day.** Contact sheets per chapter, plus a fact pass against sources.md.
-- **Realistic total: ~5–7 working days** for the first full episode, then ~3–4 days per episode once the library covers a topic family.
+## Scaling to a 20-minute episode
+- **Shots:** ~430–500 shots at 2.4–2.8 s each.
+- **Writing (1–2 days):**
+  - ~3,600–4,000 words at ~190 wpm.
+  - Chapters from the study's recipe: hook → origin → rise → peak → fall → answer.
+  - A chapter-end open loop every 1–2 min, one running gag carried to a payoff, and fact-check every line against two sources (as done here).
+- **Sets (3–4 days):**
+  - ~12–15 sets, each with day/night/weather variants. That is mostly parameterising what exists: we have 6 sets, and the deck, port and harbour already support palettes.
+  - New ones to build: Nassau overview, a court/gallows, a governor's office, a Royal Navy sloop interior, and a battle deck (muzzle flashes, cannon smoke, debris cards).
+- **Cast (1–2 days):** ~10–15 specs; the rig handles variants, so this is mostly colours, hats and hair. Add a back/side view of the head, 4–6 more poses (sword swing, kneel, point-left, hand-to-mouth) and a short walk cycle.
+- **Shot authoring (biggest cost, 3–5 days):**
+  - At ~450 shots, hand-writing `shots.js` entries does not scale. Next step: a small **shot DSL / template library**: `wide(set, who)`, `two(a, b)`, `close(who, mood)`, `insert(prop)`, `mapDive(from, to)`.
+  - Templates are auto-framed from anchor points, so most shots become one line keyed to the script, with ~10% hand-tuned.
+  - Plus an automated **clipping check**: project the card bounds and flag puppet/prop overlaps and cut-off heads.
+- **Voice:** ~1 h with Kokoro. A human-sounding narrator is the biggest perceived-quality lever; consider Chatterbox (origin/voice-test) or a real read.
+- **Render:** ~28,800 frames.
+  - About 2.3 h on this box at 3.5 fps.
+  - Under 30 min on a GPU desktop.
+  - Fully parallel and resumable per range.
+- **Realistic total:** ~2 weeks for the first episode (library building), then ~5–7 days per episode.
 
-## Honest look-vs-reference rating
-**6.5 / 10 against the reference channel's polish.** It is the same family of technique, but it is not yet at their level.
+## Honest look-vs-reference rating: **6/10**
+The method is right: puppets on lit low-poly sets, one mood per set, alive every frame, labels, a hook-first structure. Frames like the Blackbeard close-ups, the port at dusk, the Charleston harbour and the map table sit in the same family.
 
-What lands:
-- Flat-vector shapes with soft gradient shading and warm/cool rim light on everything.
-- Glow and particles (fuse sparks, embers, rain, lightning, smoke).
-- Real parallax depth, rich dusk and night palettes, and clean typography with hand-drawn arrows and labels.
-- An expressive, readable original Blackbeard design whose expressions actually change (smug → angry, blinking, head turns, gestures, lip-synced shout).
+The gap:
+1. Sets are sparser: 20–30 props versus the reference's dense, story-carrying rooms, with no signs, posters or set jokes yet.
+2. Puppets are simpler: no fingers, no feet acting, no back views, one hand pose per beat.
+3. A few shots are plain:
+   - the open-sea shots (simple hulls, edge-on sails);
+   - the map table, which needs more objects on it;
+   - the night deck, which is a bit dark in the wide shot.
+4. The TTS narrator.
 
-Where it falls short of the reference:
-- **Character construction is simpler.** Arms are capsules, hands are mitts, and there are no legs or walk cycles. Bodies are mostly static apart from arm poses, and the reference animates full figures.
-- **Backgrounds are good but thinner.** There are fewer bespoke props, little texture detail inside shapes, and the town is procedural rather than art-directed. The reference's hand-built layered environments (fire, flags, crowds) have more storytelling detail.
-- **Motion is mostly camera plus pose blends.** There are no secondary-motion follow-throughs (coat flaps, hat bounce) and no character acting beats.
-- **The Kokoro narrator is clear but recognisably TTS.** A better voice is the single biggest perceived-quality upgrade.
-
-Closing that gap means more prop art, legs/walk, secondary motion and a better voice. That is incremental work on this engine, not a rewrite.
+None of this needs a new engine, just more set dressing, a richer pose library and a better voice.
 
 ## QA
-- I reviewed `contact_sheet.png` (24 frames across all 10 scenes) and the per-scene stills during development.
+- Contact sheet: every shot checked.
 - Fixed during review:
-  - The hat brim hid the brows.
-  - The angry eyes read as surprised. Fixed with slanted lids.
-  - The shout mouth read as a smile.
-  - The quote close-up framing.
-  - Port callouts clipped at the right edge.
-  - A crash in the end scene with two-mast ships.
-- `ffprobe`: 1920×1080, 30 fps, duration matches audio. The ebur128 readout is in the commit message.
-- The scene error log was empty on the final render.
+  - broken sails (cylinder segments → braced, billowed boxes);
+  - unreadable night cannon insert (moved to a daylight gun-port shot);
+  - mouths invisible in the beard (lip patch);
+  - face crops cutting the hat;
+  - medium shots too wide;
+  - a variable-shadowing crash in the ship builder.
+- No puppet clipping into props found in the sampled frames.
+- Labels stay inside the frame (clamped).
 - Nothing was posted or uploaded anywhere.
-
-- Known nits left for the next pass (seen on the contact sheet):
-  - The NASSAU map label clips its last letter.
-  - The VERY RARE stamp is low-contrast on the parchment card.
-  - The loot scene's camera swing briefly crops the crew at the left edge.
