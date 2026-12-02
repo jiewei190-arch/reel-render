@@ -1,0 +1,165 @@
+{
+ "sections": {
+  "coldopen": {
+   "raw_s": 43.92,
+   "tight_s": 40.6,
+   "beats": 1,
+   "gaps_tightened": 12,
+   "pause_spoken": 0,
+   "intended_found": 1,
+   "intended_in_script": 1
+  },
+  "ch1": {
+   "raw_s": 72.32,
+   "tight_s": 68.79,
+   "beats": 0,
+   "gaps_tightened": 17,
+   "pause_spoken": 0,
+   "intended_found": 0,
+   "intended_in_script": 0
+  },
+  "ch2": {
+   "raw_s": 80.32,
+   "tight_s": 72.39,
+   "beats": 1,
+   "gaps_tightened": 24,
+   "pause_spoken": 0,
+   "intended_found": 1,
+   "intended_in_script": 1
+  },
+  "ch3": {
+   "raw_s": 114.56,
+   "tight_s": 107.17,
+   "beats": 0,
+   "gaps_tightened": 32,
+   "pause_spoken": 0,
+   "intended_found": 0,
+   "intended_in_script": 0
+  },
+  "ch4": {
+   "raw_s": 101.6,
+   "tight_s": 97.98,
+   "beats": 0,
+   "gaps_tightened": 23,
+   "pause_spoken": 0,
+   "intended_found": 0,
+   "intended_in_script": 0
+  },
+  "ch5": {
+   "raw_s": 74.88,
+   "tight_s": 70.12,
+   "beats": 0,
+   "gaps_tightened": 21,
+   "pause_spoken": 0,
+   "intended_found": 0,
+   "intended_in_script": 0
+  },
+  "ch6": {
+   "raw_s": 82.48,
+   "tight_s": 78.27,
+   "beats": 0,
+   "gaps_tightened": 22,
+   "pause_spoken": 0,
+   "intended_found": 0,
+   "intended_in_script": 0
+  },
+  "ch7": {
+   "raw_s": 94.4,
+   "tight_s": 87.94,
+   "beats": 1,
+   "gaps_tightened": 26,
+   "pause_spoken": 0,
+   "intended_found": 1,
+   "intended_in_script": 1
+  },
+  "ch8": {
+   "raw_s": 79.92,
+   "tight_s": 75.73,
+   "beats": 0,
+   "gaps_tightened": 22,
+   "pause_spoken": 0,
+   "intended_found": 0,
+   "intended_in_script": 0
+  },
+  "ch9": {
+   "raw_s": 114.4,
+   "tight_s": 106.42,
+   "beats": 1,
+   "gaps_tightened": 35,
+   "pause_spoken": 0,
+   "intended_found": 1,
+   "intended_in_script": 1
+  },
+  "ch10": {
+   "raw_s": 81.68,
+   "tight_s": 75.58,
+   "beats": 2,
+   "gaps_tightened": 24,
+   "pause_spoken": 0,
+   "intended_found": 2,
+   "intended_in_script": 2
+  }
+ },
+ "total_s": 885.42,
+ "ebur128": {
+  "I_LUFS": -14.1,
+  "LRA_LU": 1.9,
+  "TP_dBTP": -1.4
+ },
+ "silence_over_0.8s_in_voice": [
+  [
+   109.55,
+   0.84
+  ]
+ ],
+ "voice_over_music_dB": {
+  "median": 12.9,
+  "p10": 9.2,
+  "p90": 16.8
+ },
+ "script_words": 2458,
+ "script_words_not_heard": 41,
+ "not_heard_sample": [
+  "one",
+  "twelve",
+  "two",
+  "leeds",
+  "three",
+  "headset",
+  "d",
+  "c",
+  "four",
+  "venice",
+  "brant",
+  "mysterio",
+  "five",
+  "six",
+  "to",
+  "leeds",
+  "train",
+  "leeds",
+  "eighties",
+  "seven",
+  "doctor",
+  "mj",
+  "eight",
+  "one",
+  "two",
+  "three",
+  "four",
+  "nine",
+  "one",
+  "for",
+  "eight",
+  "two",
+  "for",
+  "three",
+  "for",
+  "hole",
+  "four",
+  "five",
+  "six",
+  "ten"
+ ],
+ "pause_spoken_in_final": 0
+}

@@ -1,0 +1,315 @@
+{
+ "ebur128": {
+  "I_LUFS": -14.1,
+  "LRA_LU": 1.9,
+  "TP_dBTP": -1.4
+ },
+ "silence_mix_-45dB_over_0.3s": [],
+ "voice_pauses_over_0.6s": [
+  [
+   17.39,
+   0.64
+  ],
+  [
+   40.44,
+   0.74
+  ],
+  [
+   109.55,
+   0.84
+  ],
+  [
+   182.48,
+   0.7
+  ],
+  [
+   290.04,
+   0.72
+  ],
+  [
+   388.42,
+   0.75
+  ],
+  [
+   458.96,
+   0.74
+  ],
+  [
+   537.64,
+   0.75
+  ],
+  [
+   625.94,
+   0.76
+  ],
+  [
+   702.11,
+   0.73
+  ],
+  [
+   799.17,
+   0.63
+  ],
+  [
+   808.93,
+   0.72
+  ],
+  [
+   833.09,
+   0.64
+  ],
+  [
+   883.18,
+   0.64
+  ]
+ ],
+ "sfx_vs_voice_dB": {
+  "note": "no SFX"
+ },
+ "voice_over_music_dB_while_speaking": {
+  "median": 12.9,
+  "p10": 9.2,
+  "p90": 16.8
+ },
+ "boundary_click_check": {
+  "n": 356,
+  "max_step_ratio": 6.68,
+  "flagged(>1.5)": [
+   {
+    "shot": "coldopen-012",
+    "t": 28.34,
+    "step_ratio": 3.58,
+    "voice_stem_ratio": 3.7
+   },
+   {
+    "shot": "ch1-004",
+    "t": 48.7,
+    "step_ratio": 1.83,
+    "voice_stem_ratio": 1.72
+   },
+   {
+    "shot": "ch1-022",
+    "t": 96.34,
+    "step_ratio": 1.89,
+    "voice_stem_ratio": 1.9
+   },
+   {
+    "shot": "ch1-023",
+    "t": 99.14,
+    "step_ratio": 1.94,
+    "voice_stem_ratio": 1.91
+   },
+   {
+    "shot": "ch2-026",
+    "t": 177.0883,
+    "step_ratio": 1.72,
+    "voice_stem_ratio": 1.89
+   },
+   {
+    "shot": "ch2-027",
+    "t": 180.0483,
+    "step_ratio": 1.64,
+    "voice_stem_ratio": 1.65
+   },
+   {
+    "shot": "ch3-012",
+    "t": 208.5,
+    "step_ratio": 1.61,
+    "voice_stem_ratio": 1.56
+   },
+   {
+    "shot": "ch3-026",
+    "t": 241.42,
+    "step_ratio": 2.32,
+    "voice_stem_ratio": 2.3
+   },
+   {
+    "shot": "ch3-034",
+    "t": 260.62,
+    "step_ratio": 1.91,
+    "voice_stem_ratio": 1.9
+   },
+   {
+    "shot": "ch3-038",
+    "t": 270.58,
+    "step_ratio": 1.93,
+    "voice_stem_ratio": 1.54
+   },
+   {
+    "shot": "ch3-041",
+    "t": 278.7,
+    "step_ratio": 1.77,
+    "voice_stem_ratio": 1.91
+   },
+   {
+    "shot": "ch4-017",
+    "t": 332.6233,
+    "step_ratio": 2.08,
+    "voice_stem_ratio": 1.78
+   },
+   {
+    "shot": "ch4-020",
+    "t": 341.7033,
+    "step_ratio": 1.71,
+    "voice_stem_ratio": 1.09
+   },
+   {
+    "shot": "ch4-022",
+    "t": 346.7433,
+    "step_ratio": 1.52,
+    "voice_stem_ratio": 1.45
+   },
+   {
+    "shot": "ch4-027",
+    "t": 360.9433,
+    "step_ratio": 1.66,
+    "voice_stem_ratio": 1.84
+   },
+   {
+    "shot": "ch5-004",
+    "t": 396.8583,
+    "step_ratio": 6.68,
+    "voice_stem_ratio": 5.0
+   },
+   {
+    "shot": "ch6-004",
+    "t": 468.025,
+    "step_ratio": 1.54,
+    "voice_stem_ratio": 1.37
+   },
+   {
+    "shot": "ch6-005b",
+    "t": 473.4,
+    "step_ratio": 1.6,
+    "voice_stem_ratio": 1.5
+   },
+   {
+    "shot": "ch6-017",
+    "t": 505.32,
+    "step_ratio": 1.77,
+    "voice_stem_ratio": 1.7
+   },
+   {
+    "shot": "ch6-019",
+    "t": 511.84,
+    "step_ratio": 1.74,
+    "voice_stem_ratio": 1.45
+   },
+   {
+    "shot": "ch6-025",
+    "t": 527.06,
+    "step_ratio": 1.58,
+    "voice_stem_ratio": 1.67
+   },
+   {
+    "shot": "ch7-006",
+    "t": 553.4267,
+    "step_ratio": 2.7,
+    "voice_stem_ratio": 2.14
+   },
+   {
+    "shot": "ch7-015",
+    "t": 579.0867,
+    "step_ratio": 2.4,
+    "voice_stem_ratio": 2.37
+   },
+   {
+    "shot": "ch7-016",
+    "t": 581.7267,
+    "step_ratio": 1.66,
+    "voice_stem_ratio": 1.54
+   },
+   {
+    "shot": "ch7-030",
+    "t": 617.5747,
+    "step_ratio": 1.98,
+    "voice_stem_ratio": 2.04
+   },
+   {
+    "shot": "ch8-007",
+    "t": 642.8,
+    "step_ratio": 2.11,
+    "voice_stem_ratio": 2.26
+   },
+   {
+    "shot": "ch8-009",
+    "t": 647.98,
+    "step_ratio": 1.67,
+    "voice_stem_ratio": 1.24
+   },
+   {
+    "shot": "ch8-022",
+    "t": 682.52,
+    "step_ratio": 1.62,
+    "voice_stem_ratio": 1.61
+   },
+   {
+    "shot": "ch9-002",
+    "t": 705.505,
+    "step_ratio": 1.67,
+    "voice_stem_ratio": 1.75
+   },
+   {
+    "shot": "ch9-009",
+    "t": 725.905,
+    "step_ratio": 1.61,
+    "voice_stem_ratio": 1.39
+   },
+   {
+    "shot": "ch9-023",
+    "t": 761.845,
+    "step_ratio": 1.81,
+    "voice_stem_ratio": 1.28
+   },
+   {
+    "shot": "ch9-032",
+    "t": 787.798,
+    "step_ratio": 1.74,
+    "voice_stem_ratio": 1.76
+   },
+   {
+    "shot": "ch9-037",
+    "t": 801.745,
+    "step_ratio": 2.26,
+    "voice_stem_ratio": 2.31
+   },
+   {
+    "shot": "ch9-039",
+    "t": 807.005,
+    "step_ratio": 1.58,
+    "voice_stem_ratio": 1.47
+   },
+   {
+    "shot": "ch10-003",
+    "t": 814.6183,
+    "step_ratio": 1.79,
+    "voice_stem_ratio": 2.13
+   },
+   {
+    "shot": "ch10-014",
+    "t": 841.0183,
+    "step_ratio": 1.54,
+    "voice_stem_ratio": 1.55
+   },
+   {
+    "shot": "ch10-021",
+    "t": 857.2183,
+    "step_ratio": 1.54,
+    "voice_stem_ratio": 1.57
+   },
+   {
+    "shot": "ch10-031",
+    "t": 883.6983,
+    "step_ratio": 2.16,
+    "voice_stem_ratio": 0.97
+   }
+  ],
+  "note": "one continuous audio track: no audio edits at picture cuts; any ratio > 1.5 is matched by the dry voice stem (a word onset), not a click"
+ },
+ "pause_edit_points": {
+  "n": 0,
+  "loudest_dBFS": null,
+  "note": "every tightening cut sits in silence with a 25 ms equal-power crossfade"
+ },
+ "duration_s": 885.417
+}
