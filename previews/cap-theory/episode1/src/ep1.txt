@@ -1,0 +1,321 @@
+## COLD OPEN | The bench | Where is old Steve Rogers?
+> An old man sits on a bench by a lake.
+= lakeBench | steveOld | back view on the bench, lake glowing at sunset | wide, slow push |
+> He's carrying something wrapped in cloth. Round. Heavy. Very familiar.
+= lakeBench | steveOld | close on the wrapped round bundle on his knees | insert |
+= lakeBench | steveOld | side view, small smile, eyes on the water | medium | steve rogers
+> This is Steve Rogers. Captain America. Except he's about a hundred years old now.
+= lakeBench | steveOld | bust, soft smile, looks to camera | close-up |
+= void | — | a giant "100" ticks up from 25 | graphic |
+> He went back in time, lived a whole life, and then just... came back. To hand his shield to a friend.
+= lakeBench | steveOld, samCasual | Steve offers the shield to Sam | two-shot |
+= lakeBench | samCasual | Sam stares at the shield, stunned | close-up | sam wilson
+> That was 2019. Everyone cried. It was the perfect goodbye.
+= theater | fans | an audience of cut-outs, crying into popcorn | wide |
+> [pause] Then, at the end of 2025, Marvel put out a teaser. And it ended with four words.
+= theater | — | the screen goes dark, a single line of text appears | medium |
+> Steve Rogers will return.
+= void | — | the words STEVE ROGERS WILL RETURN slam in, one by one | graphic |
+> So here's the question. If Steve already got his happy ending, where has he been all this time? And which Steve is coming back?
+= void | steve | silhouette of young Steve, a question mark beside him | medium |
+= void | steveOld | old Steve with his own question mark, facing young Steve | two-shot |
+> To answer that, we need three things. A frozen soldier. A very confusing time machine. And a shield that keeps changing hands.
+= ice | — | a figure-shaped shadow under thick ice | insert |
+= timeline | — | a glowing timeline splits in two | graphic |
+= museum | — | the round shield in a glass case, a spotlight on it | slow push |
+
+## CH1 | The kid from Brooklyn | Before the shield, there was a skinny kid who wouldn't stay down.
+> Chapter one. The kid from Brooklyn.
+= void | — | chapter card: CHAPTER 1 and the title | graphic |
+> Steve Rogers starts out as a skinny kid who keeps getting into fights he can't win.
+= brooklyn | steve1940 | tiny Steve squares up in an alley, fists raised | medium | steve rogers
+= brooklyn | steve1940 | knocked down, gets right back up | wide |
+> It's the 1940s, and the war is on. Steve tries to join the army over and over, and over and over he's turned down.
+= brooklyn | steve1940 | a recruitment office, a big red REJECTED stamp | medium |
+= void | — | a stack of rejection forms piles up | graphic |
+> Then a scientist picks him for an experiment. A super-soldier serum.
+= lab | steve1940 | Steve steps into a big metal pod, nervous | wide |
+= lab | — | the pod glows blinding blue-white | insert |
+> The scientist doesn't pick him for his muscles. He picks him because he's the one guy who'd never abuse the power. A good man, not a perfect soldier.
+= lab | steve1940 | Steve on an exam table, the scientist leaning in, kind eyes | two-shot |
+= lab | steve1940 | Steve sits up straighter, surprised | close-up |
+> The pod opens, and the skinny kid is gone.
+= lab | steve | the pod opens, a tall Steve stands up, steam everywhere | low angle |
+= lab | steve | Steve looks down at his own arms, stunned | close-up |
+> Now, the first thing they give him isn't the famous shield. It's a costume, for a stage show. Selling war bonds.
+= stage | steve | Steve on a cheesy stage, waving, cardboard backdrop | wide |
+= stage | steve | Steve forces a smile, holding a pointy decorative shield | medium |
+> The real one comes later. Howard Stark, the genius inventor, shows him a round shield made of a rare metal called vibranium.
+= lab | tony, steve | Howard (our 1940s look) presents the round shield on a table | two-shot | howard stark
+= lab | — | close on the shield, a soft hum and a glint | insert |
+> In the movie, it stops bullets cold. Steve picks the round one. And a legend gets its shape.
+= lab | steve | Steve lifts the round shield, light hits the star | medium |
+> He fights his way across Europe with his best friend, Bucky Barnes.
+= warForest | steve, bucky | the two of them running through a snowy forest | wide | bucky barnes
+= warForest | bucky | Bucky grins, back to back with Steve | medium |
+> They go up against Hydra, a secret science army run by a man called the Red Skull. Steve smashes their bases one by one.
+= warForest | steve | Steve bursts through a factory door, shield up, sparks flying | wide | hydra
+= void | — | a red map of Europe, glowing dots blinking out one by one | graphic |
+> And he falls for Agent Peggy Carter. They make a plan. One dance, after the war.
+= warForest | peggy | Peggy smiles over a radio | close-up | peggy carter
+= warForest | steve | Steve at the controls of a plane, talking into a radio | medium |
+> He never makes it. Steve crashes a plane into the Arctic ice to save everyone else.
+= ice | — | a plane cuts through the clouds and dives into white | wide |
+= ice | — | ice closes over, quiet snow falls | slow push |
+> [pause] And the dance? It waits. For almost seventy years.
+= ice | — | a figure-shaped shadow under thick ice, a clock spinning | insert |
+
+## CH2 | A man out of time | He wakes up in a world that moved on without him.
+> Chapter two. A man out of time.
+= void | — | chapter card: CHAPTER 2 and the title | graphic |
+> Steve wakes up in modern New York. The war is over. Everyone he knew is old, or gone.
+= canyon | steve | Steve standing in the middle of a giant city, lights everywhere | wide |
+= canyon | steve | Steve's face, lit by screens, totally lost | close-up |
+> He wakes in a room dressed up to look like the 1940s, with a baseball game on the radio. But something is off, and he runs straight out into Times Square.
+= hospital | steve | Steve sitting up in a fake vintage room, an old radio beside the bed | medium |
+= canyon | steve | Steve runs into a square full of giant screens, frozen in place | wide |
+> He does what he does best. He fights. He leads a brand-new team called the Avengers.
+= rooftop | steve | Steve on a rooftop with the shield, wind in his hair | medium |
+> In 2012 they stop an alien army over New York. Steve calls the plays on the street, like it's 1944.
+= canyon | steve | Steve directs traffic in the middle of a battle, pointing up at the sky | wide |
+> And then he finds out his best friend never died. Bucky had been captured, and turned into a weapon called the Winter Soldier.
+= warForest | bucky | Bucky in dark gear, metal arm glinting, cold eyes | close-up | the winter soldier
+= rooftop | steve | Steve recognizes him, shield lowering | medium |
+> Worse, Steve finds out the spy agency he works for has been secretly run by Hydra the whole time. He tears it down from the inside, and when Bucky is ordered to finish him, Bucky pulls him out of the river instead.
+= newsSet | critic | breaking news graphic, a crashing aircraft carrier icon | medium |
+= rooftop | bucky | Bucky dripping wet on a riverbank, staring at his own metal hand | close-up |
+> Steve also visits Peggy. She's elderly now. She's had a whole life. A family. A husband we never get to see.
+= hospital | peggy, steve | old Peggy in bed, Steve holding her hand | two-shot |
+= hospital | — | photo frames on the bedside table, faces turned away | insert |
+> Remember that husband. He matters later.
+= void | — | a framed photo with a big question mark where the face should be | graphic |
+> Then the Avengers split down the middle. Steve and Tony Stark fight, for real.
+= airport | steve, tony | the two of them face off on a runway | two-shot |
+> It starts with a set of rules called the Sokovia Accords, which would put the Avengers under government control. Tony signs. Steve won't.
+= newsSet | critic | a thick stack of papers with a pen, two signature lines | insert |
+= airport | tony | Tony holding the pen out, frowning | close-up | tony stark
+> And then Tony learns Bucky, brainwashed, killed his parents decades ago. And Steve knew.
+= airport | tony | Tony's face falls, eyes wide | close-up |
+> And when it's over, Steve does something he's never done. He drops the shield, and he walks away.
+= airport | — | the shield lies on the floor of a cold bunker | insert |
+= airport | steve | Steve walks off, holding Bucky up | wide |
+> For a while, Captain America doesn't exist. Just Steve. With a beard.
+= canyon | steveBeard | bearded Steve in a dark suit, no star, in the shadows | medium |
+
+## CH3 | The time heist | One last mission, one very complicated round trip.
+> Chapter three. The time heist.
+= void | — | chapter card: CHAPTER 3 and the title | graphic |
+> Then half of all life disappears. The Avengers lose.
+= battlefield | steveBeard | Steve on his knees in ash and dust | wide |
+> Five years later, they find a way to fix it. Time travel.
+= timeline | — | a glowing ring opens, a path loops back on itself | graphic |
+= battlefield | steve, tony | Steve and Tony shake hands again | two-shot |
+> They jump into the past, grab the stones they need, and bring everyone back.
+= timeline | — | six glowing gems fly into a gauntlet shape | graphic |
+> And then comes the big fight. Steve finally gets to lead everyone into battle, all at once.
+= battlefield | steve | Steve raises the shield in front of an army of cut-out heroes | wide |
+= battlefield | steve | Steve shouts, fist up | close-up |
+> Oh, and in the middle of that fight, Steve picks up Thor's hammer. Turns out he was worthy all along.
+= battlefield | steve | Steve holds a glowing hammer high, lightning crackling around him | low angle |
+= battlefield | — | cut-out heroes freeze and stare, jaws open | wide |
+> They win. But someone has to put the stones back where they found them. Steve volunteers.
+= battlefield | steve | Steve holds a glowing briefcase on a platform | medium |
+> He's supposed to come back five seconds later.
+= void | — | a big countdown: 5, 4, 3, 2, 1 | graphic |
+> He doesn't.
+= lakeBench | samCasual, bucky | Sam and Bucky stare at an empty platform | two-shot |
+> [pause] Then Bucky spots an old man on a bench.
+= lakeBench | steveOld | old Steve on the bench, seen from far away | wide |
+> Steve put the stones back. Then he stayed in the past. He went back to Peggy, and finally got his dance.
+= porch | steve, peggy | Steve and Peggy dancing slowly in a kitchen | medium |
+= porch | — | a record player spinning, warm lamp light | insert |
+> And then, decades later, he showed up again, old and gray, to give Sam the shield.
+= lakeBench | steveOld, samCasual | the bench handoff, Sam takes the shield | two-shot |
+= lakeBench | samCasual | Sam weighs the shield in his hands | close-up |
+> And Bucky wasn't surprised. Two years later, The Falcon and the Winter Soldier made it clear: Bucky knew what Steve was planning, before Steve ever stepped onto that platform.
+= lakeBench | bucky | Bucky watching from a distance, a small knowing nod | medium |
+= lakeBench | bucky, steve | flashback tint: Steve and Bucky talking quietly by the platform | two-shot |
+> Beautiful. Also, it makes no sense. Because how did he get back?
+= void | — | a giant question mark spins | graphic |
+
+## CH4 | Two Steves? | Even the people who made the movie didn't agree.
+> Chapter four. Two Steves?.
+= void | — | chapter card: CHAPTER 4 and the title | graphic |
+> Here's the problem. If Steve lived in the past from the 1940s onward, then for decades there were two Steve Rogers. One frozen in the ice. And one dancing with Peggy.
+= timeline | — | two Steve icons on one timeline: one in ice, one in a little house | graphic |
+= ice | — | ice block, quiet | insert |
+= porch | steve, peggy | Steve and Peggy on a porch swing | medium |
+> So what happened? Even the people who made the movie don't agree.
+= newsSet | critic | an interviewer shrugs at a desk | medium |
+> The writers, Christopher Markus and Stephen McFeely, said in 2019 that Steve going back would not create a new timeline. There were simply two Steves at the same time.
+= newsSet | critic | the interviewer reads a card | medium | the writers
+= timeline | — | one straight line, two Steve icons riding it | graphic |
+> They even said Peggy's mystery husband was Steve all along.
+= hospital | — | the photo frame flips, now showing a little blond figure | insert |
+> Stephen McFeely put it simply. Tony must lose his life, and Steve must get one.
+= newsSet | critic | the interviewer nods slowly, setting the card down | medium |
+> But the directors, Joe and Anthony Russo, said the opposite. They said old Steve lived his married life in a different universe. A branch.
+= newsSet | critic | the interviewer pulls out a second card, looks confused | medium | the directors
+= timeline | — | the line splits; a small branch glows with a tiny house on it | graphic |
+> Later, Joe Russo said Steve must have lived in that branch, and then shifted back over to ours. To find Sam.
+= timeline | — | a tiny Steve walks along the branch and hops back to the main line | graphic |
+> So there are two official answers. From the same movie. Which means fans have been arguing about it ever since.
+= hallway | fans | two cut-out fans argue, pointing at each other | two-shot |
+= hallway | fans | more fans join, everyone shouting | wide |
+
+## CH5 | The branch police | And there's a new problem: the TVA.
+> Chapter five. The branch police.
+= void | — | chapter card: CHAPTER 5 and the title | graphic |
+> Then a TV show made things even messier.
+= tva | — | an orange-and-tan office with endless filing cabinets | wide |
+> In Loki, we meet the TVA. An agency that watches the timeline and deletes any branch that grows where it shouldn't.
+= tva | critic | a bored clerk with a big red stamp | medium | the tva
+= timeline | — | a branch glows red and gets snipped off | graphic |
+> They call the main line the sacred timeline. Anything that wanders off it is a variant. And variants get reset.
+= tva | — | a huge glowing wall diagram, one bright main line, red stubs being erased | wide |
+= tva | critic | the clerk files a folder labelled VARIANT and slams the drawer | medium |
+> And if you think about it, a branch where Captain America lives a secret life in the past? That sounds exactly like the kind of thing they'd delete.
+= timeline | — | the little house branch flickers red | graphic |
+= tva | critic | the clerk raises the stamp over a file with a star on it | close-up |
+> The director of Loki, Kate Herron, was asked about it. She said by the TVA's logic, it was probably deleted. But she wouldn't say it for sure.
+= newsSet | critic | the interviewer holding a card that says PROBABLY | medium |
+> [pause] So pick your theory. Steve lived in our world. Or he lived in a branch and came back. Or his branch was snipped. Nobody official has closed the case.
+= void | — | three doors with labels: OUR WORLD, BRANCH, DELETED | graphic |
+= void | steveOld | old Steve standing in front of the three doors, shrugging | wide |
+
+## CH6 | The shield changes hands | Being handed the shield and carrying it are two different things.
+> Chapter six. The shield changes hands.
+= void | — | chapter card: CHAPTER 6 and the title | graphic |
+> Meanwhile, the shield had its own story. Because Sam didn't just take it and fly off.
+= museum | samCasual | Sam walking into a big museum hall | wide |
+> In The Falcon and the Winter Soldier, Sam gives the shield to the government, for a museum display. He doesn't feel ready.
+= museum | samCasual | Sam hands the shield to a man in a suit | two-shot |
+= museum | — | the shield behind glass, under a spotlight | insert |
+> Days later, the government hands it to someone else. A new Captain America named John Walker.
+= stage | walker | John Walker waving on a stage, fireworks | wide | john walker
+> It doesn't go well. Walker loses control and kills a man in public. With the shield.
+= canyon | walker | Walker in the street, the shield lowered, shocked crowd silhouettes | wide |
+= canyon | walker | close on Walker's face, panicked | close-up |
+> People film it on their phones. The shield, the symbol Steve carried, is covered in blood, in front of the whole world. The government strips Walker of the title.
+= canyon | fans | a crowd of phones held up, screens glowing | wide |
+= newsSet | critic | a news ticker: TITLE REVOKED | medium |
+> Sam meets Isaiah Bradley, a Black super-soldier from the Korean War, who was locked up and erased from history.
+= kitchen | isaiah, samCasual | Isaiah in a small kitchen, Sam listening | two-shot | isaiah bradley
+= kitchen | isaiah | Isaiah looks away, tired eyes | close-up |
+> Isaiah tells Sam a Black man will never be accepted as Captain America. Sam decides to prove him wrong.
+= kitchen | samCasual | Sam's jaw sets, a decision made | close-up |
+> Bucky pushes him too. He tells Sam that Steve had a reason for handing him the shield, and Sam needs to figure out what that reason was.
+= kitchen | bucky, samCasual | Bucky and Sam talking on a dock by a boat | two-shot |
+> In the finale, he shows up in a new suit. Wings. Stars. Stripes. And the shield.
+= rooftop | sam | Sam lands on a rooftop, wings spread wide, shield on his arm | low angle | captain america
+= rooftop | sam | Sam folds his wings, looks out at the city | medium |
+> In 2025, Captain America: Brave New World made it official. Sam is Captain America now. Steve gets mentioned, but he never shows up.
+= canyon | sam | Sam flying between towers | wide |
+= void | — | the label CAPTAIN AMERICA moves from a Steve silhouette to a Sam silhouette | graphic |
+> Sam even goes up against a giant red monster who used to be the President. No super-soldier serum. Just wings, a shield, and a lot of stubbornness.
+= canyon | sam | Sam dives at a huge red shadow, shield first | wide |
+> The movie reportedly made about four hundred and fifteen million dollars worldwide. Steve was nowhere to be found.
+= theater | fans | a theater, half full, a few cheering | wide |
+
+## CH7 | Steve Rogers will return | The teaser that broke the internet.
+> Chapter seven. Steve Rogers will return.
+= void | — | chapter card: CHAPTER 7 and the title | graphic |
+> And then came the end of 2025. Marvel's first teaser for Avengers: Doomsday.
+= theater | fans | fans lean forward, lights down | wide |
+> Remember, Chris Evans had told interviewers he was happily retired. When reports said he was coming back, he even said they weren't true.
+= newsSet | critic | the interviewer holds up a card that says NOT TRUE?, eyebrows raised | medium |
+> A man on a motorcycle rides up to a farmhouse. He walks inside. He picks up a baby.
+= porch | steveBeard | a motorcycle parked by a farmhouse at dusk | wide |
+= porch | steve | Steve holding a baby wrapped in a blanket, smiling down | medium |
+> Then the screen goes black, and the words appear. Steve Rogers will return.
+= void | — | the words STEVE ROGERS WILL RETURN in white on black | graphic |
+> And that wasn't a rumor. Marvel's cast list for the movie includes Chris Evans as Steve Rogers. The film is set for December eighteenth, 2026.
+= void | — | a calendar page flips to DECEMBER 18 | graphic |
+> Reports say the final trailer shows Steve raising a son with Peggy. And hugging Bucky.
+= porch | steve, peggy | Steve and Peggy on the porch, a toddler toy on the steps | two-shot |
+= warForest | steve, bucky | a big hug, both laughing | two-shot |
+> The directors, the Russos, are back too. Anthony Russo said, we can't see this narrative without his central role.
+= newsSet | critic | the interviewer holds a card with the quote | medium |
+> But notice something. In the teaser, Steve doesn't look old. He looks like Steve in his prime. With a baby.
+= porch | steve | close on Steve's face, young, warm | close-up |
+= void | steveOld, steve | old Steve and young Steve side by side, each looking at the other | two-shot |
+
+## CH8 | The theories | Three ways to explain the Steve on the farm.
+> Chapter eight. The theories.
+= void | — | chapter card: CHAPTER 8 and the title | graphic |
+> So where has Steve been? Here are the three biggest fan theories. And remember, these are theories, not facts.
+= void | — | a big sign: FAN THEORIES, with three numbered slots | graphic |
+> Theory one. The branch. Steve lived his life with Peggy in another timeline. Doomsday could visit that world in the middle of his life, back when the baby was a baby.
+= timeline | — | the branch glows, a little farmhouse on it | graphic |
+= porch | steve, peggy | Steve and Peggy at the kitchen table, a crib nearby | medium |
+> That fits the Russos' version. And it fits a movie about the multiverse.
+= timeline | — | many branches spread out like a tree | graphic |
+> Theory two. Steve was in our world all along. He lived quietly, raised a family, and never told anyone. Which would make him Peggy's mystery husband.
+= hospital | — | the photo frame, now with a blond figure and a baby | insert |
+= porch | steveOld | old Steve trimming roses outside a house, alone | wide |
+> That fits the writers' version. And here's the fun part. One of those writers, Stephen McFeely, co-wrote Doomsday.
+= newsSet | critic | the interviewer taps the WRITERS card twice | medium |
+> Theory three. The branch got deleted, and Steve was pulled out of it before it disappeared. Rescued, or recruited, by someone who knows how the multiverse works.
+= tva | steve | Steve standing in an orange office, confused, a clerk handing him a file | two-shot |
+= timeline | — | a branch dissolves, one small figure jumps out | graphic |
+> We don't know which one is true. Marvel hasn't said. But each one changes what comes next.
+= void | — | three doors again, two lights go off, one keeps flickering | graphic |
+
+> If it's the branch, there could be a whole other world where Steve never stopped being Steve. If it's our world, then old Steve might still be out there, on that bench, watching. And if it's theory three, somebody has big plans for him.
+= void | steveOld | old Steve on a bench in an empty white space, a single lamp above | wide |
+## CH9 | Who carries the shield? | Steve is coming back. Does Captain America change?
+> Chapter nine. Who carries the shield?.
+= void | — | chapter card: CHAPTER 9 and the title | graphic |
+> So here's the big worry. If Steve comes back, does Sam have to give the shield back?
+= rooftop | sam | Sam alone on the rooftop, shield on his arm, wind blowing | medium |
+> In the comics, this has actually happened. Steve once lost his powers, aged into an old man, and Sam took over as Captain America.
+= comicShop | fans | a fan flips through a comic, the page shows an old man and a winged hero | medium |
+> According to the comics, a villain drained the serum out of Steve's body, and the years caught up with him all at once. He couldn't hold the shield anymore, so he gave it to Sam.
+= comicShop | steveOld | a comic panel: old Steve sitting with the shield across his knees | insert |
+= comicShop | sam | the next panel: Sam with wings and the shield, flying | insert |
+> Sam's run as Captain America in the comics reportedly started in 2014. And it didn't stick forever. Steve got his youth back, and the shield went back and forth between them.
+= comicShop | fans | a fan holds up two comics side by side, one in each hand | medium |
+> Later, Steve got young again, and for a while, there were two Captain Americas.
+= comicShop | steve, sam | the two of them standing side by side, both with stars | two-shot |
+> In the movies, Sam is also confirmed for Doomsday, as Captain America.
+= void | — | a cast card with SAM WILSON and a star | graphic |
+> So the most likely version? Sam keeps the shield. Steve comes back as something else. A father. A friend. Maybe a man with nothing left to prove.
+= lakeBench | steve, sam | the two on the bench, Sam holding the shield, Steve smiling | two-shot |
+> Because the movies have spent six years on Sam earning that shield. Taking it away now would undo all of it. And if there's one thing Steve never did, it's take back a gift.
+= rooftop | sam | Sam turns, the shield catching the light, wings opening | low angle |
+= lakeBench | steveOld | old Steve on the bench, hands folded, at peace | medium |
+> [pause] Which brings us back to that bench by the lake.
+= lakeBench | steveOld | old Steve on the bench, from behind, sunset | wide |
+> Old Steve didn't ask Sam to become him. He didn't make a speech about it. He just held out the shield, and let go.
+= lakeBench | samCasual | Sam looking down at the shield | close-up |
+> Whatever Steve comes back as, that part already happened.
+= lakeBench | steveOld | old Steve, a small proud smile | close-up |
+> [pause] So, where is old Steve Rogers? Maybe in our world. Maybe in a branch. Maybe somewhere the TVA never found.
+= timeline | — | the timeline with all its branches, slowly zooming out | graphic |
+> But on December eighteenth, we're about to find out which Steve is coming home.
+= porch | steve | Steve looking out at a wide field, the sun coming up | wide |
+> And whether he still wants the shield. Or whether, after everything, he just wants the dance.
+= porch | steve, peggy | Steve and Peggy dancing slowly as the lights fade | medium |
+
+
+## CH10 | Fact or theory | What we actually know, and what we're guessing.
+> Chapter ten. Fact or theory.
+= void | — | chapter card: CHAPTER 10 and the title | graphic |
+> Before you go, let's separate what we know from what we're guessing.
+= void | — | a split screen: FACT on the left in white, THEORY on the right in yellow | graphic |
+> Because with a movie this close, the internet is full of rumors. Leaked toys. Leaked posters. Leaked everything. We only counted what Marvel has shown, or what the creators said on the record.
+= hallway | fans | fans holding up blurry phone photos, a big MAYBE stamp over them | wide |
+> Fact. Steve went back in time, stayed with Peggy, and handed the shield to Sam as an old man. That's on screen.
+= lakeBench | steveOld, samCasual | the handoff, frozen like a photo | two-shot |
+> Fact. Sam is Captain America, on screen and in Marvel's cast list for Doomsday.
+= rooftop | sam | Sam, wings folded, shield on his back | medium |
+> Fact. Marvel's teaser says Steve Rogers will return, and Doomsday opens on December eighteenth, 2026.
+= void | — | DECEMBER 18 stamped on a calendar page | graphic |
+> Also a fact. The people who made Endgame gave two different answers about where Steve lived. Both were on the record.
+= newsSet | critic | two cards side by side, BRANCH and SAME WORLD | medium |
+> Theory. That the Steve in the teaser comes from his life with Peggy in a branch. Theory. That he was Peggy's secret husband in our world. Theory. That the TVA deleted his branch and somebody saved him.
+= void | — | three yellow THEORY labels stack up | graphic |
+> And here's the one thing nobody has told us yet. Whether the shield is going to change hands again.
+= museum | — | the empty glass case, spotlight on, nothing inside | slow push |
+> So, which Steve do you think is coming back? Tell us. And if the shield ends up back on Steve's arm, well, that's another video.
+= porch | steve | Steve smiles at the camera, then looks off, the sun behind him | medium |
