@@ -161,8 +161,8 @@ export function throneHall(f, o = {}) {
 // throne prop: back (behind actor) + arms/seat front (in front of the actor's legs/cloak)
 export function throne(cx, base, f) {
   const T = SCENE.throne;
-  const back = `<g>${glow(cx, base - 330, 260, '#BFE07A', 0.15)}${path(`M${cx - 170} ${base - 130} L${cx - 150} ${base - 480} L${cx} ${base - 560} L${cx + 150} ${base - 480} L${cx + 170} ${base - 130} Z`, '#2F6A3A')}${path(`M${cx} ${base - 560} L${cx + 150} ${base - 480} L${cx + 170} ${base - 130} L${cx + 20} ${base - 130} Z`, '#24562E')}${path(`M${cx - 120} ${base - 160} L${cx - 110} ${base - 450} L${cx} ${base - 510} L${cx + 110} ${base - 450} L${cx + 120} ${base - 160} Z`, 'none', `stroke="${T.gold}" stroke-width="10"`)}${path(`M${cx} ${base - 470} L${cx + 26} ${base - 420} L${cx} ${base - 370} L${cx - 26} ${base - 420} Z`, T.gold)}${rect(cx - 150, base - 140, 300, 50, '#2A5A33')}</g>`;
-  const front = `<g>${rect(cx - 210, base - 230, 70, 230, '#2F6A3A')}${rect(cx - 210, base - 250, 80, 30, T.gold)}${rect(cx + 140, base - 230, 70, 230, '#24562E')}${rect(cx + 130, base - 250, 80, 30, T.gold)}${rect(cx - 150, base - 92, 300, 92, '#2A5A33')}${rect(cx - 150, base - 92, 300, 10, T.gold)}${path(`M${cx} ${base - 70} L${cx + 18} ${base - 46} L${cx} ${base - 22} L${cx - 18} ${base - 46} Z`, T.gold)}</g>`;
+  const back = `<g>${glow(cx, base - 330, 260, '#BFE07A', 0.15)}${path(`M${cx - 170} ${base - 130} L${cx - 150} ${base - 480} L${cx} ${base - 560} L${cx + 150} ${base - 480} L${cx + 170} ${base - 130} Z`, '#2F6A3A')}${path(`M${cx} ${base - 560} L${cx + 150} ${base - 480} L${cx + 170} ${base - 130} L${cx + 20} ${base - 130} Z`, '#24562E')}${path(`M${cx - 120} ${base - 160} L${cx - 110} ${base - 450} L${cx} ${base - 510} L${cx + 110} ${base - 450} L${cx + 120} ${base - 160} Z`, 'none', `stroke="${T.gold}" stroke-width="10"`)}${path(`M${cx} ${base - 470} L${cx + 26} ${base - 420} L${cx} ${base - 370} L${cx - 26} ${base - 420} Z`, T.gold)}${rect(cx - 150, base - 140, 300, 50, '#2A5A33')}${rect(cx - 150, base - 92, 300, 92, '#2A5A33')}${rect(cx - 150, base - 92, 300, 10, T.gold)}</g>`;
+  const front = `<g>${rect(cx - 205, base - 120, 92, 120, '#2F6A3A')}${rect(cx - 215, base - 136, 112, 24, T.gold)}${rect(cx + 113, base - 120, 92, 120, '#24562E')}${rect(cx + 103, base - 136, 112, 24, T.gold)}</g>`;
   return { back, front };
 }
 
@@ -201,7 +201,7 @@ export function lab(f, o = {}) {
 export function balcony(f, o = {}) {
   const B = SCENE.balcony; const base = o.base ?? 860; const sky = lin([[0, B.sky0], [0.55, B.sky1], [1, B.sky2]]);
   let far = `<defs>${sky.def}</defs>` + rect(-400, -300, 2720, 1500, `url(#${sky.id})`);
-  far += `<circle cx="1500" cy="300" r="70" fill="#FFE2B0" opacity="0.9"/>` + glow(1500, 300, 260, '#FFC890', 0.35);
+  far += `<circle cx="1120" cy="250" r="70" fill="#FFE2B0" opacity="0.9"/>` + glow(1120, 250, 260, '#FFC890', 0.35);
   const r = rng(3); for (let i = 0; i < 50; i++) far += `<circle cx="${fmt(-300 + r() * 2500)}" cy="${fmt(-200 + r() * 420)}" r="${fmt(1 + r() * 1.5)}" fill="#FFF6DC" opacity="${fmt(0.3 + 0.5 * Math.abs(Math.sin(f * 0.08 + i)))}"/>`;
   let mtn = faceted(-400, 2400, 640, 7, 2, B.mtnFar, '#4E3F78') + faceted(-300, 2300, 700, 9, 6, B.mtnMid, '#3D3062');
   // town silhouette with lit windows + castle towers
@@ -215,7 +215,7 @@ export function balcony(f, o = {}) {
   rail += rect(-400, base - 44, 2720, 16, B.stoneDark);
   // foreground: a tall pillar edge + hanging lantern (occluders)
   const fg = `<g>${rect(-160, -200, 220, 1500, '#5E5470')}${rect(20, -200, 40, 1500, '#4A4060')}<g transform="translate(1880 ${fmt(140 + Math.sin(f / FPS) * 3)})"><path d="M0 -400 L0 0" stroke="#2A2230" stroke-width="5"/>${glow(0, 40, 160, '#FFC870', 0.5)}<path d="M-26 0 L26 0 L20 80 L-20 80 Z" fill="#3A3040"/><rect x="-16" y="10" width="32" height="60" fill="#FFD98A"/></g></g>`;
-  return { back: [{ d: 0.1, svg: far }, { d: 0.25, svg: mtn }, { d: 0.45, svg: town }, { d: 1, svg: floor }], front: [{ d: 1.08, svg: rail }, { d: 1.35, svg: fg }] };
+  return { back: [{ d: 0.1, svg: far }, { d: 0.25, svg: mtn }, { d: 0.45, svg: town }, { d: 0.92, svg: floor + rail }], front: [{ d: 1.35, svg: fg }] };
 }
 
 // ================================================================ extra core modules for the full video
