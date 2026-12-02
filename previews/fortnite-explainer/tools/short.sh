@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # short.sh Sxx — render one vertical Short end-to-end: frames (30 fps, 1080x1920) -> audio slice mix (-14 LUFS) -> loop-clean -> mux.
 set -euo pipefail; cd "$(dirname "$0")/.."
-ID=$1; SS=${SS:-1.25}
+ID=$1; SS=${SS:-1.25}; mkdir -p shorts
 read T0 T1 SLUG < <(python3 -c "import json,re;s=[x for x in json.load(open('shorts.json')) if x['id']=='$ID'][0];print(s['t0'],s['t1'],re.sub(r'[^a-z0-9]+','-',s['title'].lower()).strip('-'))")
 node render.mjs --vertical --timeline engine/episode.js --short $ID --ss $SS --workers ${WORKERS:-3} --out short_${ID}_video.mp4
 python3 audio/mix.py slice $T0 $T1 build/short_${ID}_audio.wav
