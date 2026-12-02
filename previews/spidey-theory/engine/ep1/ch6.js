@@ -121,6 +121,7 @@ export const SHOTS = {
   'ch6-001': fxShot('ch6-001', { set: 'void', cam: C([0, 1.45, 5.2], [0, 1.25, 0], 0.08, 40),
     cast: [card(NE, 'ned', 0, 0.2, 'full', 0.9, t => ({ ...life(t, 601), pose: poseAt(t, [[0, 'rest'], [1.6, 'pointUp']]), brow: at(t, [[0, 'neutral'], [1.6, 'raised']]), mouth: 'grin', look: [0.2, -0.6], tilt: tilt(t, 0.03) }))] }, {
     post(ctx, t, W, H, V) { const s = S1(W, H), cx = V ? W * 0.45 : W / 2, cy = V ? H * 0.37 : H * 0.2;
+      if (V) { const hp = proj([0.34, 1.62, 0.2]); sparks(ctx, hp[0], hp[1], 90 * s, t, { n: 16, seed: 11, size: s }); sparks(ctx, cx, H * 0.45, W * 0.3, t * 0.7, { n: 18, seed: 9, size: 1.2 * s, spread: 0.6 }); return; }
       const title = '6 · ned does magic', rev = cl((t - 0.15) / 1.9); ctx.save(); ctx.font = `${(V ? 104 : 128) * s}px Lilita`; const full = ctx.measureText(title).width; ctx.restore();
       // tag body sized to the full title; text revealed letter by letter with a spark at the pen point
       const size = (V ? 104 : 128) * s * Math.min(1, (W * 0.86) / (full + 150 * s)); ctx.save(); ctx.font = `${size}px Lilita`; const tw = ctx.measureText(title).width; const pw = tw + size * 1.15, ph = size * 1.3, k = eo(t / 0.3);
@@ -172,9 +173,9 @@ export const SHOTS = {
   // 10 · macro insert: the sling ring on Peter's palm
   'ch6-010': fxShot('ch6-010', { set: 'sanctum', cam: C([0.6, 1.42, 1.85], [0.5, 1.35, 0], 0.08),
     cast: [card(PE, 'peterB', 0.3, 0, 'bust', 1.6, t => ({ ...life(t, 608), pose: poseAt(t, [[0, 'rest'], [0.3, RING_HAND]]), brow: 'raised', mouth: at(t, [[0, 'flat'], [0.9, 'o']]), look: [-0.7, 0.3], tilt: -0.05 + tilt(t, 0.02) }))] }, {
-    post(ctx, t, W, H) { const k = eo((t - 0.45) / 0.3); if (k <= 0) return; const s = S1(W, H), p = proj(RINGPT); glow(ctx, p[0], p[1], 120 * s, '255,190,80', 0.5 * k);
+    post(ctx, t, W, H, V) { const k = eo((t - 0.45) / 0.3); if (k <= 0) return; const s = S1(W, H), p = proj(V ? RINGPT_V : RINGPT); glow(ctx, p[0], p[1], 120 * s, '255,190,80', 0.5 * k);
       ctx.save(); ctx.translate(p[0], p[1]); ctx.scale(pop(k), pop(k)); ctx.rotate(-0.3); for (const [r, lw, c] of [[40, 15, '#8a5a10'], [40, 10, '#e8b84a'], [40, 3, '#fff0b0']]) { ctx.strokeStyle = c; ctx.lineWidth = lw * s; ctx.beginPath(); ctx.ellipse(0, 0, r * s * 1.35, r * s * 0.95, 0, 0, 7); ctx.stroke(); }
-      ctx.strokeStyle = '#e8b84a'; ctx.lineWidth = 9 * s; ctx.beginPath(); ctx.ellipse(54 * s, -2 * s, 26 * s, 34 * s, 0, 0, 7); ctx.stroke(); ctx.restore(); sparks(ctx, p[0], p[1], 80 * s, t, { n: 10, seed: 31, size: s * 0.8 }); },
+      ctx.strokeStyle = '#e8b84a'; ctx.lineWidth = 9 * s; ctx.beginPath(); ctx.ellipse(54 * s, -2 * s, 26 * s, 34 * s, 0, 0, 7); ctx.stroke(); ctx.restore(); sparks(ctx, p[0], p[1], 80 * s, t, { n: 10, seed: 31, size: s * 0.8 }); if (V) tag(ctx, 'sling ring', W * 0.45, H * 0.13, 110 * s, { k: eo((t - 0.7) / 0.3) }); },
     label: { text: 'sling ring', world: null, side: 'right', from: 0.7 } }),
   // 11 · diagram: ring + hand twirl = portal
   'ch6-011': fxShot('ch6-011', { set: 'void', cam: C([0, 1.5, 5.4], [0, 1.4, 0], 0.05, 40) }, {
@@ -262,8 +263,8 @@ export const SHOTS = {
     label: { text: 'in the comics', world: [0.25, 1.35, 0.2], side: 'left', from: 0.4 } }),
   'ch6-025': fxShot('ch6-025', { set: 'void', cam: C([0.0, 1.5, 2.4], [0.0, 1.45, 0], 0.12),
     cast: [card(NE, 'nedB', 0, 0, 'bust', 1.6, t => ({ ...life(t, 622), pose: poseAt(t, [[0, 'rest'], [0.6, 'ok']]), brow: at(t, [[0, 'smug'], [0.3, 'raised']]), mouth: at(t, [[0, 'grin'], [0.3, 'o'], [1.2, 'grin']]), look: [0.4, -0.1], tilt: 0.05 + tilt(t, 0.02) }))] }, {
-    post(ctx, t, W, H, V) { const s = S1(W, H), h = proj(HAT_BUST), r = Math.abs(proj([0.3, HAT_BUST[1], HAT_BUST[2]])[0] - h[0]) / 0.3 * 0.0026; wizardHat(ctx, h[0], h[1], r, t); sparks(ctx, h[0], h[1] - 200 * s, 260 * s, t, { n: 22, seed: 43, size: s * 1.2 });
-      stamp(ctx, 'retconned', V ? W * 0.43 : W * 0.75, V ? H * 0.56 : H * 0.62, (V ? 96 : 110) * s, eo((t - 0.2) / 0.3)); } }),
+    post(ctx, t, W, H, V) { const s = S1(W, H), h = proj(HAT_BUST), r = Math.abs(proj([0.3, HAT_BUST[1], HAT_BUST[2]])[0] - h[0]) / 0.3 * 0.0026 * (V ? 0.72 : 1); wizardHat(ctx, h[0], h[1] - (V ? H * 0.08 : 0), r, t); sparks(ctx, h[0], h[1] - 200 * s, 260 * s, t, { n: 22, seed: 43, size: s * 1.2 });
+      stamp(ctx, 'retconned', V ? W * 0.43 : W * 0.75, V ? H * 0.8 : H * 0.62, (V ? 84 : 110) * s, eo((t - 0.2) / 0.3)); } }),
   'ch6-026': fxShot('ch6-026', { set: 'void', cam: C([0.3, 1.35, 1.95], [0.25, 1.28, 0], 0.08),
     cast: [card(NE, 'nedB', 0, 0, 'bust', 1.6, t => ({ ...life(t, 623), pose: poseAt(t, [[0, 'rest'], [0.2, 'finger']]), brow: 'raised', mouth: 'o', look: [0.6, -0.5], tilt: 0.04 }))] }, {
     post(ctx, t, W, H) { const s = S1(W, H), f = proj(FINGER_BUST); glow(ctx, f[0], f[1], 200 * s, '255,170,60', 0.5); sparks(ctx, f[0], f[1], 160 * s, t, { n: 30, seed: 44, size: 1.3 * s }); },
@@ -278,7 +279,7 @@ export const SHOTS = {
     post(ctx, t, W, H) { const s = S1(W, H), p = proj([-1.6, 1.35 + 0.04 * Math.sin(t * 2), -1.2]), fl = 0.55 + 0.45 * Math.sin(t * 3.1) * Math.sin(t * 1.7 + 1); glow(ctx, p[0], p[1], 220 * s, '255,170,60', 0.5 * fl + 0.2); sparks(ctx, p[0], p[1], 90 * s, t, { n: 10, seed: 46, size: 0.9 * s }); } }),
 };
 // tuned overlay anchors (world points; checked on stills)
-var RINGPT = [0.95, 1.12, 0.02], U2 = 1, HAT_FULL = [0, 1.33, 0.2], HAT_BUST = [0, 1.5, 0], FINGER_BUST = [0.55, 1.03, 0.02];
+var RINGPT_V = [0.45, 1.0, 0.15], V0 = () => I().ctx.canvas.height > I().ctx.canvas.width, RINGPT = [0.95, 1.12, 0.02], U2 = 1, HAT_FULL = [0, 1.33, 0.2], HAT_BUST = [0, 1.5, 0], FINGER_BUST = [0.55, 1.03, 0.02];
 // labels that point at an overlay prop
-SHOTS['ch6-010'] && Object.defineProperty(SHOTS['ch6-010'], 'label', { enumerable: true, configurable: true, get: (g => () => { g(); return { text: 'sling ring', world: [RINGPT[0], RINGPT[1] + 0.06, RINGPT[2]], side: 'right', from: 0.7 }; })(Object.getOwnPropertyDescriptor(SHOTS['ch6-010'], 'label').get) });
+SHOTS['ch6-010'] && Object.defineProperty(SHOTS['ch6-010'], 'label', { enumerable: true, configurable: true, get: (g => () => { g(); if (V0()) return null; const R0 = RINGPT; return { text: 'sling ring', world: [R0[0], R0[1] + 0.06, R0[2]], side: V0() ? 'left' : 'right', from: 0.7 }; })(Object.getOwnPropertyDescriptor(SHOTS['ch6-010'], 'label').get) });
 SHOTS['ch6-026'] && Object.defineProperty(SHOTS['ch6-026'], 'label', { enumerable: true, configurable: true, get: (g => () => { g(); return { text: 'apprentice', world: [FINGER_BUST[0], FINGER_BUST[1] + 0.05, FINGER_BUST[2]], side: 'left', from: 0.5 }; })(Object.getOwnPropertyDescriptor(SHOTS['ch6-026'], 'label').get) });
