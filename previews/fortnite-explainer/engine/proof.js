@@ -6,7 +6,7 @@ import { actor, glider } from './cast.js';
 import { K, E, blinkT, darts, exprT, poseT, follow } from './anim.js';
 
 export const FPS = 30, DURATION = 30;
-export const TEASE = { big: 'DEC 5', small: 'the end of an era?' };   // set from verified research before final render
+export const TEASE = { big: 'DEC 5', small: 'out of time: the end of an era' };   // verified: Epic's "Out of Time Chapter Finale Event", Dec 5 2026 (see research.md)
 const U = 1.95 / 310;                     // world metres per rig unit (adult ~1.9 m)
 const REG = { full: [-200, -420, 200, 20], bust: [-150, -330, 150, -95], llama: [-180, -380, 200, 20], glider: [-170, -560, 170, 20] };
 function A(key, name, st, o = {}) { const region = REG[o.reg || (name === 'llama' ? 'llama' : 'full')]; const r = o.svg ? { svg: o.svg } : actor(name, st);
