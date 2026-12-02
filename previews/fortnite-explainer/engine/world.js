@@ -113,7 +113,7 @@ export class Card {
     const [x0, y0, x1, y1] = this.region, W = this.cv.width, H = this.cv.height;
     const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="${x0} ${y0} ${x1 - x0} ${y1 - y0}">${flip ? `<g transform="scale(-1 1)">${svgBody}</g>` : svgBody}</svg>`;
     this.img.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg); await this.img.decode();
-    const c = this.cv.getContext('2d'); c.clearRect(0, 0, W, H); c.drawImage(this.img, 0, 0, W, H); this.tex.needsUpdate = true;
+    const c = this.cv.getContext('2d'); c.clearRect(0, 0, W, H); const o = Math.max(1, this.res * 0.9); c.filter = `drop-shadow(0 0 ${o}px rgba(26,14,30,0.95)) drop-shadow(0 0 ${o * 0.5}px rgba(26,14,30,0.8))`; c.drawImage(this.img, 0, 0, W, H); c.filter = 'none'; this.tex.needsUpdate = true;   // thin ink outline so puppets pop off the 3D set
   }
 }
 
