@@ -129,7 +129,8 @@ try {
   if (V) {   // vertical cut: vertical time -> source time (build/vertical.json), hook text, word-by-word captions, seamless loop tail
     const VT = await (await fetch(`${BD}/vertical.json`)).json(); window.TOTAL_FRAMES = Math.round(VT.total * FPS); window.OUT = [OW, OH];
     const HOOK_T = 2.5, HOOK_LINES = VT.hook || ['Ned NEVER forgot', 'Spider-Man?! 🕷️'], PART = VT.part || null, ENDC = VT.endcard || null, END_T = VT.endcard_dur || 1.0;
-    function hook(tv) { if (tv >= HOOK_T + 0.25) return; const k = Math.min(1, tv / 0.25), out = Math.max(0, Math.min(1, (HOOK_T + 0.25 - tv) / 0.25)), b = 1 + 2.4 * Math.pow(k - 1, 3) + 1.4 * Math.pow(k - 1, 2);
+    function hook(tv) { if (tv >= HOOK_T + 0.25) return; const k = Math.min(1, 0.6 + tv / 0.25 * 0.4),   // already readable on frame 1
+      out = Math.max(0, Math.min(1, (HOOK_T + 0.25 - tv) / 0.25)), b = 1 + 2.4 * Math.pow(k - 1, 3) + 1.4 * Math.pow(k - 1, 2);
       ctx.save(); ctx.globalAlpha = out; ctx.translate(OW * 0.46, OH * 0.17); ctx.rotate(-0.03); ctx.scale(b, b); ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
       const lines = HOOK_LINES; ctx.font = '118px Lilita, "Noto Color Emoji"'; const w = Math.max(...lines.map(l => ctx.measureText(l).width)) + 90, h = 2 * 132 + 70;
       ctx.shadowColor = 'rgba(20,8,4,.55)'; ctx.shadowBlur = 26; ctx.shadowOffsetY = 10; ctx.fillStyle = '#fbf0d8'; ctx.beginPath(); ctx.roundRect(-w / 2, -h / 2, w, h, 44); ctx.fill(); ctx.shadowColor = 'transparent';

@@ -20,7 +20,7 @@ for a, b, n in sm.get_matching_blocks():
     for k in range(n):
         if owner[a + k] not in first: first[owner[a + k]] = W[b + k]["s"]
 miss = [i for i in range(len(paras)) if i not in first]; assert not miss, f"paragraphs not found in the narration: {miss}"
-total = round(sf.info(B / "narr.wav").duration + 1.0, 3)
+total = round(round((sf.info(B / "narr.wav").duration + 0.4) * 24) / 24, 4)   # whole frames (sections concat with no A/V drift); 0.4 s tail: chapter breaks land at ~0.65 s in the joined track
 starts = [0.0] + [max(0.0, first[i] - 0.12) for i in range(1, len(paras))]; ends = starts[1:] + [total]
 # keep the shot list's shots (stable ids): map each estimated cut through a piecewise-linear time map whose knots are the
 # paragraph starts (185-wpm estimate -> real narration), then snap to word starts

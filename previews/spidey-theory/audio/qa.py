@@ -44,7 +44,7 @@ R["boundary_click_check"]["note"] = "one continuous audio track: no audio edits 
 nx, _ = sf.read(B / "narr.wav"); ed = []
 for r in json.load(open(B / "tighten.json")):
     c = int(r["join_out"] * sr); w = nx[c - int(.03 * sr):c + int(.03 * sr)]; ed.append({"t": r["join_out"], "peak_dBFS_in_60ms": round(float(20 * np.log10(np.max(np.abs(w)) + 1e-9)), 1)})
-R["pause_edit_points"] = {"n": len(ed), "loudest_dBFS": max(e["peak_dBFS_in_60ms"] for e in ed), "note": "every tightening cut sits in silence with a 25 ms equal-power crossfade"}
+R["pause_edit_points"] = {"n": len(ed), "loudest_dBFS": max((e["peak_dBFS_in_60ms"] for e in ed), default=None), "note": "every tightening cut sits in silence with a 25 ms equal-power crossfade"}
 R["duration_s"] = round(len(x) / sr, 3)
 json.dump(R, open(B / "audio_qa.json", "w"), indent=1); print(json.dumps(R, indent=1))
 subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", B / "mix.wav", "-filter_complex", "showwavespic=s=1920x360:colors=#d22a36|#2f5aa8:split_channels=0", "-frames:v", "1", (B if os.environ.get("BUILD") else ROOT) / "audio_qa.png"], check=True)
