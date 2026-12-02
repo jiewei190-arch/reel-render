@@ -133,10 +133,21 @@ def main():
                 "camera": cam, "props": props, "fx": fx, "visual_hint": b["visual"], "transition_in": "cut" if prev_set == set_id or not shots else "cut_new_set",
             }
             shots.append(shot); t += dur; prev_cam = cam_name; prev_set = set_id
+    # RE-TIME to the real narration when audio/build/beats.json exists (beat word timings from Whisper on the tightened track)
+    bj = os.path.join(ROOT, "audio", "build", "beats.json"); timed = False
+    if os.path.exists(bj):
+        J = json.load(open(bj)); bt = {b["beat"]: b for b in J["beats"]}; order = [b["beat"] for b in J["beats"]]; timed = True
+        for bi, beat in enumerate(order):
+            ss = [x for x in shots if x["beat"] == beat]; b0 = 0.0 if bi == 0 else bt[beat]["start"] - 0.06; b1 = (bt[order[bi + 1]]["start"] - 0.06) if bi + 1 < len(order) else J["total"]
+            wsum = sum(max(1, len(x["narration"].replace("[pause]", "").split())) for x in ss); acc = b0
+            for x in ss:
+                d = (b1 - b0) * max(1, len(x["narration"].replace("[pause]", "").split())) / wsum; x["start_s"], x["end_s"] = round(acc, 3), round(acc + d, 3); acc += d
+                x["start_frame"], x["end_frame_exclusive"] = round(x["start_s"] * FPS), round(x["end_s"] * FPS)
+        t = J["total"]
     durs = [s["end_s"] - s["start_s"] for s in shots]
     todo = sorted({s["set"]["id"] for s in shots if s["set"]["status"] == "to_build"})
     out = {
-        "kind": "estimated shot manifest — timings at 200 wpm from script.md; RE-TIME to the real narration audio in stage 6",
+        "kind": ("shot manifest TIMED TO THE REAL NARRATION (Whisper word timings on the tightened ElevenLabs track)" if timed else "estimated shot manifest — timings at 200 wpm from script.md; re-time to real audio"),
         "fps": FPS, "width": 1920, "height": 1080, "wpm": WPM, "pause_s": PAUSE,
         "total_estimated_s": round(t, 2), "shot_count": len(shots), "avg_shot_s": round(sum(durs) / len(durs), 2), "min_shot_s": round(min(durs), 2), "max_shot_s": round(max(durs), 2),
         "chapters": [{**c, "start_s": next(s["start_s"] for s in shots if s["chapter"] == c["id"]), "end_s": [s for s in shots if s["chapter"] == c["id"]][-1]["end_s"]} for c in chapters],

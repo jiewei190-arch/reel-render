@@ -11,7 +11,7 @@ const args = {}; { const a = process.argv.slice(2); for (let i = 0; i < a.length
 const TYPES = { '.html': 'text/html', '.js': 'text/javascript', '.mjs': 'text/javascript', '.json': 'application/json', '.woff2': 'font/woff2', '.ttf': 'font/ttf' };
 const server = http.createServer((req, res) => { const p = path.join(HERE, decodeURIComponent(req.url.split('?')[0])); if (!p.startsWith(HERE) || !fs.existsSync(p) || fs.statSync(p).isDirectory()) { res.writeHead(404); return res.end(); } res.writeHead(200, { 'Content-Type': TYPES[path.extname(p)] || 'application/octet-stream', 'Cache-Control': 'no-store' }); fs.createReadStream(p).pipe(res); }).listen(0);
 const PORT = server.address().port;
-const QS = (args.vertical ? 'vertical=1&' : '') + (args.timeline ? 'timeline=' + args.timeline + '&' : '') + (args.ss ? 'ss=' + args.ss + '&' : '');
+const QS = (args.short ? 'short=' + args.short + '&' : '') + (args.part ? 'part=' + args.part + '&' : '') + (args.vertical ? 'vertical=1&' : '') + (args.timeline ? 'timeline=' + args.timeline + '&' : '') + (args.ss ? 'ss=' + args.ss + '&' : '');
 async function open(browser) { const page = await browser.newPage({ viewport: args.vertical ? { width: 1080, height: 1920 } : { width: 1920, height: 1080 } }); page.on('pageerror', e => console.log('[pageerror]', e.message)); await page.goto(`http://localhost:${PORT}/player.html?${QS}`); await page.waitForFunction('window.READY===true||!!window.BOOT_ERROR', null, { timeout: 120000 }); const be = await page.evaluate('window.BOOT_ERROR'); if (be) throw new Error(be); return page; }
 const withTimeout = (p, ms, what) => Promise.race([p, new Promise((_, rej) => setTimeout(() => rej(new Error('timeout: ' + what)), ms))]);
 const shot = (page, f, type = 'jpeg') => withTimeout(page.evaluate(i => window.renderFrame(i), f), 90000, 'frame ' + f).then(() => page.locator('#out').screenshot({ type, ...(type === 'jpeg' ? { quality: 96 } : {}) }));
@@ -28,7 +28,7 @@ try {
   } else {
     const b0 = await chromium.launch(LAUNCH); const p0 = await open(b0); const total = await p0.evaluate('window.TOTAL_FRAMES'); FPS = await p0.evaluate('window.FPS'); await b0.close();
     const f0 = +(args.from || 0), f1 = Math.min(total, +(args.to || total));
-    const NW = +(args.workers || Math.max(1, os.cpus().length - 1)); const parts = path.join(BUILD, `parts_${f0}_${f1}`); if (args.fresh) fs.rmSync(parts, { recursive: true, force: true }); fs.mkdirSync(parts, { recursive: true });
+    const NW = +(args.workers || Math.max(1, os.cpus().length - 1)); const parts = path.join(BUILD, `parts_${(args.out || "main").replace(/\.mp4$/, "")}_${f0}_${f1}`); if (args.fresh) fs.rmSync(parts, { recursive: true, force: true }); fs.mkdirSync(parts, { recursive: true });
     const CH = 48, chunks = []; for (let a = f0; a < f1; a += CH) chunks.push([a, Math.min(f1, a + CH)]);
     const todo = chunks.filter(([a]) => !fs.existsSync(path.join(parts, `c${String(a).padStart(6, '0')}.ok`))); let done = 0; const errs = new Set();
     console.log(`frames ${f0}-${f1} on ${NW} workers; ${chunks.length - todo.length}/${chunks.length} chunks already done`);

@@ -62,3 +62,26 @@ export function glider(name, st = {}) { const h = human(PUPPETS[name], { ...st, 
   return { svg: c + h.svg, anchors: h.anchors }; }
 export const PUPPETS = { recruitA: RECRUIT_A, recruitB: RECRUIT_B, banana: BANANA, knight: KNIGHT, dj: DJ };
 export const actor = (name, st) => name === 'llama' ? llama(st) : human(PUPPETS[name], st);
+
+// ---- episode cast additions (original generic designs) ----
+export const HOST = base({ H: 296, headW: 104, headH: 108, jaw: 0.84, skin: '#E9A073', skinShade: '#CF8660', hair: { style: 'parted', color: '#3A2618', extra: '#3A2618' }, browColor: '#2A1A12', glasses: true, cheeks: true,
+  outfit: { shirt: '#F2E6D0', shirtShade: '#D8CCB6', vest: '#C8503A', vestShade: '#A63E2E', sleeve: '#C8503A', cuff: '#F2E6D0', legs: '#3A4A5A', legShade: '#2E3C4A', shoes: '#2A2420', belt: '#2A2420' } });
+export const AGENT = base({ H: 304, headW: 100, headH: 106, jaw: 0.86, skin: '#C98A5E', skinShade: '#AE7049', hair: { style: 'short', color: '#1E1614' }, browColor: '#1E1614',
+  outfit: { shirt: '#22262E', shirtShade: '#1A1D24', collar: '#ECECE4', sleeve: '#22262E', legs: '#22262E', legShade: '#1A1D24', shoes: '#111', belt: '#111' },
+  headExtra: (w, h) => ({ front: `<rect x="${fmt(-w * 0.44)}" y="${fmt(-h * 0.04)}" width="${fmt(w * 0.88)}" height="${fmt(h * 0.2)}" rx="${fmt(h * 0.06)}" fill="#111"/><rect x="${fmt(-w * 0.36)}" y="${fmt(-h * 0.01)}" width="${fmt(w * 0.2)}" height="${fmt(h * 0.05)}" rx="3" fill="#fff" opacity="0.35"/>` }) });
+export const HUSK = base({ H: 270, headW: 102, headH: 104, jaw: 0.9, skin: '#8AA08A', skinShade: '#6E846E', hair: { style: 'none', color: '#000' }, browColor: '#2A3A2A',
+  outfit: { shirt: '#6A5A4A', shirtShade: '#54463A', sleeve: '#6A5A4A', legs: '#4A4A3A', legShade: '#3A3A2E', shoes: '#2A221E' },
+  headExtra: (w, h) => ({ front: `<path d="M${fmt(-w * 0.5)} ${fmt(-h * 0.3)} Q0 ${fmt(-h * 0.75)} ${fmt(w * 0.5)} ${fmt(-h * 0.3)} L${fmt(w * 0.3)} ${fmt(-h * 0.36)} L${fmt(w * 0.1)} ${fmt(-h * 0.28)} L${fmt(-w * 0.12)} ${fmt(-h * 0.4)} L${fmt(-w * 0.3)} ${fmt(-h * 0.3)} Z" fill="#3A4A3A"/>` }) });
+export function blocky(st = {}) {   // generic boxy brick-style figure (not any specific toy design)
+  const c = st.colors || ['#F2D23C', '#D8463A', '#3A6AA8']; const lid = clamp(st.blink ?? 0); const arm = st.wave ?? 0; const b = st.bob ?? 0;
+  let s = `<g transform="translate(0 ${fmt(-b)})"><rect x="-46" y="-120" width="40" height="120" rx="6" fill="${c[2]}"/><rect x="6" y="-120" width="40" height="120" rx="6" fill="${c[2]}"/><rect x="-50" y="-150" width="100" height="34" rx="6" fill="${c[2]}"/>`;
+  s += `<path d="M-60 -290 L60 -290 L72 -150 L-72 -150 Z" fill="${c[1]}"/>`;
+  s += `<g transform="rotate(${fmt(-20 - arm * 110)} 66 -280)"><rect x="56" y="-284" width="30" height="110" rx="12" fill="${c[1]}"/><path d="M58 -176 a14 14 0 1 0 28 0" fill="none" stroke="${c[0]}" stroke-width="12"/></g>`;
+  s += `<g transform="rotate(20 -66 -280)"><rect x="-86" y="-284" width="30" height="110" rx="12" fill="${c[1]}"/><path d="M-84 -176 a14 14 0 1 0 28 0" fill="none" stroke="${c[0]}" stroke-width="12"/></g>`;
+  s += `<rect x="-22" y="-306" width="44" height="18" fill="${c[0]}"/><rect x="-50" y="-400" width="100" height="98" rx="18" fill="${c[0]}"/><rect x="-20" y="-418" width="40" height="22" rx="5" fill="${c[0]}"/>`;
+  const eh = 14 * (1 - lid) + 2; s += `<rect x="-30" y="${fmt(-366 - eh / 2)}" width="12" height="${fmt(eh)}" rx="6" fill="#1E1614"/><rect x="18" y="${fmt(-366 - eh / 2)}" width="12" height="${fmt(eh)}" rx="6" fill="#1E1614"/>`;
+  s += st.mouth && st.mouth !== 'closed' ? `<path d="M-24 -334 Q0 -314 24 -334 Z" fill="#1E1614"/>` : `<path d="M-22 -334 Q0 -322 22 -334" stroke="#1E1614" stroke-width="5" fill="none" stroke-linecap="round"/>`;
+  return { svg: s + '</g>', anchors: { head: [0, -360], top: [0, -420] } };
+}
+Object.assign(PUPPETS, { host: HOST, agent: AGENT, husk: HUSK });
+export const actor2 = (name, st) => name === 'llama' ? llama(st) : name === 'blocky' ? blocky(st) : human(PUPPETS[name], st);

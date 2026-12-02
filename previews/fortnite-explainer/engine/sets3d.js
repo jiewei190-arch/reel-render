@@ -75,6 +75,12 @@ export function island(variant = 'day') {
   for (let i = 0; i < 9; i++) { const seg = new THREE.Mesh(new THREE.PlaneGeometry(1.4, 10 + hash(i, 71) * 8), rM); seg.position.set(-20 + i * 5, Math.sin(i * 1.7) * 6, 0); seg.rotation.z = (hash(i, 72) - 0.5) * 1.6; rift.add(seg); rifts.push(seg); }
   const riftG = glowSprite('#ffd8a0', 90, 0.6); rift.add(riftG);
   const dust = motes(S, { n: 120, box: [40, 10, 40], center: [0, 4, 0], color: dusk ? '#ffd0b0' : '#fff8e0', size: 0.06, rise: 0.05, seed: 62, opacity: 0.5 });
+  // props toggled per shot: floating purple cube, rocket (with trail), Save-the-World style fort walls
+  const cube = new THREE.Group(); const cm = new THREE.Mesh(new THREE.BoxGeometry(3, 3, 3), new THREE.MeshLambertMaterial({ color: '#7a3ad8', emissive: '#4a1a9a', emissiveIntensity: 0.8, flatShading: true })); cube.add(cm);
+  const cg = glowSprite('#b07aff', 12, 0.55); cube.add(cg); for (let i = 0; i < 6; i++) { const r = new THREE.Mesh(new THREE.PlaneGeometry(2.2, 0.12), new THREE.MeshBasicMaterial({ color: '#e8d0ff', fog: false })); r.position.set(0, -1 + i * 0.4, 1.52); cube.add(r); } S.add(cube); cube.visible = false;
+  const rocket = new THREE.Group(); cyl(rocket, '#f2f2f2', 0.9, 0.9, 8, 0, 0, 0, 10); cone(rocket, '#d8463a', 0.9, 2.6, 0, 8, 0, 10); for (let i = 0; i < 4; i++) { const f = box(rocket, '#d8463a', 0.12, 2.2, 1.4, Math.cos(i * Math.PI / 2) * 1.0, 0, Math.sin(i * Math.PI / 2) * 1.0); f.rotation.y = -i * Math.PI / 2; }
+  for (let i = 0; i < 3; i++) cyl(rocket, '#3a6aa8', 0.92, 0.92, 0.35, 0, 2 + i * 2, 0, 10, { cast: false }); const flameR = glowSprite('#ffb040', 7, 0.95); flameR.position.y = -1.5; rocket.add(flameR); const smokeR = smokeColumn(S, 0, 0, 0, { n: 10, size: 1.6, rise: -1.2, life: 3, opacity: 0.55, wind: 0.6, seed: 9 }); S.add(rocket); rocket.visible = false;
+  const fort = new THREE.Group(); for (let i = 0; i < 9; i++) { const a = -0.9 + i * 0.22; const w = box(fort, i % 2 ? '#a8763e' : '#9a6a36', 2.4, 2.6, 0.25, Math.sin(a) * 9, 0, -Math.cos(a) * 9 + 3, -a); for (let k = 0; k < 3; k++) box(fort, '#6a4826', 2.42, 0.1, 0.27, Math.sin(a) * 9, 0.5 + k * 0.8, -Math.cos(a) * 9 + 3, -a, { cast: false }); } box(fort, '#8a8a92', 1.4, 3.6, 1.4, -4, 0, -4); cone(fort, '#5a5a62', 1.1, 1, -4, 3.6, -4, 4); S.add(fort); fort.visible = false;
   function drawStorm(t) { const k = stT.canvas.getContext('2d'); const gr = k.createLinearGradient(0, 0, 0, 256); gr.addColorStop(0, 'rgba(40,8,80,0.97)'); gr.addColorStop(1, 'rgba(110,30,180,0.95)'); k.fillStyle = gr; k.fillRect(0, 0, 512, 256);
     for (let i = 0; i < 26; i++) { const x = ((hash(i, 80) * 512 + t * (30 + hash(i, 81) * 50)) % 560) - 24, y = hash(i, 82) * 256; k.strokeStyle = `rgba(230,180,255,${0.25 + 0.3 * hash(i, 83)})`; k.lineWidth = 3 + hash(i, 84) * 6; k.beginPath(); k.moveTo(x, y); k.bezierCurveTo(x + 40, y - 20, x + 80, y + 20, x + 140, y); k.stroke(); }
     const band = k.createLinearGradient(0, 150, 0, 256); band.addColorStop(0, 'rgba(200,140,255,0)'); band.addColorStop(0.7, 'rgba(225,175,255,.75)'); band.addColorStop(1, 'rgba(250,225,255,.95)'); k.fillStyle = band; k.fillRect(0, 150, 512, 106);
@@ -87,7 +93,10 @@ export function island(variant = 'day') {
       storm.visible = !!st.storm; stormRim.visible = !!st.storm; windP.material.opacity = 0;
       if (st.storm) { const R = st.storm.r; storm.scale.set(R, 70, R); storm.position.set(st.storm.c[0], 35, st.storm.c[1]); drawStorm(t); stormRim.scale.setScalar(R); stormRim.position.set(st.storm.c[0], 0.3, st.storm.c[1]); windP.material.opacity = 0.7 * (st.storm.wind || 0); windP.userData.update(t * 6); }
       rift.visible = !!st.rift; if (st.rift) { rifts.forEach((s, i) => { s.scale.y = Math.min(1, Math.max(0, (st.rift - i * 0.06) * 2)); }); riftG.material.opacity = 0.3 + 0.5 * st.rift; }
-      dust.userData.update(t); spray.material.opacity = 0.4 + 0.15 * Math.sin(t * 5); } };
+      dust.userData.update(t); spray.material.opacity = 0.4 + 0.15 * Math.sin(t * 5);
+      cube.visible = !!st.cube; if (st.cube) { cube.position.set(...st.cube); cube.rotation.set(t * 0.4, t * 0.6, t * 0.2); cg.material.opacity = 0.45 + 0.15 * Math.sin(t * 4); }
+      rocket.visible = !!st.rocket; if (st.rocket) { rocket.position.set(...st.rocket.p); rocket.rotation.z = st.rocket.tilt || 0; flameR.visible = !!st.rocket.fire; flameR.scale.setScalar(6 + Math.sin(t * 30) * 1.2); smokeR.update(t); }
+      fort.visible = !!st.fort; } };
 }
 
 // ================================================================ BLACK HOLE (the game swallowed): accretion disk, debris spiralling in
@@ -108,7 +117,7 @@ export function blackhole() {
     for (let i = 0; i < 48; i++) { const r = 70 + hash(i, 98) * 180, a0 = hash(i, 99) * 7 + t * (2.4 - r / 200); k.strokeStyle = `hsla(${20 + hash(i, 100) * 40},100%,${55 + hash(i, 101) * 25}%,${0.35 + hash(i, 102) * 0.5})`; k.lineWidth = 3 + hash(i, 103) * 10; k.beginPath(); k.arc(0, 0, r, a0, a0 + 1 + hash(i, 104) * 2); k.stroke(); }
     k.restore(); dT.tex.needsUpdate = true; }
   return { scene: S, split: ['#ffb070', '#2a1a5a'], refs: { core },
-    update(t) { drawDisk(t); disk.rotation.z = -t * 0.25; halo.material.opacity = 0.75 + 0.15 * Math.sin(t * 3);
+    update(t, st = {}) { const hole = st.hole !== false; [core, disk, halo, big, mini].forEach(o => o.visible = hole); deb.forEach(o => o.d.visible = hole); pur.material.opacity = hole ? 0.3 : 0.5; drawDisk(t); disk.rotation.z = -t * 0.25; halo.material.opacity = 0.75 + 0.15 * Math.sin(t * 3);
       deb.forEach((o, i) => { const life = ((t * o.sp * 0.25 + hash(i, 96)) % 1); const r = o.r0 * (1 - life * 0.85), a = o.a0 + t * o.sp * 3 / Math.max(0.3, r / 20); o.d.position.set(Math.cos(a) * r, 4 + o.y * (1 - life) + Math.sin(a) * r * 0.25, -30 + Math.sin(a) * r * 0.5); o.d.rotation.set(t * 0.7 + i, t * 0.5 + i, 0); o.d.scale.setScalar(1 - life * 0.7); });
       const ml = (t * 0.06) % 1; const mr = 30 * (1 - ml * 0.8), ma = 2 + t * 0.2; mini.position.set(Math.cos(ma) * mr, 6 + Math.sin(ma) * 4, -30 + Math.sin(ma) * mr * 0.5); mini.rotation.set(t * 0.3, t * 0.6, t * 0.2); mini.userData.update(t);
       strands.userData.update(t); strands.rotation.y = t * 0.3; } };
@@ -138,4 +147,21 @@ export function concert() {
       fw.forEach((s, i) => { const ph = ((t * 0.5 + i / 6) % 1); s.position.set(-16 + i * 6.5, 12 + ph * 14, -24); s.scale.setScalar(2 + ph * 16); s.material.opacity = ph > 0.55 ? (1 - ph) * 1.6 : 0.05; });
       confetti.userData.update(t); } };
 }
-export const SETS3D = { islandDay: () => island('day'), islandDusk: () => island('dusk'), blackhole, concert };
+// ================================================================ STUDIO: the host's explainer stage (neon hex backdrop, desk, monitors, LED floor ring)
+export function studio() {
+  const B = base({ sky: ['#0e1430', '#1a2050'], fog: '#0e1430', near: 20, far: 80, hemi: ['#a8b8ff', '#20162a', 0.9], key: ['#fff0e0', 1.1, [6, 10, 10]], shadowBox: 10 });
+  const S = B.scene, g = new THREE.Group(); S.add(g);
+  const hexT = canvasTex(512, 256, (k) => { k.fillStyle = '#16204a'; k.fillRect(0, 0, 512, 256); k.strokeStyle = 'rgba(90,240,255,.35)'; k.lineWidth = 3; for (let y = 0; y < 9; y++) for (let x = 0; x < 18; x++) { const cx = x * 30 + (y % 2) * 15, cy = y * 30; k.beginPath(); for (let i = 0; i < 6; i++) k.lineTo(cx + Math.cos(i * Math.PI / 3) * 14, cy + Math.sin(i * Math.PI / 3) * 14); k.closePath(); k.stroke(); } });
+  const back = new THREE.Mesh(new THREE.CylinderGeometry(14, 14, 10, 40, 1, true, Math.PI * 0.75, Math.PI * 0.5), new THREE.MeshBasicMaterial({ map: hexT.tex, side: THREE.BackSide })); back.position.set(0, 5, 4); g.add(back);
+  const fl = new THREE.Mesh(new THREE.CircleGeometry(14, 48), mat('#1a1e3a')); fl.rotation.x = -Math.PI / 2; fl.receiveShadow = true; g.add(fl);
+  const ring = new THREE.Mesh(new THREE.RingGeometry(3.2, 3.45, 64), new THREE.MeshBasicMaterial({ color: '#5af0ff', fog: false })); ring.rotation.x = -Math.PI / 2; ring.position.y = 0.02; g.add(ring);
+  const ring2 = new THREE.Mesh(new THREE.RingGeometry(5.2, 5.3, 64), new THREE.MeshBasicMaterial({ color: '#ff4fa8', fog: false })); ring2.rotation.x = -Math.PI / 2; ring2.position.y = 0.02; g.add(ring2);
+  // monitors showing a tiny island map + a bar chart (canvas)
+  const monT = canvasTex(512, 288); const mons = []; for (const [x, ry] of [[-5.2, 0.45], [0, 0], [5.2, -0.45]]) { const m = new THREE.Mesh(new THREE.PlaneGeometry(4.2, 2.4), new THREE.MeshBasicMaterial({ map: monT.tex })); m.position.set(x, 3.6, -7.6 + Math.abs(x) * 0.35); m.rotation.y = ry; g.add(m); box(g, '#0a0c18', 4.4, 2.6, 0.12, x, 2.3, -7.7 + Math.abs(x) * 0.35, ry); mons.push(m); }
+  box(g, '#2a2e52', 3.6, 1.0, 1.2, 3.8, 0, -2.6); box(g, '#5af0ff', 3.62, 0.06, 1.22, 3.8, 1.0, -2.6, 0, { emissive: '#5af0ff', ei: 1 }); for (const x of [-9, 9]) { const sp = lightShaft(g, x * 0.6, 10, -3, { w: 2.2, h: 11, color: x < 0 ? '#5af0ff' : '#ff4fa8', opacity: 0.1, rz: x < 0 ? -0.3 : 0.3 }); }
+  const dust = motes(S, { n: 100, box: [16, 7, 10], center: [0, 3, -2], color: '#c8e8ff', size: 0.04, rise: 0.06, seed: 121, opacity: 0.5 });
+  function drawMon(t) { const k = monT.canvas.getContext('2d'); k.fillStyle = '#0e1836'; k.fillRect(0, 0, 512, 288); k.fillStyle = '#3f9ad0'; k.fillRect(0, 0, 256, 288); k.fillStyle = '#7ab85a'; k.beginPath(); k.ellipse(128, 150, 90 + Math.sin(t) * 2, 80, 0, 0, 7); k.fill(); k.fillStyle = '#ecd29a'; k.lineWidth = 8; k.strokeStyle = '#ecd29a'; k.stroke();
+    k.strokeStyle = '#b07aff'; k.lineWidth = 6; k.beginPath(); k.arc(128, 150, 60 + 20 * Math.sin(t * 0.7), 0, 7); k.stroke(); for (let i = 0; i < 6; i++) { const h = 40 + 30 * Math.abs(Math.sin(t * 0.8 + i)); k.fillStyle = ['#5af0ff', '#ff4fa8', '#f2d23c'][i % 3]; k.fillRect(280 + i * 36, 250 - h * 2, 26, h * 2); } monT.tex.needsUpdate = true; }
+  return { scene: S, split: ['#ffb0d8', '#1a2a7a'], bloom: 0.25, refs: {}, update(t) { drawMon(t); ring.rotation.z = t * 0.2; dust.userData.update(t); } };
+}
+export const SETS3D = { studio, islandDay: () => island('day'), islandDusk: () => island('dusk'), blackhole, concert };
