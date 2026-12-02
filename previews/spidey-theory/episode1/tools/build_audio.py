@@ -91,7 +91,9 @@ for sec, _ in SECS:
 sf.write(G / "narr.wav", np.concatenate(narr).astype(np.float32), SR, subtype="FLOAT"); json.dump(words, open(G / "words.json", "w"), indent=0)
 json.dump({"total": round(off, 4), "fps": 24, "sections": secs, "shots": shots}, open(G / "tl.json", "w"), indent=0); json.dump([], open(G / "tighten.json", "w"))
 env = {**os.environ, "BUILD": str(G)}
-for s in ("music.py", "mix.py", "qa.py"): subprocess.run([sys.executable, str(R / "audio" / s)], env=env, check=True, stdout=subprocess.DEVNULL)
+for s in ("music.py", "mix.py", "qa.py"):
+    if s != "qa.py" and (G / "mix.wav").exists() and os.environ.get("REUSE_MIX"): continue   # resume: keep a finished mix
+    subprocess.run([sys.executable, str(R / "audio" / s)], env=env, check=True, stdout=subprocess.DEVNULL)
 mix, _ = sf.read(G / "mix.wav"); mus, msr = sf.read(G / "music.wav"); Wf = whisper(mix.mean(1).astype(np.float32) if mix.ndim > 1 else mix.astype(np.float32)); json.dump(Wf, open(G / "words_final.json", "w"), indent=0)
 # script vs final mix: every script word heard? any "pause" spoken?
 allt = [t for sec, _ in SECS for t in script_tokens(paras(CH[sec]))]; mm = align(allt, Wf)

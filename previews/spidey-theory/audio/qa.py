@@ -27,7 +27,7 @@ for i in range(0, len(v) - hop, hop):
     if 20 * np.log10(a) > -30: seps.append(20 * np.log10(a / b))
 fxs = stem(f"weights=0 0 0.75", B / "stem_fx.wav"); n = min(len(fxs), len(v)); vr = np.sqrt(np.mean(v[:n][np.abs(v[:n]) > 0.01] ** 2))
 fw = [20 * np.log10(rms(fxs[i:i + hop]) / vr) for i in range(0, n - hop, hop) if rms(fxs[i:i + hop]) > 1e-4]
-R["sfx_vs_voice_dB"] = {"loudest_0.4s_window": round(float(max(fw)), 1), "median": round(float(np.median(fw)), 1)}
+R["sfx_vs_voice_dB"] = {"loudest_0.4s_window": round(float(max(fw)), 1), "median": round(float(np.median(fw)), 1)} if fw else {"note": "no SFX"}
 R["voice_over_music_dB_while_speaking"] = {"median": round(float(np.median(seps)), 1), "p10": round(float(np.percentile(seps, 10)), 1), "p90": round(float(np.percentile(seps, 90)), 1)}
 x, sr = sf.read(B / "mix.wav"); x = x.mean(1) if x.ndim > 1 else x
 clicks = []
