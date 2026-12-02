@@ -98,7 +98,7 @@ export const SHOTS = {
   // 1 · chapter card; Ned pops in with a wave
   'ch1-001': { set: 'void', cam: C([0, 1.55, 5.4], [0, 1.45, 0], 0.08, 40), cast: V
     ? [card(NE, 'ned', 0, 0.3, 'full', 0.7, t => ({ ...life(t, 51), pose: poseAt(t, [[0, 'wave'], [0.5, 'rest'], [0.9, 'wave']]), brow: 'raised', mouth: 'grin', look: [0, 0], tilt: tilt(t, 0.04) })),
-       card(CHAPTER, 'gfxChap', 0, -0.6, 'gfx', 0.6, t => ({ t, fx: { sc: 1.3 * pop(t, 0, 0.25) } }), { y: 1.55 })]
+       card(CHAPTER, 'gfxChap', 0, -0.6, 'gfx', 0.6, t => ({ t, fx: { sc: 0.62 * pop(t, 0, 0.25) } }), { y: 1.65 })]
     : [card(CHAPTER, 'gfxChap', -0.75, -0.8, 'gfx', 0.9, t => ({ t, fx: { sc: 1.25 * pop(t, 0, 0.4) } }), { y: -0.05 }),
        card(NE, 'ned', 1.6, 0.6, 'full', 0.8, t => ({ ...life(t, 51), pose: poseAt(t, [[0, 'rest'], [0.5, 'wave']]), brow: 'raised', mouth: 'grin', look: [-0.4, 0], tilt: tilt(t, 0.04), fx: { sc: pop(t, 0.3) } }))] },
   // Midtown: generic science-high-school exterior, morning, students on the steps
@@ -141,7 +141,7 @@ export const SHOTS = {
   // cast card (text only) + our Ned
   'ch1-011': { set: 'void', cam: C([0, 1.55, 5.4], [0, 1.45, 0], 0.08, 40), cast: V
     ? [card(NE, 'ned', 0, 0.3, 'full', 0.7, t => ({ ...life(t, 72), pose: poseAt(t, [[0, 'rest'], [0.6, 'present']]), brow: 'raised', mouth: 'grin', look: [0, 0], tilt: tilt(t, 0.05) })),
-       card(CASTCARD, 'gfxCast', 0, -0.6, 'gfx', 0.6, t => ({ t, fx: { sc: 1.3 * pop(t, 0, 0.25) } }), { y: 1.55 })]
+       card(CASTCARD, 'gfxCast', 0, -0.6, 'gfx', 0.6, t => ({ t, fx: { sc: 0.62 * pop(t, 0, 0.25) } }), { y: 1.65 })]
     : [card(CASTCARD, 'gfxCast', -0.75, -0.8, 'gfx', 0.9, t => ({ t, fx: { sc: 1.2 * pop(t, 0, 0.4) } }), { y: 0.0 }),
        card(NE, 'ned', 1.65, 0.6, 'full', 0.8, t => ({ ...life(t, 72), pose: poseAt(t, [[0, 'rest'], [0.6, 'present']]), brow: 'raised', mouth: 'grin', look: [-0.4, 0], tilt: tilt(t, 0.05) }))] },
   // golden retriever energy: bounding down the hall, waving at everyone
@@ -153,18 +153,18 @@ export const SHOTS = {
   // laughing at his own joke (close-up)
   'ch1-014': { set: 'cafeteria', cam: C([1.25, 1.32, -0.2], [1.25, 1.25, -1.95], 0.06, 36), cast: [card(NE, 'nedB', 1.25, -1.95, 'tbl', 1.6, t => ({ ...life(t, 79), pose: poseAt(t, [[0, 'finger'], [0.9, 'palms']]), ...laugh(t), look: [-0.2, 0] }), { y: -0.1 })] },
   // strong opinions about minifigures: two tiny brick-people, compared seriously
-  'ch1-015': { set: 'nedRoom', cam: C([0.65, 1.32, 1.55], [0.6, 1.25, 0], 0.08, 36), cast: [
+  'ch1-015': { set: 'nedRoom', cam: Cv(1.6, [0.65, 1.32, 1.55], [0.6, 1.25, 0], 0.08, 36), cast: [
     card(NE, 'nedB', 0.6, 0, 'bust', 1.6, t => ({ ...life(t, 80), pose: POSES.hold, brow: 'worried', mouth: 'flat', look: at(t, [[0, [-0.4, 0.6]], [1.2, [0.4, 0.6]]]), tilt: -0.04 })),
     card(FIGS, 'figs', 0.6, 0.75, 'prop', 1.4, t => ({ t, w: Math.sin(t * 2) * 0.06 }), { y: 0.92, scale: 0.32 })] },
   // the friend who texts you twelve times
-  'ch1-016': { set: 'peterRoom', cam: C([0.45, 1.12, -1.65], [0.4, 0.97, -2.35], 0.08, 40), cast: [
+  'ch1-016': { set: 'peterRoom', cam: Cv(1.6, [0.45, 1.12, -1.65], [0.4, 0.97, -2.35], 0.08, 40), cast: [
     card(PHONE(['ned: dude', 'ned: link', 'ned: link', 'ned: link', 'ned: DUDE'], 12), 'phone', 0.4, -2.3, 'prop', 1.2, t => ({ t, n: Math.min(5, Math.floor(t / 0.35) + 1), badge: Math.min(12, Math.floor(t / 0.2) + 1), rot: Math.sin(t * 70) * 0.02, fx: { dx: Math.sin(t * 90) * 0.004 } }), { y: 0.8, scale: 0.42 })] },
   // the big project: heaves a huge grey box onto the desk
   'ch1-017': { set: 'nedRoom', cam: C([1.0, 1.4, 3.2], [0.6, 1.2, 0], 0.07, 38), cast: [
     card(NE, 'ned', 0.6, 0, 'full', 0.9, t => ({ ...life(t, 81), pose: POSES.hold, brow: at(t, [[0, 'worried'], [1.1, 'raised']]), mouth: at(t, [[0, 'o'], [1.1, 'grin']]), look: [0, 0.2], lean: at(t, [[0, -0.04], [1.1, 0]]), fx: { dy: -0.03 + 0.03 * clamp(t / 1.1) } })),
     card(BOX, 'box', 0.6, 0.35, 'prop', 1.0, t => ({ t, rot: -0.05 + 0.05 * clamp(t / 1.1), fx: { dy: 0.45 + 0.3 * Math.sin(clamp(t / 1.1) * Math.PI / 2) } }), { scale: 0.62 })] },
   // the box: generic grey ball-shaped station, "4000+ pieces"; Ned peeks over it
-  'ch1-018': { set: 'nedRoom', cam: C([0.6, 1.35, 1.55], [0.6, 1.25, 0], 0.08, 38), cast: [
+  'ch1-018': { set: 'nedRoom', cam: Cv(1.6, [0.6, 1.35, 1.55], [0.6, 1.25, 0], 0.08, 38), cast: [
     card(NE, 'nedB', 0.6, 0, 'bust', 1.6, t => ({ ...life(t, 82), pose: POSES.hold, brow: 'raised', mouth: 'grin', look: [0, 0], tilt: tilt(t, 0.03) })),
     card(BOX, 'box', 0.6, 0.45, 'prop', 1.6, t => ({ t, rot: -0.03 }), { y: 0.62, scale: 0.6 })] },
   // rubs his hands together, scheming (close-up)
@@ -193,7 +193,7 @@ export const SHOTS = {
     card(NE, 'ned', -2.45, -1.0, 'seated', 1.0, t => ({ ...life(t, 92), pose: POSES.hold, brow: 'neutral', mouth: 'smile', look: [0.6, 0], tilt: tilt(t, 0.05), fx: { dy: Math.sin(t * 3) * 0.01 } }), { y: 0.0 }),
     card(BOX, 'box', -2.45, -0.7, 'prop', 1.0, t => ({ t, rot: Math.sin(t * 3) * 0.02 }), { y: 0.5, scale: 0.42 })] },
   // checks his phone: "where are you?"
-  'ch1-025': { set: 'peterRoom', cam: C([-2.1, 1.25, 0.45], [-2.45, 1.15, -1.0], 0.08, 38), cast: [
+  'ch1-025': { set: 'peterRoom', cam: Cv(1.6, [-2.1, 1.25, 0.45], [-2.45, 1.15, -1.0], 0.08, 38), cast: [
     card(NE, 'nedB', -2.45, -1.0, 'seated', 1.6, t => ({ ...life(t, 93), pose: POSES.hold, brow: at(t, [[0, 'neutral'], [1.2, 'worried']]), mouth: at(t, [[0, 'flat'], [1.2, 'o']]), look: [0.3, 0.6], tilt: -0.05 + tilt(t, 0.02) }), { y: 0.0 }),
     card(PHONE(['me: where are you?', 'me: hello??', 'me: peter'], 0), 'phone2', -2.2, -0.6, 'prop', 1.4, t => ({ t, n: Math.min(3, Math.floor(t / 0.7) + 1), rot: 0.08 }), { y: 0.72, scale: 0.42 })] },
   // and Peter comes home through the ceiling (low angle)
