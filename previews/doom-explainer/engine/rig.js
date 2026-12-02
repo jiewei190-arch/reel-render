@@ -165,7 +165,7 @@ export const POSES = { // arm presets, [left, right] from the viewer's point of 
   idle: [{ a: 8, b: -6, hand: 'open' }, { a: 8, b: -6, hand: 'open' }],
   explain_one_hand: [{ a: 8, b: -6, hand: 'open' }, { a: 38, b: 78, w: -10, hand: 'palm' }],
   palms_up: [{ a: 32, b: 70, w: 10, hand: 'palm' }, { a: 32, b: 70, w: 10, hand: 'palm' }],
-  point: [{ a: 8, b: -6, hand: 'open' }, { a: 82, b: 6, hand: 'point' }],
+  point: [{ a: 8, b: -6, hand: 'open' }, { a: 70, b: 24, w: -16, hand: 'point' }],
   folded_arms: [{ a: 14, b: -128, hand: 'fist' }, { a: 14, b: -118, hand: 'fist' }],
   hand_to_chest: [{ a: 8, b: -6, hand: 'open' }, { a: 12, b: -138, w: 10, hand: 'open' }],
   hand_to_chin: [{ a: 12, b: -122, hand: 'fist' }, { a: -14, b: -158, w: 0, hand: 'fist' }],
@@ -303,18 +303,31 @@ export function doom(st = {}) {
   const ground = seated ? 0 : 0; let s = '';
   // cloak (back layer): full silhouette from the shoulders to just above the ground
   const cb = st.cloakSway ?? 0; const cloakBottom = seated ? -6 : -6; const cw = seated ? 118 : 104;
-  const cloak = `M${fmt(-sw - 8)} ${fmt(shY + 4)} Q${fmt(-sw - 30)} ${fmt(shY + 60)} ${fmt(-cw + cb)} ${fmt(cloakBottom)} Q${fmt(cb * 0.5)} ${fmt(cloakBottom + 8)} ${fmt(cw + cb)} ${fmt(cloakBottom)} Q${fmt(sw + 30)} ${fmt(shY + 60)} ${fmt(sw + 8)} ${fmt(shY + 4)} Z`;
+  const wv = st.cloakWave ?? 0, wa = st.cloakAmp ?? 0; let hem = ''; for (let i = 1; i <= 8; i++) { const u = i / 8, x = -cw + cb + 2 * cw * u, y = cloakBottom + 6 * Math.sin(Math.PI * u) + wa * Math.sin(wv + u * 7.5) * (0.4 + 0.6 * u); hem += ` L${fmt(x)} ${fmt(y)}`; }
+  const cloak = `M${fmt(-sw - 8)} ${fmt(shY + 4)} Q${fmt(-sw - 30 + cb * 0.3)} ${fmt(shY + 60)} ${fmt(-cw + cb)} ${fmt(cloakBottom)}${hem} Q${fmt(sw + 30 + cb * 0.3)} ${fmt(shY + 60)} ${fmt(sw + 8)} ${fmt(shY + 4)} Z`;
   if (back) {
-    // BACK VIEW: hood + cloak cover the body, boots peek out, one arm may emerge at the side
+    // BACK VIEW: readable silhouette — peaked hood with cowl drape, broad shoulders, cape folds, boots, optional raised arm with draped sleeve
+    const hx = headX, hy = headY, HW = S.headW, HH = S.headH, hs = st.hoodSway ?? 0;
     s += legsDoom(hipY, S, true);
-    s += `<path d="${cloak}" fill="${C.cloakMid}"/>`;
-    s += `<path d="M${fmt(-sw * 0.2)} ${fmt(shY + 20)} Q${fmt(-cw * 0.3 + cb)} ${fmt(-80)} ${fmt(-cw * 0.42 + cb)} ${fmt(cloakBottom + 2)} L${fmt(-cw * 0.62 + cb)} ${fmt(cloakBottom)} Q${fmt(-cw * 0.4)} ${fmt(-120)} ${fmt(-sw * 0.5)} ${fmt(shY + 30)} Z" fill="${C.cloakDark}" opacity="0.7"/>`;
-    s += `<path d="M${fmt(sw * 0.3)} ${fmt(shY + 30)} Q${fmt(cw * 0.25 + cb)} ${fmt(-90)} ${fmt(cw * 0.3 + cb)} ${fmt(cloakBottom + 3)} L${fmt(cw * 0.5 + cb)} ${fmt(cloakBottom + 1)} Q${fmt(cw * 0.36)} ${fmt(-110)} ${fmt(sw * 0.6)} ${fmt(shY + 26)} Z" fill="${C.cloakDark}" opacity="0.5"/>`;
-    s += `<path d="M${fmt(-cw * 0.95 + cb)} ${fmt(cloakBottom - 2)} Q${fmt(cb * 0.5)} ${fmt(cloakBottom + 6)} ${fmt(cw * 0.95 + cb)} ${fmt(cloakBottom - 2)}" stroke="${C.cloakLining}" stroke-width="5" fill="none"/>`;
-    if (st.backArm) { const a = arm(sw + 4 + lean * 0.4, shY + 18, 1, st.backArm, L, ac); s += a.svg; }
-    const hd = hood(S.headW, S.headH, 0);
-    s += `<g transform="translate(${fmt(headX)} ${fmt(headY)}) rotate(${fmt(st.tilt ?? 0)})"><path d="M${fmt(-S.headW * 0.81)} ${fmt(S.headH * 0.62)} Q${fmt(-S.headW * 0.9)} ${fmt(-S.headH * 0.69)} 0 ${fmt(-S.headH * 0.86)} Q${fmt(S.headW * 0.9)} ${fmt(-S.headH * 0.69)} ${fmt(S.headW * 0.81)} ${fmt(S.headH * 0.62)} Q0 ${fmt(S.headH * 0.86)} ${fmt(-S.headW * 0.81)} ${fmt(S.headH * 0.62)} Z" fill="${C.cloakMid}"/><path d="M0 ${fmt(-S.headH * 0.84)} Q${fmt(S.headW * 0.1)} 0 0 ${fmt(S.headH * 0.74)}" stroke="${C.cloakDark}" stroke-width="5" fill="none"/><path d="M${fmt(-S.headW * 0.7)} ${fmt(S.headH * 0.4)} Q${fmt(-S.headW * 0.78)} ${fmt(-S.headH * 0.5)} ${fmt(-S.headW * 0.1)} ${fmt(-S.headH * 0.78)} Q${fmt(-S.headW * 0.6)} ${fmt(-S.headH * 0.4)} ${fmt(-S.headW * 0.55)} ${fmt(S.headH * 0.4)} Z" fill="${C.cloakLight}" opacity="0.6"/></g>`;
-    return { svg: s, anchors: { head: [headX, headY], top: [headX, headY - S.headH * 0.86] } };
+    const SW = 80; // back-view shoulder half-width: clearly broader than the hood
+    const bcl = `M${fmt(-SW)} ${fmt(shY + 22)} Q${fmt(-SW - 2)} ${fmt(shY - 6)} ${fmt(-SW + 30)} ${fmt(shY - 12)} L${fmt(SW - 30)} ${fmt(shY - 12)} Q${fmt(SW + 2)} ${fmt(shY - 6)} ${fmt(SW)} ${fmt(shY + 22)} Q${fmt(SW + 14 + cb * 0.3)} ${fmt(shY + 80)} ${fmt(cw + cb)} ${fmt(cloakBottom)}` + hem.split(' L').filter(Boolean).reverse().map(p => ' L' + p).join('') + ` Q${fmt(-SW - 14 + cb * 0.3)} ${fmt(shY + 80)} ${fmt(-SW)} ${fmt(shY + 22)} Z`;
+    s += `<path d="${bcl}" fill="${C.cloakMid}"/>`;
+    s += `<path d="M${fmt(-SW)} ${fmt(shY + 22)} Q${fmt(-SW - 2)} ${fmt(shY - 6)} ${fmt(-SW + 30)} ${fmt(shY - 12)} L${fmt(SW - 30)} ${fmt(shY - 12)} Q${fmt(SW + 2)} ${fmt(shY - 6)} ${fmt(SW)} ${fmt(shY + 22)} Q0 ${fmt(shY + 34)} ${fmt(-SW)} ${fmt(shY + 22)} Z" fill="${C.cloakLight}" opacity="0.5"/>`;
+    // cape folds: tapered dark troughs + one lit ridge, swaying with the hem
+    for (const [x0, x1, w, op] of [[-0.42, -0.6, 16, 0.55], [-0.08, -0.12, 12, 0.45], [0.3, 0.44, 15, 0.5], [0.62, 0.86, 10, 0.4]]) { const xa = sw * x0 * 1.6, xb = cw * x1 + cb; s += `<path d="M${fmt(xa - 2)} ${fmt(shY + 34)} Q${fmt((xa + xb) / 2 + cb * 0.4)} ${fmt((shY + cloakBottom) / 2)} ${fmt(xb - w)} ${fmt(cloakBottom + 2)} L${fmt(xb + w)} ${fmt(cloakBottom + 2)} Q${fmt((xa + xb) / 2 + w * 0.3 + cb * 0.4)} ${fmt((shY + cloakBottom) / 2)} ${fmt(xa + 2)} ${fmt(shY + 34)} Z" fill="${C.cloakDark}" opacity="${op}"/>`; }
+    s += `<path d="M${fmt(-sw * 0.2)} ${fmt(shY + 40)} Q${fmt(-cw * 0.32 + cb)} ${fmt(-90)} ${fmt(-cw * 0.34 + cb)} ${fmt(cloakBottom)}" stroke="${C.cloakLight}" stroke-width="5" fill="none" opacity="0.6"/>`;
+    s += `<path d="M${fmt(-cw + cb)} ${fmt(cloakBottom - 3)}${hem.replace(/L/g, 'L')}" stroke="${C.cloakLining}" stroke-width="6" fill="none"/>`;
+    // raised arm: green sleeve drape from the shoulder, gray forearm + glove; cape lifts with it
+    if (st.backArm) { const a = arm(SW - 14 + lean * 0.4, shY + 10, 1, st.backArm, { ...L, width: L.width * 1.5 }, { upper: C.cloakMid, fore: C.cloakMid, cuff: C.metal, hand: C.metalDark, handShade: C.maskDeep }); s += a.svg; }
+    // hood: peaked cowl with a drape tail down the back, side rims of the opening just visible
+    s += `<ellipse cx="${fmt(hx)}" cy="${fmt(hy + HH * 0.66)}" rx="${fmt(HW * 0.78)}" ry="${fmt(HH * 0.16)}" fill="${C.cloakLining}" opacity="0.55"/>`;
+    s += `<g transform="translate(${fmt(hx)} ${fmt(hy)}) rotate(${fmt((st.tilt ?? 0) + hs)})">`;
+    s += `<path d="M${fmt(-HW * 0.62)} ${fmt(HH * 0.5)} Q${fmt(-HW * 0.3)} ${fmt(HH * 1.25)} 0 ${fmt(HH * 1.42)} Q${fmt(HW * 0.3)} ${fmt(HH * 1.25)} ${fmt(HW * 0.62)} ${fmt(HH * 0.5)} Z" fill="${C.cloakMid}"/><path d="M0 ${fmt(HH * 0.6)} L0 ${fmt(HH * 1.38)}" stroke="${C.cloakDark}" stroke-width="3" opacity="0.7"/>`;
+    s += `<path d="M${fmt(-HW * 0.68)} ${fmt(HH * 0.62)} Q${fmt(-HW * 0.8)} ${fmt(-HH * 0.5)} ${fmt(HW * 0.04)} ${fmt(-HH * 0.84)} Q${fmt(HW * 0.78)} ${fmt(-HH * 0.5)} ${fmt(HW * 0.68)} ${fmt(HH * 0.62)} Q0 ${fmt(HH * 0.82)} ${fmt(-HW * 0.68)} ${fmt(HH * 0.62)} Z" fill="${C.cloakMid}"/>`;
+    s += `<path d="M${fmt(HW * 0.04)} ${fmt(-HH * 0.96)} Q${fmt(HW * 0.14)} 0 0 ${fmt(HH * 0.78)}" stroke="${C.cloakDark}" stroke-width="5" fill="none"/>`;
+    s += `<path d="M${fmt(-HW * 0.68)} ${fmt(HH * 0.4)} Q${fmt(-HW * 0.8)} ${fmt(-HH * 0.5)} ${fmt(-HW * 0.06)} ${fmt(-HH * 0.86)} Q${fmt(-HW * 0.56)} ${fmt(-HH * 0.42)} ${fmt(-HW * 0.5)} ${fmt(HH * 0.4)} Z" fill="${C.cloakLight}" opacity="0.65"/>`;
+    s += `<path d="M${fmt(HW * 0.3)} ${fmt(-HH * 0.6)} Q${fmt(HW * 0.72)} ${fmt(-HH * 0.2)} ${fmt(HW * 0.66)} ${fmt(HH * 0.5)}" stroke="${C.cloakDark}" stroke-width="8" fill="none" opacity="0.45"/></g>`;
+    return { svg: s, anchors: { head: [headX, headY], top: [headX, headY - S.headH * 0.98], handR: st.backArm ? arm(SW - 14 + lean * 0.4, shY + 10, 1, st.backArm, { ...L, width: L.width * 1.5 }, ac).hand : [0, 0] } };
   }
   s += `<path d="${cloak}" fill="${C.cloakMid}"/>`;
   s += `<path d="M${fmt(-sw - 2)} ${fmt(shY + 30)} Q${fmt(-sw - 16)} ${fmt(shY + 80)} ${fmt(-cw * 0.78 + cb)} ${fmt(cloakBottom)} L${fmt(-cw * 0.55 + cb)} ${fmt(cloakBottom + 2)} Q${fmt(-sw)} ${fmt(shY + 90)} ${fmt(-sw + 2)} ${fmt(shY + 30)} Z" fill="${C.cloakLining}"/>`;
@@ -342,7 +355,8 @@ export function doom(st = {}) {
   // head: hood outer, dark opening, mask, rim
   const hd = hood(S.headW, S.headH, st.turn ?? 0);
   const face = { ...(st.face || EXPRESSIONS.neutral), blink: st.blink ?? 0, look: st.look, turn: st.turn, mouth: st.mouth ?? (st.face || EXPRESSIONS.neutral).mouth };
-  s += `<g transform="translate(${fmt(headX)} ${fmt(headY)}) rotate(${fmt(st.tilt ?? 0)})">${hd.outer}${hd.inner}<g transform="translate(${fmt((st.turn ?? 0) * 4)} 4)">${maskFace(face, S.headW * 0.94, S.headH * 0.94)}</g>${hd.rim}</g>`;
+  const hsw = st.hoodSway ?? 0;
+  s += `<g transform="translate(${fmt(headX)} ${fmt(headY)}) rotate(${fmt(st.tilt ?? 0)})"><g transform="rotate(${fmt(hsw)} 0 ${fmt(S.headH * 0.6)})">${hd.outer}</g>${hd.inner}<g transform="translate(${fmt((st.turn ?? 0) * 4)} 4)">${maskFace(face, S.headW * 0.94, S.headH * 0.94)}</g><g transform="rotate(${fmt(hsw * 0.6)} 0 ${fmt(S.headH * 0.6)})">${hd.rim}</g></g>`;
   return { svg: s, anchors: { handL: aL.hand, handR: aR.hand, head: [headX, headY], top: [headX, headY - S.headH * 0.86] } };
 }
 function legsDoom(hipY, S, back) {

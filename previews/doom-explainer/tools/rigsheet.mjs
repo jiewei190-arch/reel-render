@@ -29,7 +29,7 @@ function poseSheet(build, poses, scale = 1) {
 sheets['doom_poses'] = poseSheet(p => doom(p), [
   { label: 'idle', arms: POSES.idle }, { label: 'explain', arms: POSES.explain_one_hand, face: expr('half_lidded_dry') }, { label: 'point', arms: POSES.point, face: expr('angry') },
   { label: 'folded arms', arms: POSES.folded_arms, armsFront: [true, true], face: expr('half_lidded_dry') }, { label: 'raised power hand', arms: POSES.raised_power_hand, face: expr('angry') },
-  { label: '3/4 turn', arms: POSES.hand_to_chest, turn: 0.6, armsFront: [false, true] }, { label: 'seated', seated: true, arms: POSES.seated_rest }, { label: 'back view', back: true, backArm: { a: 40, b: 50, hand: 'palm' } }], 1.3);
+  { label: '3/4 turn', arms: POSES.hand_to_chest, turn: 0.6, armsFront: [false, true] }, { label: 'seated', seated: true, arms: POSES.seated_rest }, { label: 'back view', back: true, cloakWave: 2, cloakAmp: 5, backArm: { a: 105, b: 40, w: 10, hand: 'palm' } }], 1.3);
 sheets['victor_poses'] = poseSheet(p => human(p.spec || CAST.victor, p), [
   { label: 'idle (camp)', arms: POSES.idle }, { label: 'explain', arms: POSES.explain_one_hand, face: expr('warm_smile') }, { label: 'hand to chin', arms: POSES.hand_to_chin, face: expr('half_lidded_dry') },
   { label: 'shock', arms: POSES.hands_up_shock, face: expr('shock') }, { label: 'college', spec: CAST.victor_college, arms: POSES.folded_arms, face: expr('angry') }, { label: 'college 3/4', spec: CAST.victor_college, arms: POSES.point, turn: 0.5, face: expr('teeth_grit') }], 1.3);

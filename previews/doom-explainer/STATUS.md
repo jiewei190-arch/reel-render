@@ -58,3 +58,14 @@ Known limits, not fixed in the proof:
 ## Blocked / waiting
 - **Narration audio:** not generated, by instruction. MAIN generates it (ElevenLabs "Clark" `q6K6eJHlET6X3ASlVWD9`, eleven_v4) after the owner approves the credits, and sends the files for stages 6–7 (lip sync, full render, Shorts, TikTok parts).
 - Nothing purchased. No YouTube downloads.
+
+## PARKED (2026-12-02): owner switched topics to Fortnite
+- A v2 rebuild on the spidey-theory three.js engine had started; it is **work in progress, not rendered**. What exists:
+  - `v2/engine/world.js`: the spidey kit, with the Card swapped for an SVG-rasterizing card.
+  - `v2/engine/sets3d.js`: 6 low-poly 3D sets (cosmos, village, tent, throne hall, lab/portal, balcony).
+  - Rig upgrades in `engine/rig.js`:
+    - hood sway and a cloak-hem wave (secondary motion);
+    - a rebuilt back view: shoulders, peaked hood, cape folds, sleeve-draped arm;
+    - a bent-elbow point with a wrist break.
+- Still to do: the v2 player/renderer, a 30 fps timeline, the proof render and smoothness QA.
+- `script.md`, `sources.md` and `shot_manifest.json` stay as they are.
