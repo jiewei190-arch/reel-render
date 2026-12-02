@@ -260,7 +260,7 @@ const RAW = {
     cast: [ned(-0.3, -0.6, t => ({ ...life(t, 916), pose: POSES.chin, brow: 'worried', mouth: 'flat', look: [0.8, -0.3], tilt: tilt(t, 0.02) }))] },
   'ch9-036': { set: 'nedRoom', cam: C([0.6, 1.45, 2.3], [0.6, 1.42, 0], 0.22), cast: [nedB(0.6, 0, t => ({ ...life(t, 917), pose: POSES.rest, brow: 'neutral', mouth: 'flat', look: [0, 0.05], tilt: tilt(t, 0.01) }))] },
   'ch9-037': { set: 'peterRoom', cam: C([0.6, 1.1, 2.6], [-0.8, 0.05, 0.4], 0.1, 40), fx() { bricks().set.refs.bricks.visible = true; } },
-  'ch9-038': { set: 'nedRoom', cam: C([0.35, 1.45, 2.5], [-0.6, 1.2, -0.6], 0.05, 40), cast: [nedB(0.75, 0.35, t => ({ ...life(t, 918), pose: POSES.rest, brow: 'sad', mouth: 'flat', look: [-0.8, 0.2], tilt: -0.05 + tilt(t, 0.015) }))] },
+  'ch9-038': { set: 'nedRoom', cam: C([0.3, 1.45, 2.6], [-0.35, 1.25, -0.6], 0.05, 40), cast: [nedB(0.45, 0.3, t => ({ ...life(t, 918), pose: POSES.rest, brow: 'sad', mouth: 'flat', look: [-0.8, 0.2], tilt: -0.05 + tilt(t, 0.015) }))] },
   'ch9-039': { set: 'nedRoom', cam: C([-0.4, 1.3, 0.9], [-1.6, 0.95, -1.3], 0.1, 36), fx(t) { } },
 };
 // wrap every shot: camFn hides all ch9 props, runs the shot's fx(t), returns the (eased) camera
