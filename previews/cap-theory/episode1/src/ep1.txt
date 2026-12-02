@@ -139,7 +139,7 @@
 = void | — | a giant question mark spins | graphic |
 
 ## CH4 | Two Steves? | Even the people who made the movie didn't agree.
-> Chapter four. Two Steves?.
+> Chapter four. Two Steves?
 = void | — | chapter card: CHAPTER 4 and the title | graphic |
 > Here's the problem. If Steve lived in the past from the 1940s onward, then for decades there were two Steve Rogers. One frozen in the ice. And one dancing with Peggy.
 = timeline | — | two Steve icons on one timeline: one in ice, one in a little house | graphic |
@@ -264,7 +264,7 @@
 > If it's the branch, there could be a whole other world where Steve never stopped being Steve. If it's our world, then old Steve might still be out there, on that bench, watching. And if it's theory three, somebody has big plans for him.
 = void | steveOld | old Steve on a bench in an empty white space, a single lamp above | wide |
 ## CH9 | Who carries the shield? | Steve is coming back. Does Captain America change?
-> Chapter nine. Who carries the shield?.
+> Chapter nine. Who carries the shield?
 = void | — | chapter card: CHAPTER 9 and the title | graphic |
 > So here's the big worry. If Steve comes back, does Sam have to give the shield back?
 = rooftop | sam | Sam alone on the rooftop, shield on his arm, wind blowing | medium |
@@ -275,8 +275,6 @@
 = comicShop | sam | the next panel: Sam with wings and the shield, flying | insert |
 > Sam's run as Captain America in the comics reportedly started in 2014. And it didn't stick forever. Steve got his youth back, and the shield went back and forth between them.
 = comicShop | fans | a fan holds up two comics side by side, one in each hand | medium |
-> Later, Steve got young again, and for a while, there were two Captain Americas.
-= comicShop | steve, sam | the two of them standing side by side, both with stars | two-shot |
 > In the movies, Sam is also confirmed for Doomsday, as Captain America.
 = void | — | a cast card with SAM WILSON and a star | graphic |
 > So the most likely version? Sam keeps the shield. Steve comes back as something else. A father. A friend. Maybe a man with nothing left to prove.

@@ -1,6 +1,6 @@
 # Episode 1: shot list
 
-**303 shots, 12:06.8 total.** Average 2.40 s; min 2.00 s; max 2.80 s. All timings are estimates; the final cut is timed to Whisper word timings.
+**301 shots, 12:02.3 total.** Average 2.40 s; min 2.00 s; max 2.80 s. All timings are estimates; the final cut is timed to Whisper word timings.
 
 How to read it:
 - Each shot is listed with its set, characters, action/pose, camera and label (lowercase tag).
@@ -20,8 +20,8 @@ How to read it:
 | CH6 | The shield changes hands | 6:07.5–7:30.5 | 35 |
 | CH7 | Steve Rogers will return | 7:30.5–8:19.8 | 21 |
 | CH8 | The theories | 8:19.8–9:24.7 | 27 |
-| CH9 | Who carries the shield? | 9:24.7–11:01.0 | 40 |
-| CH10 | Fact or theory | 11:01.0–12:06.8 | 27 |
+| CH9 | Who carries the shield? | 9:24.7–10:56.4 | 38 |
+| CH10 | Fact or theory | 10:56.4–12:02.3 | 27 |
 
 ## COLD OPEN: The bench
 
@@ -159,7 +159,7 @@ How to read it:
 
 | # | Time | Dur | Set | Characters | Action / pose | Camera | Label | VO starts |
 |---|---|---|---|---|---|---|---|---|
-| ch4-001 | 4:28.2 | 2.0 | void | — | chapter card: CHAPTER 4 and the title | graphic |  | Chapter four. Two Steves?. |
+| ch4-001 | 4:28.2 | 2.0 | void | — | chapter card: CHAPTER 4 and the title | graphic |  | Chapter four. Two Steves? |
 | ch4-002 | 4:30.2 | 2.8 | timeline | — | two Steve icons on one timeline: one in ice, one in a little house | graphic |  | Here's the problem. If Steve lived in the past from the 1940s onward, … |
 | ch4-003 | 4:33.0 | 2.8 | ice | — | ice block, quiet | insert |  |  |
 | ch4-004 | 4:35.8 | 2.8 | porch | steve, peggy | Steve and Peggy on a porch swing | medium |  |  |
@@ -308,7 +308,7 @@ How to read it:
 
 | # | Time | Dur | Set | Characters | Action / pose | Camera | Label | VO starts |
 |---|---|---|---|---|---|---|---|---|
-| ch9-001 | 9:24.7 | 2.0 | void | — | chapter card: CHAPTER 9 and the title | graphic |  | Chapter nine. Who carries the shield?. |
+| ch9-001 | 9:24.7 | 2.0 | void | — | chapter card: CHAPTER 9 and the title | graphic |  | Chapter nine. Who carries the shield? |
 | ch9-002 | 9:26.7 | 2.8 | rooftop | sam | Sam alone on the rooftop, shield on his arm, wind blowing | medium |  | So here's the big worry. If Steve comes back, does Sam have to give th… |
 | ch9-003 | 9:29.4 | 2.8 | rooftop | sam | (cont.) Sam alone on the rooftop, shield on his arm, wind blowing | reaction cut-in: listener's face |  |  |
 | ch9-004 | 9:32.2 | 2.6 | comicShop | fans | a fan flips through a comic, the page shows an old man and a winged hero | medium |  | In the comics, this has actually happened. Steve once lost his powers,… |
@@ -320,63 +320,61 @@ How to read it:
 | ch9-010 | 9:46.8 | 2.0 | comicShop | sam | (cont.) the next panel: Sam with wings and the shield, flying | reaction cut-in: listener's face |  |  |
 | ch9-011 | 9:48.8 | 2.0 | comicShop | sam | (cont.) the next panel: Sam with wings and the shield, flying | reverse angle |  |  |
 | ch9-012 | 9:50.8 | 2.5 | comicShop | fans | a fan holds up two comics side by side, one in each hand | medium |  | Sam's run as Captain America in the comics reportedly started in 2014.… |
-| ch9-013 | 9:53.3 | 2.5 | comicShop | fans | (cont.) a fan holds up two comics side by side, one in each hand | tighter: push-in on the speaker |  |  |
+| ch9-013 | 9:53.4 | 2.5 | comicShop | fans | (cont.) a fan holds up two comics side by side, one in each hand | tighter: push-in on the speaker |  |  |
 | ch9-014 | 9:55.9 | 2.5 | comicShop | fans | (cont.) a fan holds up two comics side by side, one in each hand | insert: hands / prop close-up |  |  |
 | ch9-015 | 9:58.4 | 2.5 | comicShop | fans | (cont.) a fan holds up two comics side by side, one in each hand | tighter: push-in on the speaker |  |  |
-| ch9-016 | 10:00.9 | 2.3 | comicShop | steve, sam | the two of them standing side by side, both with stars | two-shot |  | Later, Steve got young again, and for a while, there were two Captain … |
-| ch9-017 | 10:03.2 | 2.3 | comicShop | steve, sam | (cont.) the two of them standing side by side, both with stars | tighter: push-in on the speaker |  |  |
-| ch9-018 | 10:05.5 | 2.0 | void | — | a cast card with SAM WILSON and a star | graphic |  | In the movies, Sam is also confirmed for Doomsday, as Captain America. |
-| ch9-019 | 10:07.5 | 2.0 | void | — | (cont.) a cast card with SAM WILSON and a star | insert: hands / prop close-up |  |  |
-| ch9-020 | 10:09.5 | 2.2 | lakeBench | steve, sam | the two on the bench, Sam holding the shield, Steve smiling | two-shot |  | So the most likely version? Sam keeps the shield. Steve comes back as … |
-| ch9-021 | 10:11.7 | 2.2 | lakeBench | steve, sam | (cont.) the two on the bench, Sam holding the shield, Steve smiling | tighter: push-in on the speaker |  |  |
-| ch9-022 | 10:13.9 | 2.2 | lakeBench | steve, sam | (cont.) the two on the bench, Sam holding the shield, Steve smiling | insert: hands / prop close-up |  |  |
-| ch9-023 | 10:16.1 | 2.2 | lakeBench | steve, sam | (cont.) the two on the bench, Sam holding the shield, Steve smiling | tighter: push-in on the speaker |  |  |
-| ch9-024 | 10:18.3 | 2.8 | rooftop | sam | Sam turns, the shield catching the light, wings opening | low angle |  | Because the movies have spent six years on Sam earning that shield. Ta… |
-| ch9-025 | 10:21.1 | 2.8 | rooftop | sam | (cont.) Sam turns, the shield catching the light, wings opening | tighter: push-in on the speaker |  |  |
-| ch9-026 | 10:23.9 | 2.8 | lakeBench | steveOld | old Steve on the bench, hands folded, at peace | medium |  |  |
-| ch9-027 | 10:26.6 | 2.8 | lakeBench | steveOld | (cont.) old Steve on the bench, hands folded, at peace | insert: hands / prop close-up |  |  |
-| ch9-028 | 10:29.4 | 2.0 | lakeBench | steveOld | old Steve on the bench, from behind, sunset | wide |  | [pause] Which brings us back to that bench by the lake. |
-| ch9-029 | 10:31.4 | 2.0 | lakeBench | steveOld | (cont.) old Steve on the bench, from behind, sunset | tighter: push-in on the speaker |  |  |
-| ch9-030 | 10:33.4 | 2.6 | lakeBench | samCasual | Sam looking down at the shield | close-up |  | Old Steve didn't ask Sam to become him. He didn't make a speech about … |
-| ch9-031 | 10:36.0 | 2.6 | lakeBench | samCasual | (cont.) Sam looking down at the shield | insert: hands / prop close-up |  |  |
-| ch9-032 | 10:38.6 | 2.6 | lakeBench | samCasual | (cont.) Sam looking down at the shield | tighter: push-in on the speaker |  |  |
-| ch9-033 | 10:41.2 | 2.8 | lakeBench | steveOld | old Steve, a small proud smile | close-up |  | Whatever Steve comes back as, that part already happened. |
-| ch9-034 | 10:44.0 | 2.4 | timeline | — | the timeline with all its branches, slowly zooming out | graphic |  | [pause] So, where is old Steve Rogers? Maybe in our world. Maybe in a … |
-| ch9-035 | 10:46.4 | 2.4 | timeline | — | (cont.) the timeline with all its branches, slowly zooming out | reverse angle |  |  |
-| ch9-036 | 10:48.8 | 2.4 | timeline | — | (cont.) the timeline with all its branches, slowly zooming out | reaction cut-in: listener's face |  |  |
-| ch9-037 | 10:51.2 | 2.3 | porch | steve | Steve looking out at a wide field, the sun coming up | wide |  | But on December eighteenth, we're about to find out which Steve is com… |
-| ch9-038 | 10:53.5 | 2.3 | porch | steve | (cont.) Steve looking out at a wide field, the sun coming up | insert: hands / prop close-up |  |  |
-| ch9-039 | 10:55.8 | 2.6 | porch | steve, peggy | Steve and Peggy dancing slowly as the lights fade | medium |  | And whether he still wants the shield. Or whether, after everything, h… |
-| ch9-040 | 10:58.4 | 2.6 | porch | steve, peggy | (cont.) Steve and Peggy dancing slowly as the lights fade | tighter: push-in on the speaker |  |  |
+| ch9-016 | 10:00.9 | 2.0 | void | — | a cast card with SAM WILSON and a star | graphic |  | In the movies, Sam is also confirmed for Doomsday, as Captain America. |
+| ch9-017 | 10:02.9 | 2.0 | void | — | (cont.) a cast card with SAM WILSON and a star | tighter: push-in on the speaker |  |  |
+| ch9-018 | 10:04.9 | 2.2 | lakeBench | steve, sam | the two on the bench, Sam holding the shield, Steve smiling | two-shot |  | So the most likely version? Sam keeps the shield. Steve comes back as … |
+| ch9-019 | 10:07.1 | 2.2 | lakeBench | steve, sam | (cont.) the two on the bench, Sam holding the shield, Steve smiling | insert: hands / prop close-up |  |  |
+| ch9-020 | 10:09.3 | 2.2 | lakeBench | steve, sam | (cont.) the two on the bench, Sam holding the shield, Steve smiling | tighter: push-in on the speaker |  |  |
+| ch9-021 | 10:11.6 | 2.2 | lakeBench | steve, sam | (cont.) the two on the bench, Sam holding the shield, Steve smiling | insert: hands / prop close-up |  |  |
+| ch9-022 | 10:13.8 | 2.8 | rooftop | sam | Sam turns, the shield catching the light, wings opening | low angle |  | Because the movies have spent six years on Sam earning that shield. Ta… |
+| ch9-023 | 10:16.5 | 2.8 | rooftop | sam | (cont.) Sam turns, the shield catching the light, wings opening | insert: hands / prop close-up |  |  |
+| ch9-024 | 10:19.3 | 2.8 | lakeBench | steveOld | old Steve on the bench, hands folded, at peace | medium |  |  |
+| ch9-025 | 10:22.1 | 2.8 | lakeBench | steveOld | (cont.) old Steve on the bench, hands folded, at peace | tighter: push-in on the speaker |  |  |
+| ch9-026 | 10:24.8 | 2.0 | lakeBench | steveOld | old Steve on the bench, from behind, sunset | wide |  | [pause] Which brings us back to that bench by the lake. |
+| ch9-027 | 10:26.8 | 2.0 | lakeBench | steveOld | (cont.) old Steve on the bench, from behind, sunset | insert: hands / prop close-up |  |  |
+| ch9-028 | 10:28.8 | 2.6 | lakeBench | samCasual | Sam looking down at the shield | close-up |  | Old Steve didn't ask Sam to become him. He didn't make a speech about … |
+| ch9-029 | 10:31.5 | 2.6 | lakeBench | samCasual | (cont.) Sam looking down at the shield | tighter: push-in on the speaker |  |  |
+| ch9-030 | 10:34.1 | 2.6 | lakeBench | samCasual | (cont.) Sam looking down at the shield | insert: hands / prop close-up |  |  |
+| ch9-031 | 10:36.7 | 2.8 | lakeBench | steveOld | old Steve, a small proud smile | close-up |  | Whatever Steve comes back as, that part already happened. |
+| ch9-032 | 10:39.5 | 2.4 | timeline | — | the timeline with all its branches, slowly zooming out | graphic |  | [pause] So, where is old Steve Rogers? Maybe in our world. Maybe in a … |
+| ch9-033 | 10:41.9 | 2.4 | timeline | — | (cont.) the timeline with all its branches, slowly zooming out | reaction cut-in: listener's face |  |  |
+| ch9-034 | 10:44.3 | 2.4 | timeline | — | (cont.) the timeline with all its branches, slowly zooming out | reverse angle |  |  |
+| ch9-035 | 10:46.7 | 2.3 | porch | steve | Steve looking out at a wide field, the sun coming up | wide |  | But on December eighteenth, we're about to find out which Steve is com… |
+| ch9-036 | 10:48.9 | 2.3 | porch | steve | (cont.) Steve looking out at a wide field, the sun coming up | tighter: push-in on the speaker |  |  |
+| ch9-037 | 10:51.2 | 2.6 | porch | steve, peggy | Steve and Peggy dancing slowly as the lights fade | medium |  | And whether he still wants the shield. Or whether, after everything, h… |
+| ch9-038 | 10:53.8 | 2.6 | porch | steve, peggy | (cont.) Steve and Peggy dancing slowly as the lights fade | insert: hands / prop close-up |  |  |
 
 ## CH10: Fact or theory
 
 | # | Time | Dur | Set | Characters | Action / pose | Camera | Label | VO starts |
 |---|---|---|---|---|---|---|---|---|
-| ch10-001 | 11:01.0 | 2.0 | void | — | chapter card: CHAPTER 10 and the title | graphic |  | Chapter ten. Fact or theory. |
-| ch10-002 | 11:03.0 | 2.8 | void | — | a split screen: FACT on the left in white, THEORY on the right in yellow | graphic |  | Before you go, let's separate what we know from what we're guessing. |
-| ch10-003 | 11:05.8 | 2.7 | hallway | fans | fans holding up blurry phone photos, a big MAYBE stamp over them | wide |  | Because with a movie this close, the internet is full of rumors. Leake… |
-| ch10-004 | 11:08.5 | 2.7 | hallway | fans | (cont.) fans holding up blurry phone photos, a big MAYBE stamp over them | reaction cut-in: listener's face |  |  |
-| ch10-005 | 11:11.2 | 2.7 | hallway | fans | (cont.) fans holding up blurry phone photos, a big MAYBE stamp over them | reverse angle |  |  |
-| ch10-006 | 11:13.9 | 2.7 | hallway | fans | (cont.) fans holding up blurry phone photos, a big MAYBE stamp over them | reaction cut-in: listener's face |  |  |
-| ch10-007 | 11:16.6 | 2.4 | lakeBench | steveOld, samCasual | the handoff, frozen like a photo | two-shot |  | Fact. Steve went back in time, stayed with Peggy, and handed the shiel… |
-| ch10-008 | 11:19.0 | 2.4 | lakeBench | steveOld, samCasual | (cont.) the handoff, frozen like a photo | reaction cut-in: listener's face |  |  |
-| ch10-009 | 11:21.4 | 2.4 | lakeBench | steveOld, samCasual | (cont.) the handoff, frozen like a photo | reverse angle |  |  |
-| ch10-010 | 11:23.8 | 2.3 | rooftop | sam | Sam, wings folded, shield on his back | medium |  | Fact. Sam is Captain America, on screen and in Marvel's cast list for … |
-| ch10-011 | 11:26.1 | 2.3 | rooftop | sam | (cont.) Sam, wings folded, shield on his back | tighter: push-in on the speaker |  |  |
-| ch10-012 | 11:28.4 | 2.5 | void | — | DECEMBER 18 stamped on a calendar page | graphic |  | Fact. Marvel's teaser says Steve Rogers will return, and Doomsday open… |
-| ch10-013 | 11:30.9 | 2.5 | void | — | (cont.) DECEMBER 18 stamped on a calendar page | insert: hands / prop close-up |  |  |
-| ch10-014 | 11:33.3 | 2.3 | newsSet | critic | two cards side by side, BRANCH and SAME WORLD | medium |  | Also a fact. The people who made Endgame gave two different answers ab… |
-| ch10-015 | 11:35.6 | 2.3 | newsSet | critic | (cont.) two cards side by side, BRANCH and SAME WORLD | tighter: push-in on the speaker |  |  |
-| ch10-016 | 11:37.9 | 2.3 | newsSet | critic | (cont.) two cards side by side, BRANCH and SAME WORLD | insert: hands / prop close-up |  |  |
-| ch10-017 | 11:40.2 | 2.4 | void | — | three yellow THEORY labels stack up | graphic |  | Theory. That the Steve in the teaser comes from his life with Peggy in… |
-| ch10-018 | 11:42.7 | 2.4 | void | — | (cont.) three yellow THEORY labels stack up | reverse angle |  |  |
-| ch10-019 | 11:45.1 | 2.4 | void | — | (cont.) three yellow THEORY labels stack up | reaction cut-in: listener's face |  |  |
-| ch10-020 | 11:47.5 | 2.4 | void | — | (cont.) three yellow THEORY labels stack up | reverse angle |  |  |
-| ch10-021 | 11:49.9 | 2.4 | void | — | (cont.) three yellow THEORY labels stack up | reaction cut-in: listener's face |  |  |
-| ch10-022 | 11:52.4 | 2.1 | museum | — | the empty glass case, spotlight on, nothing inside | slow push |  | And here's the one thing nobody has told us yet. Whether the shield is… |
-| ch10-023 | 11:54.5 | 2.1 | museum | — | (cont.) the empty glass case, spotlight on, nothing inside | tighter: push-in on the speaker |  |  |
-| ch10-024 | 11:56.5 | 2.1 | museum | — | (cont.) the empty glass case, spotlight on, nothing inside | insert: hands / prop close-up |  |  |
-| ch10-025 | 11:58.6 | 2.7 | porch | steve | Steve smiles at the camera, then looks off, the sun behind him | medium |  | So, which Steve do you think is coming back? Tell us. And if the shiel… |
-| ch10-026 | 12:01.4 | 2.7 | porch | steve | (cont.) Steve smiles at the camera, then looks off, the sun behind him | reverse angle |  |  |
-| ch10-027 | 12:04.1 | 2.7 | porch | steve | (cont.) Steve smiles at the camera, then looks off, the sun behind him | reaction cut-in: listener's face |  |  |
+| ch10-001 | 10:56.4 | 2.0 | void | — | chapter card: CHAPTER 10 and the title | graphic |  | Chapter ten. Fact or theory. |
+| ch10-002 | 10:58.4 | 2.8 | void | — | a split screen: FACT on the left in white, THEORY on the right in yellow | graphic |  | Before you go, let's separate what we know from what we're guessing. |
+| ch10-003 | 11:01.2 | 2.7 | hallway | fans | fans holding up blurry phone photos, a big MAYBE stamp over them | wide |  | Because with a movie this close, the internet is full of rumors. Leake… |
+| ch10-004 | 11:03.9 | 2.7 | hallway | fans | (cont.) fans holding up blurry phone photos, a big MAYBE stamp over them | reverse angle |  |  |
+| ch10-005 | 11:06.6 | 2.7 | hallway | fans | (cont.) fans holding up blurry phone photos, a big MAYBE stamp over them | reaction cut-in: listener's face |  |  |
+| ch10-006 | 11:09.4 | 2.7 | hallway | fans | (cont.) fans holding up blurry phone photos, a big MAYBE stamp over them | reverse angle |  |  |
+| ch10-007 | 11:12.1 | 2.4 | lakeBench | steveOld, samCasual | the handoff, frozen like a photo | two-shot |  | Fact. Steve went back in time, stayed with Peggy, and handed the shiel… |
+| ch10-008 | 11:14.5 | 2.4 | lakeBench | steveOld, samCasual | (cont.) the handoff, frozen like a photo | reverse angle |  |  |
+| ch10-009 | 11:16.9 | 2.4 | lakeBench | steveOld, samCasual | (cont.) the handoff, frozen like a photo | reaction cut-in: listener's face |  |  |
+| ch10-010 | 11:19.3 | 2.3 | rooftop | sam | Sam, wings folded, shield on his back | medium |  | Fact. Sam is Captain America, on screen and in Marvel's cast list for … |
+| ch10-011 | 11:21.6 | 2.3 | rooftop | sam | (cont.) Sam, wings folded, shield on his back | insert: hands / prop close-up |  |  |
+| ch10-012 | 11:23.9 | 2.5 | void | — | DECEMBER 18 stamped on a calendar page | graphic |  | Fact. Marvel's teaser says Steve Rogers will return, and Doomsday open… |
+| ch10-013 | 11:26.3 | 2.5 | void | — | (cont.) DECEMBER 18 stamped on a calendar page | tighter: push-in on the speaker |  |  |
+| ch10-014 | 11:28.8 | 2.3 | newsSet | critic | two cards side by side, BRANCH and SAME WORLD | medium |  | Also a fact. The people who made Endgame gave two different answers ab… |
+| ch10-015 | 11:31.1 | 2.3 | newsSet | critic | (cont.) two cards side by side, BRANCH and SAME WORLD | insert: hands / prop close-up |  |  |
+| ch10-016 | 11:33.4 | 2.3 | newsSet | critic | (cont.) two cards side by side, BRANCH and SAME WORLD | tighter: push-in on the speaker |  |  |
+| ch10-017 | 11:35.7 | 2.4 | void | — | three yellow THEORY labels stack up | graphic |  | Theory. That the Steve in the teaser comes from his life with Peggy in… |
+| ch10-018 | 11:38.1 | 2.4 | void | — | (cont.) three yellow THEORY labels stack up | reaction cut-in: listener's face |  |  |
+| ch10-019 | 11:40.6 | 2.4 | void | — | (cont.) three yellow THEORY labels stack up | reverse angle |  |  |
+| ch10-020 | 11:43.0 | 2.4 | void | — | (cont.) three yellow THEORY labels stack up | reaction cut-in: listener's face |  |  |
+| ch10-021 | 11:45.4 | 2.4 | void | — | (cont.) three yellow THEORY labels stack up | reverse angle |  |  |
+| ch10-022 | 11:47.8 | 2.1 | museum | — | the empty glass case, spotlight on, nothing inside | slow push |  | And here's the one thing nobody has told us yet. Whether the shield is… |
+| ch10-023 | 11:49.9 | 2.1 | museum | — | (cont.) the empty glass case, spotlight on, nothing inside | insert: hands / prop close-up |  |  |
+| ch10-024 | 11:52.0 | 2.1 | museum | — | (cont.) the empty glass case, spotlight on, nothing inside | tighter: push-in on the speaker |  |  |
+| ch10-025 | 11:54.1 | 2.7 | porch | steve | Steve smiles at the camera, then looks off, the sun behind him | medium |  | So, which Steve do you think is coming back? Tell us. And if the shiel… |
+| ch10-026 | 11:56.8 | 2.7 | porch | steve | (cont.) Steve smiles at the camera, then looks off, the sun behind him | reaction cut-in: listener's face |  |  |
+| ch10-027 | 11:59.5 | 2.7 | porch | steve | (cont.) Steve smiles at the camera, then looks off, the sun behind him | reverse angle |  |  |

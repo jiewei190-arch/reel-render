@@ -1,6 +1,6 @@
 # Episode 1: Where Is Old Steve Rogers? (narration script)
 
-**2229 words** of narration. At 185 wpm with 0.65 s intended beats that is about **12:06.8** (12.1 min).
+**2215 words** of narration. At 185 wpm with 0.65 s intended beats that is about **12:02.3** (12.0 min).
 
 **Format.** 16:9, Rover-Explains-style engine, in the pilot's own style and with its character assets:
 - open on the end state;
@@ -141,7 +141,7 @@
 
 ## CH4: Two Steves?  (4:28.2–5:22.1)
 
-> Chapter four. Two Steves?.
+> Chapter four. Two Steves?
 
 > Here's the problem. If Steve lived in the past from the 1940s onward, then for decades there were two Steve Rogers. One frozen in the ice. And one dancing with Peggy.
 
@@ -253,9 +253,9 @@
 
 *Open loop:* Three ways to explain the Steve on the farm.
 
-## CH9: Who carries the shield?  (9:24.7–11:01.0)
+## CH9: Who carries the shield?  (9:24.7–10:56.4)
 
-> Chapter nine. Who carries the shield?.
+> Chapter nine. Who carries the shield?
 
 > So here's the big worry. If Steve comes back, does Sam have to give the shield back?
 
@@ -264,8 +264,6 @@
 > According to the comics, a villain drained the serum out of Steve's body, and the years caught up with him all at once. He couldn't hold the shield anymore, so he gave it to Sam.
 
 > Sam's run as Captain America in the comics reportedly started in 2014. And it didn't stick forever. Steve got his youth back, and the shield went back and forth between them.
-
-> Later, Steve got young again, and for a while, there were two Captain Americas.
 
 > In the movies, Sam is also confirmed for Doomsday, as Captain America.
 
@@ -287,7 +285,7 @@
 
 *Open loop:* Steve is coming back. Does Captain America change?
 
-## CH10: Fact or theory  (11:01.0–12:06.8)
+## CH10: Fact or theory  (10:56.4–12:02.3)
 
 > Chapter ten. Fact or theory.
 
