@@ -45,7 +45,7 @@ try {
     camera.position.set(...sh.cam.p); camera.lookAt(...sh.cam.l); camera.fov = sh.cam.fov * (V ? 1.55 : 1); if (sh.cam.roll) camera.rotateZ(sh.cam.roll); camera.updateProjectionMatrix();
     // puppets
     const shown = []; for (const c of cards.values()) c.group.parent?.remove(c.group);
-    for (const a of sh.actors) { const c = getCard(a); await c.draw(a.svg, a.flip); c.group.position.set(a.x, a.y || 0, a.z); c.group.rotation.set(0, a.face ?? Math.atan2(camera.position.x - a.x, camera.position.z - a.z), a.roll || 0); c.group.scale.setScalar(a.scale || 1);
+    for (const a of sh.actors) { const c = getCard(a); if (window.DBG) console.log('draw', a.key, a.svg.length); await c.draw(a.svg, a.flip); if (window.DBG) console.log('drawn', a.key); c.group.position.set(a.x, a.y || 0, a.z); c.group.rotation.set(0, a.face ?? Math.atan2(camera.position.x - a.x, camera.position.z - a.z), a.roll || 0); c.group.scale.setScalar(a.scale || 1);
       c.shadow.visible = a.shadow !== false; c.shadow.scale.set(a.shadowW || 0.45, (a.shadowW || 0.45) * 0.32, 1); c.mesh.material.color.set(a.tint || '#ffffff'); c.group.updateMatrixWorld(true); shown.push({ a, c }); }
     // glow FX attached to actor anchors (hand, head) or world points
     glows.forEach(g => g.parent?.remove(g)); (sh.glows || []).forEach((gl, i) => { const s = glowPool(i, gl.color); let p;
@@ -55,7 +55,7 @@ try {
     if (sh.dof) {   // close-up: blurred set, crisp puppets on top
       composerFor(set.scene).render(); ctx.save(); ctx.filter = `blur(${sh.dof * OW / 1920}px)`; ctx.drawImage(renderer.domElement, -14, -8, OW + 28, OH + 16); ctx.restore();
       for (const o of shown) cardScene.add(o.c.group); renderer.setClearColor(0x000000, 0); const tm = renderer.toneMapping; renderer.toneMapping = THREE.NoToneMapping; renderer.render(cardScene, camera); renderer.toneMapping = tm; ctx.drawImage(renderer.domElement, 0, 0, OW, OH); for (const o of shown) cardScene.remove(o.c.group);
-    } else { for (const o of shown) set.scene.add(o.c.group); composerFor(set.scene).render(); ctx.drawImage(renderer.domElement, 0, 0, OW, OH); for (const o of shown) set.scene.remove(o.c.group); }
+    } else { for (const o of shown) set.scene.add(o.c.group); if (window.DBG) console.log('gl render'); composerFor(set.scene).render(); if (window.DBG) console.log('gl done'); ctx.drawImage(renderer.domElement, 0, 0, OW, OH); for (const o of shown) set.scene.remove(o.c.group); }
     grade(set.split, set.bloom ?? 0.34);
     if (sh.flash) { ctx.save(); ctx.globalAlpha = sh.flash[1]; ctx.fillStyle = sh.flash[0]; ctx.fillRect(0, 0, OW, OH); ctx.restore(); }
     if (sh.overlay) sh.overlay(ctx, OW, OH);

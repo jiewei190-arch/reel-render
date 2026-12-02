@@ -13,7 +13,8 @@ const server = http.createServer((req, res) => { const p = path.join(HERE, decod
 const PORT = server.address().port;
 const QS = (args.vertical ? 'vertical=1&' : '') + (args.timeline ? 'timeline=' + args.timeline + '&' : '') + (args.ss ? 'ss=' + args.ss + '&' : '');
 async function open(browser) { const page = await browser.newPage({ viewport: args.vertical ? { width: 1080, height: 1920 } : { width: 1920, height: 1080 } }); page.on('pageerror', e => console.log('[pageerror]', e.message)); await page.goto(`http://localhost:${PORT}/player.html?${QS}`); await page.waitForFunction('window.READY===true||!!window.BOOT_ERROR', null, { timeout: 120000 }); const be = await page.evaluate('window.BOOT_ERROR'); if (be) throw new Error(be); return page; }
-const shot = (page, f, type = 'jpeg') => page.evaluate(i => window.renderFrame(i), f).then(() => page.locator('#out').screenshot({ type, ...(type === 'jpeg' ? { quality: 96 } : {}) }));
+const withTimeout = (p, ms, what) => Promise.race([p, new Promise((_, rej) => setTimeout(() => rej(new Error('timeout: ' + what)), ms))]);
+const shot = (page, f, type = 'jpeg') => withTimeout(page.evaluate(i => window.renderFrame(i), f), 90000, 'frame ' + f).then(() => page.locator('#out').screenshot({ type, ...(type === 'jpeg' ? { quality: 96 } : {}) }));
 let FPS = 30; const t0 = Date.now(); const FT = []; const el = () => ((Date.now() - t0) / 1000).toFixed(1) + 's';
 try {
   if (args.stills) {
