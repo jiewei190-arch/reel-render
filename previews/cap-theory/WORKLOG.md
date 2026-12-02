@@ -14,3 +14,11 @@ Render: node render.mjs (Playwright chromium-1194 local cache; npm i --no-save p
 Cast added in engine/puppet.js via engine/cap_patch.py: steve, steveBeard, steveOld, steve1940, sam (wings), samCasual, bucky, peggy, tony(Howard/Tony), walker, isaiah, fan(v), critic; starShield(); st.prop 'shield'|'shieldUp'|'shieldBack'.
 Sets needed (ep1.txt): lakeBench, theater, void, ice, timeline, museum, brooklyn, lab, stage, warForest, canyon, rooftop, hospital, airport, battlefield, porch, newsSet, hallway, tva, kitchen, comicShop.
 Reply to MAIN: send_message to session_01D7r6b8XJewCLHRzMwe85ZV failed (not found) — retry via SendMessage/other transport.
+
+## 2026-12-02 overnight build (Reel creator)
+- MAIN approved script+sources (8c952b38) and asked for a CH8 "3 theories" Short as priority -> short01.
+- Engine: engine/sets_cap.js (16 new sets, appended into sets_ep1.js by concatenating sets_ep1.base.js + sets_cap.js), engine/gfx_cap.js (2D graphics: chapter cards, timelines, doors, calendar, stamps, quote…),
+  puppet props (card/baby/bundle/phone/hammer/briefcase, st.propY), player.html: set.refs.fx(sh.fx,t,k) + sh.gfx (under/over) + sh.gfx2.
+- Shots: episode1/tools/gen_shots.py -> engine/ep1/cap_shots.js (all 301 ids; "b" cut-ins fall back to parent). Check sheets: episode1/tools/sheet.sh <sec>.
+- render.mjs LAUNCH now GPU (d3d11); SWIFTSHADER=1 for the old path. Renders ~real time on the 4060.
+- TikTok: tiktok/run_parts.sh (11 parts, one per section). Shorts: tiktok/make_shorts.py (12, from the parts).

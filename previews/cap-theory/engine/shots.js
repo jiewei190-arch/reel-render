@@ -1,0 +1,64 @@
+// engine/shots.js — "Does Ned Secretly Remember Spider-Man?" (fan-theory commentary; our own cartoon designs)
+import { poseAt, blinkAt, POSES, CAST, at } from './puppet.js';
+export const U = 1.75 / 900;
+export const REG = { full: [-480, -1290, 480, 40], bust: [-480, -1290, 480, -230], face: [-380, -1260, 380, -470], seated: [-480, -1290, 480, -300] };
+const life = (t, seed) => ({ blink: blinkAt(t, seed), t });
+const tilt = (t, a = 0.06, ph = 0) => Math.sin(t * 1.6 + ph) * a;
+const C = (p, l, pct = 0.07, fov = 34) => ({ p, l, p2: p.map((x, i) => x + (l[i] - x) * pct), l2: l, fov });
+const card = (spec, key, x, z, reg, res, st, extra = {}) => ({ spec, key, x, z, reg, res, st, ...extra });
+const PE = CAST.peter, NE = CAST.ned, ND = CAST.nedDesk, MJ = CAST.mj, SP = CAST.spidey;
+// Ned seated in the desk chair: torso card lowered so his hips sit on the seat
+const SWING = { ua: [0.5, 3.05], fa: [0.9, 0.05], h: ['open', 'fist'] };
+const nedSeated = (key, st) => card(ND, key, -1.6, -1.15, 'seated', 1.0, st, { y: -0.12 });
+export const SHOTS = {
+  // ---- HOOK: the end state ----
+  s01a: { set: 'apartment', cam: C([-0.2, 1.6, 4.6], [1.2, 1.5, -2.6], 0.08, 38), cast: [card(PE, 'peterBk', 1.3, -1.6, 'full', 0.6, t => ({ ...life(t, 1), back: true, pose: POSES.rest }))] },
+  s01b: { set: 'apartment', cam: C([0.3, 1.45, 1.9], [0.3, 1.42, 0], 0.07), cast: [card(PE, 'peterB', 0.3, 0, 'bust', 1.6, t => ({ ...life(t, 2), pose: POSES.rest, brow: 'sad', mouth: 'flat', look: [0.3, 0.5], tilt: -0.06 + tilt(t, 0.02) }))], label: { text: 'peter parker', at: 'peter', side: 'left', from: 0.3 } },
+  s02: { set: 'hallway', cam: C([1.6, 1.6, 3.6], [-1.2, 1.3, -3.5], 0.07, 38),
+    cast: [card(PE, 'peterBk', 1.9, 0.0, 'full', 0.7, t => ({ ...life(t, 3), back: true, pose: POSES.hold })), card(NE, 'ned', -1.1, -3.4, 'full', 0.65, t => ({ ...life(t, 4), pose: poseAt(t, [[0, 'rest'], [1.2, 'palms']]), brow: 'raised', mouth: 'grin', look: [-0.6, 0], turn: -0.2 }))] },
+  s03: { set: 'hallway', cam: C([0.0, 1.43, 1.9], [0.0, 1.4, 0], 0.06), cast: [card(MJ, 'mjB', 0, 0, 'bust', 1.6, t => ({ ...life(t, 5), pose: POSES.hold, brow: 'neutral', mouth: 'flat', look: [-0.8, 0], tilt: tilt(t, 0.03) }))], label: { text: 'mj', at: 'mj', side: 'right', from: 0.2 } },
+  s04a: { set: 'apartment', cam: C([-0.7, 1.55, -0.95], [-1.15, 0.86, -2.15], 0.1, 40) },
+  s04b: { set: 'rooftop', cam: C([0.45, 1.32, 2.0], [0.1, 1.5, 0], 0.07, 36), cast: [card(SP, 'spideyB', 0.1, 0, 'bust', 1.7, t => ({ ...life(t, 6), pose: poseAt(t, [[0, 'rest'], [0.8, 'fist']]), brow: at(t, [[0, 'neutral'], [0.8, 'smug']]), tilt: tilt(t, 0.04), turn: 0.1 }))] },
+  s04xa: { set: 'hallway', cam: C([2.6, 1.55, 2.4], [-0.6, 1.35, -4.5], 0.07, 36),
+    cast: [card(PE, 'peterBk', 2.0, -0.6, 'full', 0.7, t => ({ ...life(t, 7), back: true, pose: POSES.rest })), card(NE, 'ned', -1.2, -4.6, 'full', 0.6, t => ({ ...life(t, 8), pose: POSES.present, brow: 'raised', mouth: 'grin', look: [0.7, 0], turn: 0.25 })), card(MJ, 'mj', 0.1, -4.8, 'full', 0.6, t => ({ ...life(t, 9), pose: POSES.rest, brow: 'smug', mouth: 'smile', look: [-0.7, 0], turn: -0.25, flip: true }))] },
+  s04xb: { set: 'hallway', cam: C([0.25, 1.45, 1.9], [0.2, 1.42, 0], 0.06), cast: [card(PE, 'peterB', 0.2, 0, 'bust', 1.6, t => ({ ...life(t, 10), pose: poseAt(t, [[0, 'present'], [1.4, 'rest']]), brow: at(t, [[0, 'raised'], [1.4, 'sad']]), mouth: at(t, [[0, 'smile'], [1.4, 'flat']]), look: at(t, [[0, [-0.7, 0]], [1.4, [0.2, 0.6]]]), tilt: at(t, [[0, 0.04], [1.4, -0.08]]) }))] },
+  s05: { set: 'canyon', fx: 'swing', cam: C([3.5, 24, 4], [0, 26, -10], 0.05, 46), cast: [card(SP, 'spideyS', 0, -10, 'full', 0.8, t => ({ ...life(t, 11), pose: SWING, brow: 'neutral' }), { swing: { a: [0, 42, -10], L: 14, th0: -0.45, w: 0.6 }, scale: 2.1 })] },
+  s06: { set: 'nedRoom', cam: C([0.6, 1.42, 1.95], [0.6, 1.4, 0], 0.07), cast: [card(NE, 'nedB', 0.6, 0, 'bust', 1.6, t => ({ ...life(t, 12), pose: poseAt(t, [[0, 'rest'], [0.6, 'finger']]), brow: at(t, [[0, 'neutral'], [0.6, 'raised']]), mouth: 'smile', look: [0.5, -0.1], tilt: 0.06 + tilt(t, 0.02) }))], label: { text: 'ned leeds', at: 'ned', side: 'left', from: 0.25 } },
+  s07: { set: 'nedRoom', cam: C([2.6, 2.0, 4.4], [-0.8, 1.2, -1.6], 0.05, 44), cast: [card(NE, 'ned', -0.2, -0.4, 'full', 0.6, t => ({ ...life(t, 13), pose: POSES.shrug, brow: 'raised', mouth: 'grin', look: [0.6, 0] }))] },
+  // ---- RECAP ----
+  s08a: { set: 'spell', cam: C([0.4, 1.4, 3.6], [0, 1.3, -0.5], 0.08), cast: [card(PE, 'peterF', 0, 0.4, 'full', 0.8, t => ({ ...life(t, 14), pose: poseAt(t, [[0, 'rest'], [0.6, 'present']]), brow: 'worried', mouth: 'flat', look: [0.6, -0.3], turn: 0.2 }))] },
+  s08c: { set: 'rooftop', cam: C([1.8, 1.5, 3.2], [0.2, 1.7, -3.6], 0.06, 40), cast: [card(SP, 'spideyBk', 0.6, -3.6, 'full', 0.6, t => ({ ...life(t, 45), back: true, pose: POSES.hips }))] },
+  s08b: { set: 'spell', cam: C([0, 2.2, 8.0], [0, 1.3, -1], 0.08, 40), cast: [card(PE, 'peterF', 0, 0.4, 'full', 0.6, t => ({ ...life(t, 15), pose: POSES.present, brow: 'worried', mouth: 'o', look: [0, -0.5] }))] },
+  s09a: { set: 'spell', cam: C([0.1, 1.45, 1.9], [0, 1.42, 0.4], 0.06), cast: [card(PE, 'peterB', 0, 0.4, 'bust', 1.5, t => ({ ...life(t, 16), pose: poseAt(t, [[0, 'rest'], [0.3, 'finger']]), brow: 'raised', mouth: 'o', look: [0.6, -0.3], tilt: 0.06 }))] },
+  s09b: { set: 'spell', fx: 'crack', cam: C([0.3, 1.5, 4.4], [0, 1.4, -0.5], 0.1), cast: [card(PE, 'peterF', 0, 0.4, 'full', 0.8, t => ({ ...life(t, 17), pose: poseAt(t, [[0, 'rest'], [0.35, 'recoil']]), brow: 'shock', mouth: 'o', look: [0, -0.4], lean: -0.05 }))] },
+  s10a: { set: 'rooftop', cam: C([3.0, 1.6, 6.0], [-1, 4.0, -40], 0.03, 42), cast: [card(SP, 'spideyBk', 0.6, -3.6, 'full', 0.6, t => ({ ...life(t, 18), back: true, pose: POSES.rest }))] },
+  s10b: { set: 'hallway', cam: C([0, 1.8, 5.0], [0, 1.2, -8], 0.05, 40),
+    cast: [card(NE, 'ned', -1.4, -4.4, 'full', 0.55, t => ({ ...life(t, 19), pose: POSES.present, brow: 'raised', mouth: 'grin', look: [0.7, 0], turn: 0.25 })), card(MJ, 'mj', -0.3, -4.6, 'full', 0.55, t => ({ ...life(t, 20), pose: POSES.rest, mouth: 'smile', look: [-0.7, 0], flip: true })), card(PE, 'peterF', 1.6, -1.5, 'full', 0.6, t => ({ ...life(t, 21), pose: POSES.hold, brow: 'sad', mouth: 'flat', look: [-0.8, 0], flip: true }))] },
+  // ---- CLUES ----
+  s11: { set: 'nedRoom', cam: C([0.6, 1.35, 3.0], [0.6, 1.2, 0], 0.07), cast: [card(NE, 'ned', 0.6, 0, 'full', 0.9, t => ({ ...life(t, 22), pose: poseAt(t, [[0, 'rest'], [0.8, 'fist']]), brow: at(t, [[0, 'neutral'], [0.8, 'smug']]), mouth: 'grin', look: [0.3, -0.2], tilt: tilt(t) }))] },
+  s12a: { set: 'nedRoom', fx: 'portal', cam: C([1.6, 1.45, 3.6], [0.4, 1.3, -1.2], 0.08), cast: [card(NE, 'ned', 1.6, 0.4, 'full', 0.8, t => ({ ...life(t, 23), pose: poseAt(t, [[0, 'point'], [0.4, 'recoil']]), brow: 'shock', mouth: 'o', look: [-0.8, 0], flip: true, lean: 0.04 }))] },
+  s12b: { set: 'nedRoom', fx: 'portal', cam: C([-0.6, 1.5, 4.2], [0.6, 1.4, -1.2], 0.07, 38), cast: [card(NE, 'ned', 1.7, 0.2, 'full', 0.7, t => ({ ...life(t, 24), pose: POSES.point, brow: 'raised', mouth: 'grin', look: [-0.8, 0], flip: true }))] },
+  s13: { set: 'nedRoom', fx: 'portalSmall', cam: C([0.6, 1.42, 1.95], [0.6, 1.4, 0], 0.07), cast: [card(NE, 'nedB', 0.6, 0, 'bust', 1.6, t => ({ ...life(t, 25), pose: poseAt(t, [[0, 'rest'], [0.5, 'ok']]), brow: 'smug', mouth: 'grin', look: [0.4, 0], tilt: 0.07 + tilt(t, 0.02) }))] },
+  s14a: { set: 'nedRoom', cam: C([-0.7, 1.35, 0.5], [-1.6, 0.95, -1.3], 0.09, 36) },
+  s14b: { set: 'nedRoom', cam: C([-0.3, 1.35, 1.6], [-1.55, 1.0, -1.2], 0.07, 38), cast: [nedSeated('nedSeat', t => ({ ...life(t, 26), pose: poseAt(t, [[0, 'rest'], [0.6, 'hips']]), brow: 'smug', mouth: 'grin', look: [0.6, 0], tilt: 0.05 }))], label: { text: 'guy in the chair', at: 'nedSeat', side: 'right', from: 0.5 } },
+  s15: { set: 'nedRoom', fx: 'app', cam: C([-2.0, 1.5, -1.2], [-2.2, 1.72, -2.75], 0.08, 38) },
+  s16a: { set: 'nedRoom', fx: 'app', cam: C([-0.6, 1.25, 0.6], [-1.6, 1.15, -1.2], 0.06, 36), cast: [nedSeated('nedSeat', t => ({ ...life(t, 27), pose: poseAt(t, [[0, 'rest'], [0.4, 'palms']]), brow: 'raised', mouth: 'flat', look: [0.7, -0.1], tilt: -0.06 }))] },
+  s16b: { set: 'canyon', fx: 'swing', cam: C([-3.5, 22, 3], [0, 26, -12], 0.05, 46), cast: [card(SP, 'spideyS', 0, -12, 'full', 0.8, t => ({ ...life(t, 28), pose: SWING }), { swing: { a: [0, 42, -12], L: 14, th0: 0.45, w: -0.6 }, scale: 2.1 })] },
+  s17a: { set: 'hallway', cam: C([0.2, 1.45, 4.0], [0.2, 1.25, -1], 0.07), cast: [card(NE, 'ned', -0.6, -0.8, 'full', 0.75, t => ({ ...life(t, 29), pose: POSES.hold, brow: 'sad', mouth: 'flat', look: [0.6, 0.2], turn: 0.2 })), card(MJ, 'mj', 1.0, -0.9, 'full', 0.75, t => ({ ...life(t, 30), pose: POSES.chin, brow: 'worried', mouth: 'flat', look: [-0.5, -0.3], flip: true }))] },
+  s17b: { set: 'hallway', cam: C([0.0, 1.43, 1.9], [0.0, 1.4, 0], 0.06), cast: [card(MJ, 'mjB', 0, 0, 'bust', 1.6, t => ({ ...life(t, 31), pose: POSES.chin, brow: 'sad', mouth: 'flat', look: [0.7, -0.3], tilt: -0.05 }))] },
+  // ---- COUNTER-ARGUMENT ----
+  s18: { set: 'rooftop', cam: C([0.3, 1.45, 2.6], [0.1, 1.35, 0], 0.07), cast: [card(SP, 'spidey', 0.1, 0, 'full', 1.0, t => ({ ...life(t, 32), pose: POSES.shrug, brow: 'raised', tilt: 0.08 }))] },
+  s19a: { set: 'hallway', cam: C([0, 1.4, 3.8], [0, 1.25, -1], 0.07), cast: [card(PE, 'peterF', -0.75, -1, 'full', 0.8, t => ({ ...life(t, 33), pose: poseAt(t, [[0, 'rest'], [0.8, 'present']]), brow: 'raised', mouth: 'smile', look: [0.8, 0], turn: 0.25 })), card(NE, 'ned', 0.8, -1, 'full', 0.8, t => ({ ...life(t, 34), pose: POSES.rest, brow: 'neutral', mouth: 'flat', look: [-0.8, 0], turn: -0.25, flip: true }))] },
+  s19b: { set: 'hallway', cam: C([0, 1.15, 2.2], [0, 1.0, -1], 0.08), cast: [card(PE, 'peterF', -0.55, -1, 'full', 1.1, t => ({ ...life(t, 35), pose: POSES.present, brow: 'raised', mouth: 'grin', look: [0.8, 0], turn: 0.25 })), card(NE, 'ned', 0.6, -1, 'full', 1.1, t => ({ ...life(t, 36), pose: poseAt(t, [[0, 'rest'], [0.6, 'present']]), brow: at(t, [[0, 'neutral'], [1.2, 'raised']]), mouth: at(t, [[0, 'flat'], [1.2, 'o']]), look: [-0.8, 0], flip: true }))] },
+  s20: { set: 'hallway', cam: C([0, 1.42, 3.2], [0, 1.32, -1], 0.07), cast: [card(PE, 'peterF', -0.7, -1, 'full', 0.9, t => ({ ...life(t, 37), pose: POSES.hips, brow: 'smug', mouth: 'grin', look: [0.8, 0], turn: 0.2 })), card(NE, 'ned', 0.75, -1, 'full', 0.9, t => ({ ...life(t, 38), pose: poseAt(t, [[0, 'recoil'], [0.9, 'handsUp']]), brow: 'shock', mouth: at(t, [[0, 'o'], [0.9, 'grin']]), look: [-0.8, 0], flip: true }))] },
+  // ---- PAYOFF ----
+  s21a: { set: 'apartment', cam: C([0.3, 1.45, 1.9], [0.3, 1.42, 0], 0.06), cast: [card(PE, 'peterB', 0.3, 0, 'bust', 1.6, t => ({ ...life(t, 46), pose: POSES.rest, brow: 'sad', mouth: 'flat', look: [-0.4, 0.4], tilt: 0.05 + tilt(t, 0.02) }))] },
+  s21b: { set: 'nedRoom', cam: C([0.6, 1.42, 1.95], [0.6, 1.4, 0], 0.07), cast: [card(NE, 'nedB', 0.6, 0, 'bust', 1.6, t => ({ ...life(t, 39), pose: POSES.rest, brow: 'neutral', mouth: 'flat', look: [-0.3, 0.2], tilt: -0.04 }))] },
+  s22: { set: 'nedRoom', fx: 'app', cam: C([-0.4, 1.3, 1.4], [-1.55, 1.05, -1.2], 0.08, 38), cast: [nedSeated('nedSeat', t => ({ ...life(t, 40), pose: poseAt(t, [[0, 'rest'], [0.4, 'ok']]), brow: 'smug', mouth: 'grin', look: [0.7, 0], tilt: 0.06 }))], label: { text: 'guy in the chair', at: 'nedSeat', side: 'right', from: 0.3 } },
+  s23b: { set: 'nedRoom', cam: C([-0.6, 1.25, 0.6], [-1.6, 1.15, -1.2], 0.06, 36), cast: [nedSeated('nedSeat', t => ({ ...life(t, 47), pose: poseAt(t, [[0, 'rest'], [0.5, 'fist']]), brow: 'smug', mouth: 'grin', look: [0.7, -0.1], tilt: 0.05 + tilt(t, 0.02) }))] },
+  s23a: { set: 'rooftop', cam: C([4.0, 1.9, 8.5], [-1, 4.2, -40], 0.03, 42), cast: [card(SP, 'spideyBk', 0.6, -3.6, 'full', 0.5, t => ({ ...life(t, 41), back: true, pose: POSES.rest })), card(NE, 'nedBk', -0.6, -3.2, 'full', 0.5, t => ({ ...life(t, 42), back: true, pose: POSES.hold }))] },
+  s24a: { set: 'nedRoom', fx: 'portalSmall', cam: C([1.8, 1.6, 3.4], [0.5, 1.35, -1.2], 0.07), cast: [card(NE, 'ned', 1.4, 0.3, 'full', 0.8, t => ({ ...life(t, 43), pose: poseAt(t, [[0, 'rest'], [0.8, 'ok']]), brow: at(t, [[0, 'neutral'], [0.8, 'raised']]), mouth: 'o', look: [-0.7, 0], flip: true }))] },
+  s24c: { set: 'rooftop', cam: C([0.3, 1.45, 2.6], [0.1, 1.35, 0], 0.06), cast: [card(SP, 'spidey', 0.1, 0, 'full', 1.0, t => ({ ...life(t, 48), pose: poseAt(t, [[0, 'rest'], [0.5, 'shrug']]), brow: 'raised', tilt: 0.08 + tilt(t, 0.02) }))] },
+  s24b: { set: 'nedRoom', fx: 'portalSmall', cam: C([0.6, 1.42, 1.95], [0.6, 1.4, 0], 0.1), cast: [card(NE, 'nedB', 0.6, 0, 'bust', 1.6, t => ({ ...life(t, 44), pose: POSES.rest, brow: at(t, [[0, 'raised'], [1.2, 'smug']]), mouth: at(t, [[0, 'o'], [1.2, 'grin']]), look: at(t, [[0, [0.6, 0]], [1.2, [0, 0]]]), tilt: 0.07 }))] },
+};
+export { C, card, life, tilt, nedSeated };
