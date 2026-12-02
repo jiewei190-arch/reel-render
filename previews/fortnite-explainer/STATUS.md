@@ -1,4 +1,4 @@
-STATE: script-ready
+STATE: proof-ready
 
 # Fortnite explainer: "The ENTIRE History of Fortnite (Before It Ends)"
 Checked 2026-12-02.
@@ -29,9 +29,41 @@ Checked 2026-12-02.
 - Characters are original generic puppets: two recruits, a banana-suit guy, an armored knight, a DJ with a light-up helmet, a pastel llama piñata, a generic flying blue bus with a balloon, the storm wall.
 - No Epic skin designs, logos, wordmark, UI, music or emotes. This is fan commentary.
 
-## Proof (in progress)
-- 30 s SILENT VISUAL PROOF at 30 fps, rendering now (see the "Proof" section below once done).
-- Engine: spidey-theory three.js lineage with GTAO, supersampling, ACES filmic, per-set bloom, split-tone and DOF.
+## Proof (ready)
+- File: `proof/fortnite_silent_visual_proof.mp4`
+- **sha256 `485c9ea41fcae79691a648d7a1cfaf4cd60d479e0246255fb5ad6b08ef8c66a5`**
+- Stills: `proof/stills/f075 … f885.png`. Contact sheet: `proof/contact_sheet.png`. 1-fps motion strip: `proof/motion_strip_1fps.png`.
+
+| # | Time | Shot | What it shows |
+|---|---|---|---|
+| 1 | 0–5 s | Bus over the island | Aerial crane over a dense low-poly island. The flying bus and balloon sway on lagged springs; three recruits drop on gliders; "the bus" label. |
+| 2 | 5–10 s | The storm closes | Ground level in the plaza. A lightning-streaked purple wall shrinks from radius 46 m to 15 m. The recruit glances back, double-takes (anticipation + overshoot) and points; the banana guy panics, his suit jiggling. |
+| 3 | 10–15 s | The black hole | Accretion disk, island chunks and a tiny bus spiral in. A llama piñata tumbles toward the hole. Push-in with slight roll; white-out into the next shot. |
+| 4 | 15–20 s | Live-event crowd | A giant DJ with LED-pixel eyes on stage; the crowd bounces at 120 bpm; beams, lasers, fireworks and confetti; the camera cranes up. |
+| 5 | 20–25 s | Two-character reaction | The knight explains (plume overlap), cut to the banana's close-up with DOF (dry, then sad), then the payoff two-shot: the knight points and the banana recoils. |
+| 6 | 25–30 s | Dec 5 tease | Dusk island, the bus parked, a rift tearing open in the sky, a recruit looking up. "DEC 5 / out of time: the end of an era" (Epic's verified wording). |
+
+### Smoothness QA (the lag fix)
+- **Encode:** 30 fps, every frame a fresh deterministic render (time-based animation, no holds on twos). H.264 **High**, yuv420p, CRF 17, `-preset slow`, constant frame rate.
+- **GOP:** a fixed 2 s GOP: 15 keyframes in 30 s, `sc_threshold 0`, 2 B-frames. Chunks are encoded near-lossless (CRF 10) and the whole proof gets one final encode, so there are no GOP seams.
+- **Measured:**
+  - 900 frames, duration 30.000 s, avg_frame_rate 30/1.
+  - Presentation timestamps: **0 irregular gaps** (all 1/30 s).
+  - `mpdecimate`: **0 duplicate frames dropped** (900/900 kept).
+  - Per-frame render log in `build/*.frametimes.json` (median ~7.5 s per frame on CPU SwiftShader, 3 workers). Render time doesn't affect playback.
+- **Camera:** eased (cubic/sine) camera moves with subpixel positions. Supersampled at 1.5×.
+
+### Self-review notes
+- **Fixed during the build:**
+  - The bloom washed out bright day scenes and left ghost edges through the puppets; it is now set per set (0.10 for day).
+  - A purple "storm tint" sphere sat between camera and actors and veiled them; it was replaced by a screen tint.
+  - The F1 camera looked at empty sky; it was reframed so the whole island shows under the bus.
+  - The knight's nose guard was shortened so it no longer cuts across his eyes.
+- **Render hang:** one mouth shape emitted a duplicate SVG attribute, so the browser could not decode that frame's puppet image and a worker hung. Fixed, and the renderer now fails loudly on any frame that errors or exceeds 90 s.
+- **Known limits:**
+  - The gliders in F1 are small at this framing.
+  - The F6 rift is subtle behind the title.
+  - There is no walk or run cycle yet; the characters act in place.
 
 ## Not done (by instruction / waiting)
 - No narration audio. MAIN voices it with ElevenLabs after owner approval.
