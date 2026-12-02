@@ -624,7 +624,8 @@ export function museum() {
   for (const x of [-5, -2.5, 2.5, 5]) { cyl(g, '#f2ece2', 0.3, 0.3, 6, x, 0, -2.6, 16); box(g, '#e2dacc', 0.8, 0.2, 0.8, x, 0, -2.6); }
   for (const x of [-3.7, 3.7]) frames(g, x, 2.6, -2.95, 1, { seed: x > 0 ? 4 : 9 });
   box(g, '#3a3a42', 1.1, 0.9, 1.1, 0, 0, -1.0); box(g, '#2a2a32', 1.14, 0.06, 1.14, 0, 0.9, -1.0);
-  const glass = new THREE.Mesh(new THREE.BoxGeometry(1.0, 1.1, 1.0), new THREE.MeshLambertMaterial({ color: '#d8eef8', transparent: true, opacity: 0.22, depthWrite: false })); glass.position.set(0, 1.51, -1.0); g.add(glass);
+  const glass = new THREE.Mesh(new THREE.BoxGeometry(1.0, 1.1, 1.0), new THREE.MeshLambertMaterial({ color: '#d8eef8', transparent: true, opacity: 0.32, emissive: '#9ac8e0', emissiveIntensity: 0.25, depthWrite: false })); glass.position.set(0, 1.51, -1.0); g.add(glass);
+  for (const [x, z] of [[-0.5, -0.5], [0.5, -0.5], [-0.5, 0.5], [0.5, 0.5]]) box(g, '#c9ccd4', 0.025, 1.1, 0.025, x, 0.96, -1.0 + z); for (const y of [0.96, 2.04]) { box(g, '#c9ccd4', 1.02, 0.025, 0.025, 0, y, -1.5); box(g, '#c9ccd4', 1.02, 0.025, 0.025, 0, y, -0.5); box(g, '#c9ccd4', 0.025, 0.025, 1.02, -0.5, y, -1.0); box(g, '#c9ccd4', 0.025, 0.025, 1.02, 0.5, y, -1.0); }
   const shield = shield3d(g, 0, 1.42, -1.0, 0.36, { rx: Math.PI / 2 - 0.12 }); const sh = lightShaft(g, 0, 5.8, -1.0, { w: 1.2, h: 5, color: '#fff2d0', opacity: 0.18, rz: 0 });
   const L = new THREE.SpotLight('#fff2d0', 18, 9, 0.35, 0.5, 1.4); L.position.set(0, 5.8, -1); L.target.position.set(0, 1.3, -1); S.add(L, L.target);
   for (let i = 0; i < 4; i++) { cyl(g, '#c8a050', 0.03, 0.03, 0.9, -1.6 + (i % 2) * 3.2, 0, -0.2 + Math.floor(i / 2) * 0.01, 8); } box(g, '#8a1e2a', 3.2, 0.05, 0.02, 0, 0.82, -0.2);

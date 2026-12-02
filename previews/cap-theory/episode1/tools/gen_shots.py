@@ -33,7 +33,7 @@ OV = {
  'ch3-003': dict(g=dict(kind='timeline', mode='ring', label='time travel')), 'ch3-005': dict(g=dict(kind='timeline', mode='gems')),
  'ch3-007': dict(fx='army', prop0='shieldUp'), 'ch3-008': dict(fx='army'), 'ch3-009': dict(prop0='hammer'), 'ch3-010': dict(fx='army', camk='army'),
  'ch3-011': dict(fx='pad', prop0='briefcase'), 'ch3-012': dict(fx='pad', prop0='briefcase'), 'ch3-013': dict(g=dict(kind='countdown')),
- 'ch3-014': dict(fx='benchBack', back=True), 'ch3-019': dict(prop1='shield'), 'ch3-020': dict(prop0='shield'),
+ 'ch3-014': dict(fx='benchBack', back=True), 'ch3-019': dict(prop0=None, prop1='shield'), 'ch3-020': dict(prop0='shield'),
  'ch3-025': dict(g=dict(kind='spinQ')), 'ch3-026': dict(g=dict(kind='spinQ')),
  'ch4-002': dict(g=dict(kind='timeline', mode='two', label='two Steves, one timeline')), 'ch4-009': dict(g=dict(kind='timeline', mode='straight', label='the writers')),
  'ch4-011': dict(fx='photoBlond'), 'ch4-016': dict(g=dict(kind='timeline', mode='branch', label='the directors')), 'ch4-018': dict(g=dict(kind='timeline', mode='hop')),
@@ -44,7 +44,7 @@ OV = {
  'ch5-018': dict(chars=['steveOld'], g=dict(kind='doors', under=True), st=dict(pose='shrug')), 'ch5-019': dict(chars=['steveOld'], g=dict(kind='doors', under=True), st=dict(pose='shrug')),
  'ch6-004': dict(chars=['samCasual', 'critic'], prop0='shield', pose0='present'), 'ch6-005': dict(), 'ch6-006': dict(fx='fireworks', prop0='shield', st=dict(pose='wave')),
  'ch6-008': dict(prop0='shield'), 'ch6-012': dict(g=dict(kind='ticker', text='TITLE REVOKED')),
- 'ch6-022': dict(fly=True), 'ch6-023': dict(prop0='shield'), 'ch6-025': dict(fly=True), 'ch6-026': dict(fly=True), 'ch6-029': dict(fly=True, prop0='shieldUp'), 'ch6-030': dict(fly=True, prop0='shieldUp'),
+ 'ch6-023': dict(prop0='shield'), 'ch6-025': dict(fly=True), 'ch6-026': dict(fly=True), 'ch6-029': dict(fly=True, prop0='shieldUp'), 'ch6-030': dict(fly=True, prop0='shieldUp'),
  'ch6-027': dict(g=dict(kind='labelMove')), 'ch6-028': dict(g=dict(kind='labelMove', settled=True)),
  'ch7-004': dict(prop0='card', card='NOT TRUE?'), 'ch7-007': dict(chars=[], camk='bike'), 'ch7-008': dict(prop0='baby'),
  'ch7-009': dict(g=dict(kind='blackText', text='STEVE ROGERS WILL RETURN')), 'ch7-010': dict(g=dict(kind='blackText', text='STEVE ROGERS WILL RETURN', settled=True)),
@@ -175,6 +175,13 @@ def head_y(c):
     return h
 
 def camera(kind, set_, cs, o, parent_kind=None, rid=''):
+    c = camera0(kind, set_, cs, o)
+    if set_ == 'theater' and cs and not o.get('camk') and len(cs) == 1:   # single audience member: shoot from the screen side
+        import re as _re; nums = [float(x) for x in _re.findall(r'-?[\d.]+', c)]; p, l = nums[:3], nums[3:6]; mz = cs[0]['z']
+        return C([p[0], p[1], 2 * mz - p[2]], [l[0], l[1], 2 * mz - l[2]], nums[6], int(nums[7]))
+    return c
+
+def camera0(kind, set_, cs, o):
     """camera preset around the cast centre (or the set's insert point)."""
     ck = o.get('camk')
     if ck == 'screen': return C([0.4, 2.2, 5.5], [0, 3.0, -7], 0.06, 42)
@@ -196,7 +203,7 @@ def camera(kind, set_, cs, o, parent_kind=None, rid=''):
     xs = [c['x'] for c in cs]; zs = [c['z'] for c in cs]; mx = sum(xs) / len(xs); mz = sum(zs) / len(zs); hy = max(head_y(c) for c in cs) - 0.15
     if set_ == 'theater' and cs[0]['who'].startswith('fan') and len(cs) > 1: return C([0.6, 1.6, -3.4], [0, 0.9, 1.0], 0.06, 42)
     if cs[0].get('fly'): return C([mx + 1.6, 4.9, mz + 4.6], [mx, 5.3, mz], 0.1, 40)
-    if kind.startswith('insert'): ly = hy - (0.6 if cs[0].get('seat') is not None else 0.75); return C([mx + 0.2, ly + 0.15, mz + 1.0], [mx, ly, mz], 0.08, 34)
+    if kind.startswith('insert'): ly = hy - (0.6 if cs[0].get('seat') is not None else 0.45 if cs[0].get('desk') else 0.75); return C([mx + 0.2, ly + 0.15, mz + 1.0], [mx, ly, mz], 0.08, 34)
     if 'close' in kind or 'tighter' in kind or 'reaction' in kind: return C([mx + 0.12, hy - 0.08, mz + 1.9], [mx, hy - 0.12, mz], 0.07, 34)
     if 'low angle' in kind: return C([mx + 0.5, 0.45, mz + 2.8], [mx, hy + 0.1, mz], 0.06, 44)
     if 'reverse' in kind: return C([mx - 1.3, hy, mz + 2.5], [mx + 0.3, hy - 0.25, mz - 0.4], 0.07, 40)
@@ -206,7 +213,7 @@ def camera(kind, set_, cs, o, parent_kind=None, rid=''):
     return C([mx + 0.2, hy - 0.15, mz + 3.1], [mx, hy - 0.4, mz], 0.07, 34)   # medium
 
 INDOOR = {'kitchen', 'hospital', 'lab', 'museum', 'tva', 'comicShop', 'newsSet', 'hallway'}
-INS = {'lakeBench': [0, 0.9, 0], 'theater': [0, 3.6, -7], 'ice': [0, 0.3, 0], 'museum': [0, 1.42, -1.0], 'lab': [3.4, 0.95, -1.6], 'hospital': [1.15, 0.75, -2.05], 'airport': [0.4, 0.05, 0.6],
+INS = {'lakeBench': [0.55, 0.55, 0.05], 'theater': [0, 3.6, -7], 'ice': [0, 0.3, 0], 'museum': [0, 1.42, -1.0], 'lab': [3.4, 0.95, -1.6], 'hospital': [1.15, 0.75, -2.05], 'airport': [0.4, 0.05, 0.6],
        'porch': [2.2, 1.0, -1.5], 'tva': [0.2, 0.85, -1.0], 'warForest': [-1.5, 0.9, -1.2], 'battlefield': [0, 1.2, 0], 'newsSet': [1.6, 1.97, -2.6], 'comicShop': [0, 1.4, 0], 'brooklyn': [0, 1.2, 0], 'stage': [0, 1.3, 0]}
 
 out = []; parent = None
@@ -214,7 +221,7 @@ for r in rows:
     cont = r['act'].startswith('(cont.)')
     if not cont: parent = r
     o = dict(OV.get(r['id'], {}))
-    if cont and r['id'] not in OV and parent['id'] in OV: o = {k: v for k, v in OV[parent['id']].items() if k in ('fx', 'set', 'chars', 'g', 'back')}
+    if cont and r['id'] not in OV and parent['id'] in OV: o = {k: v for k, v in OV[parent['id']].items() if k in ('fx', 'set', 'chars', 'g', 'card', 'prop0', 'prop1', 'pose0', 'st', 'fly') or (k == 'back' and ('wide' in r['cam'] or 'push' in r['cam']))}
     set_ = o.get('set', r['set']); act = r['act'].replace('(cont.) ', ''); kind = r['cam']
     chars = o.get('chars', r['chars'])
     SEED[0] += 1; seed = SEED[0]
@@ -251,6 +258,7 @@ for r in rows:
     fields.append(f'cam: {cam}')
     if cards: fields.append('cast: [' + ', '.join(cards) + ']')
     fx = o.get('fx')
+    if set_ == 'lakeBench' and not cs and not fx: fx = 'benchShield'
     if fx: fields.append(f"fx: '{fx}'")
     if g: fields.append('gfx: ' + J(g))
     if r['label'] and cs:
