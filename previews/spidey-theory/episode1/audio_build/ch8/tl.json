@@ -1,0 +1,294 @@
+{
+"section": "ch8",
+"total": 76.125,
+"fps": 24,
+"paras": [
+{
+"i": 0,
+"start": 0.0,
+"text": "Chapter eight. Brand New Day."
+},
+{
+"i": 1,
+"start": 2.32,
+"text": "Spider-Man: Brand New Day came out in July 2026. Spoilers from here on."
+},
+{
+"i": 2,
+"start": 8.62,
+"text": "So what do we actually know about Ned now? Facts only. No guesses. No wishful thinking. Just what's on screen and what the cast has said."
+},
+{
+"i": 3,
+"start": 17.9,
+"text": "Fact one. Ned built an app called the Spidey Tracker."
+},
+{
+"i": 4,
+"start": 21.3,
+"text": "He built it hoping to learn who Spider-Man is. Why? To thank him. He isn't sure for what."
+},
+{
+"i": 5,
+"start": 27.08,
+"text": "Fact two. Ned and MJ graduated from MIT. They share an apartment in New York. And at their housewarming, a neighbor shows up. A neighbor named Maynard."
+},
+{
+"i": 6,
+"start": 37.54,
+"text": "Maynard is Peter. The disguise is a different name. That's it. That's the disguise."
+},
+{
+"i": 7,
+"start": 43.12,
+"text": "Fact three. Jacob Batalon talked about where Ned and MJ are now."
+},
+{
+"i": 8,
+"start": 47.5,
+"text": "He said they have full lives, but there's a feeling that something's kind of missing."
+},
+{
+"i": 9,
+"start": 52.1,
+"text": "His words. Four of them."
+},
+{
+"i": 10,
+"start": 53.62,
+"text": "Fact four, and this is the big one. Peter sees Ned again."
+},
+{
+"i": 11,
+"start": 58.32,
+"text": "And to reintroduce himself, Peter uses their old handshake."
+},
+{
+"i": 12,
+"start": 62.22,
+"text": "Hold on, though. Those facts point in different directions."
+},
+{
+"i": 13,
+"start": 65.72,
+"text": "Some say Ned remembers something. Others say he doesn't remember Peter at all. And the movie never states that his memory comes back."
+},
+{
+"i": 14,
+"start": 73.14,
+"text": "And that's exactly where the theory lives."
+}
+],
+"shots": [
+{
+"id": "ch8-001",
+"start": 0.0,
+"end": 3.04,
+"set": "void",
+"text": "Chapter eight. Brand New Day."
+},
+{
+"id": "ch8-002",
+"start": 3.04,
+"end": 6.057,
+"set": "void",
+"text": "Spider-Man: Brand New Day came out in July 2026. Spoilers from here on."
+},
+{
+"id": "ch8-003",
+"start": 6.057,
+"end": 9.24,
+"set": "void",
+"text": ""
+},
+{
+"id": "ch8-004",
+"start": 9.24,
+"end": 11.504,
+"set": "void",
+"text": "So what do we actually know about Ned now? Facts only. No guesses. No wishful thinking. Just what's on screen and what the cast has said."
+},
+{
+"id": "ch8-005",
+"start": 11.504,
+"end": 13.76,
+"set": "void",
+"text": ""
+},
+{
+"id": "ch8-006",
+"start": 13.76,
+"end": 16.3,
+"set": "void",
+"text": ""
+},
+{
+"id": "ch8-007",
+"start": 16.3,
+"end": 18.9,
+"set": "void",
+"text": ""
+},
+{
+"id": "ch8-008",
+"start": 18.9,
+"end": 21.48,
+"set": "nedRoom",
+"text": "Fact one. Ned built an app called the Spidey Tracker."
+},
+{
+"id": "ch8-009",
+"start": 21.48,
+"end": 24.118,
+"set": "nedRoom",
+"text": "He built it hoping to learn who Spider-Man is. Why? To thank him. He isn't sure for what."
+},
+{
+"id": "ch8-010",
+"start": 24.118,
+"end": 26.64,
+"set": "nedRoom",
+"text": ""
+},
+{
+"id": "ch8-011",
+"start": 26.64,
+"end": 30.0,
+"set": "nedApt (new)",
+"text": "Fact two. Ned and MJ graduated from MIT. They share an apartment in New York. And at their housewarming, a neighbor shows up. A neighbor named Maynard."
+},
+{
+"id": "ch8-012",
+"start": 30.0,
+"end": 33.4,
+"set": "nedApt",
+"text": ""
+},
+{
+"id": "ch8-013",
+"start": 33.4,
+"end": 36.7,
+"set": "nedApt",
+"text": ""
+},
+{
+"id": "ch8-014",
+"start": 36.7,
+"end": 39.66,
+"set": "nedApt",
+"text": "Maynard is Peter. The disguise is a different name. That's it. That's the disguise."
+},
+{
+"id": "ch8-015",
+"start": 39.66,
+"end": 42.1,
+"set": "nedApt",
+"text": ""
+},
+{
+"id": "ch8-016",
+"start": 42.1,
+"end": 44.86,
+"set": "void",
+"text": "Fact three. Jacob Batalon talked about where Ned and MJ are now."
+},
+{
+"id": "ch8-017",
+"start": 44.86,
+"end": 46.92,
+"set": "void",
+"text": ""
+},
+{
+"id": "ch8-018",
+"start": 46.92,
+"end": 49.42,
+"set": "coffeeShop",
+"text": "He said they have full lives, but there's a feeling that something's kind of missing."
+},
+{
+"id": "ch8-019",
+"start": 49.42,
+"end": 51.44,
+"set": "coffeeShop",
+"text": ""
+},
+{
+"id": "ch8-020",
+"start": 51.44,
+"end": 53.5,
+"set": "void",
+"text": "His words. Four of them."
+},
+{
+"id": "ch8-021",
+"start": 53.5,
+"end": 56.02,
+"set": "hallway",
+"text": "Fact four, and this is the big one. Peter sees Ned again."
+},
+{
+"id": "ch8-022",
+"start": 56.02,
+"end": 58.38,
+"set": "hallway",
+"text": ""
+},
+{
+"id": "ch8-023",
+"start": 58.38,
+"end": 60.22,
+"set": "hallway",
+"text": "And to reintroduce himself, Peter uses their old handshake."
+},
+{
+"id": "ch8-023b",
+"start": 60.22,
+"end": 62.28,
+"set": "hallway",
+"text": ""
+},
+{
+"id": "ch8-024",
+"start": 62.28,
+"end": 64.1,
+"set": "void",
+"text": "Hold on, though. Those facts point in different directions."
+},
+{
+"id": "ch8-024b",
+"start": 64.1,
+"end": 65.78,
+"set": "void",
+"text": ""
+},
+{
+"id": "ch8-025",
+"start": 65.78,
+"end": 68.02,
+"set": "void",
+"text": "Some say Ned remembers something. Others say he doesn't remember Peter at all. And the movie never states that his memory comes back."
+},
+{
+"id": "ch8-026",
+"start": 68.02,
+"end": 70.66,
+"set": "void",
+"text": ""
+},
+{
+"id": "ch8-027",
+"start": 70.66,
+"end": 73.2,
+"set": "void",
+"text": ""
+},
+{
+"id": "ch8-028",
+"start": 73.2,
+"end": 76.125,
+"set": "nedRoom",
+"text": "And that's exactly where the theory lives."
+}
+]
+}

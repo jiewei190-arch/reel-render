@@ -1,0 +1,422 @@
+{
+"section": "ch9",
+"total": 106.8333,
+"fps": 24,
+"paras": [
+{
+"i": 0,
+"start": 0.0,
+"text": "Chapter nine. The theory."
+},
+{
+"i": 1,
+"start": 2.2,
+"text": "This part is fan theory. Not canon. Just us, reading the clues."
+},
+{
+"i": 2,
+"start": 6.88,
+"text": "Let's lay it out like a proper conspiracy board. Three clues for. Three clues against."
+},
+{
+"i": 3,
+"start": 12.56,
+"text": "The theory goes like this. The spell erased Peter Parker. But it didn't erase everything Peter Parker left behind."
+},
+{
+"i": 4,
+"start": 20.22,
+"text": "Clue one, for. The Spidey Tracker."
+},
+{
+"i": 5,
+"start": 22.94,
+"text": "Out of eight million people in New York, the one building a Spider-Man tracking app is the guy who used to be Spider-Man's tech support."
+},
+{
+"i": 6,
+"start": 30.38,
+"text": "That's a muscle-memory kind of hobby."
+},
+{
+"i": 7,
+"start": 32.7,
+"text": "And muscle memory is a real clue. Jacob Batalon has said he thinks the handshake worked on muscle memory. His hands remembered, even if his head didn't."
+},
+{
+"i": 8,
+"start": 41.78,
+"text": "Clue two, for. The sling ring. Ned did real magic in No Way Home."
+},
+{
+"i": 9,
+"start": 46.82,
+"text": "And in the comics, Ned becomes a sorcerer. If anyone could resist a memory spell even a little, it's the guy with magic already in him."
+},
+{
+"i": 10,
+"start": 55.22,
+"text": "Clue three, for. Something's missing. People who lose something important usually feel the hole."
+},
+{
+"i": 11,
+"start": 61.68,
+"text": "Now, against."
+},
+{
+"i": 12,
+"start": 63.34,
+"text": "Clue four, against. The handshake. If Ned really remembered Peter, Peter wouldn't need a secret handshake to get back in."
+},
+{
+"i": 13,
+"start": 71.2,
+"text": "You don't need a password with someone who already knows you."
+},
+{
+"i": 14,
+"start": 74.26,
+"text": "Clue five, against. The spell is the whole point of No Way Home."
+},
+{
+"i": 15,
+"start": 78.96,
+"text": "If Ned could just shrug it off, the ending stops meaning anything. The movie would be undoing its own sacrifice."
+},
+{
+"i": 16,
+"start": 85.66,
+"text": "Clue six, against. The Tracker is about Spider-Man, not Peter. And Spider-Man is famous."
+},
+{
+"i": 17,
+"start": 92.54,
+"text": "Half of Queens probably has that app."
+},
+{
+"i": 18,
+"start": 94.82,
+"text": "So where does that leave us?"
+},
+{
+"i": 19,
+"start": 97.04,
+"text": "[pause] Ned doesn't remember. Not the name. Not the face. Not the ceiling."
+},
+{
+"i": 20,
+"start": 102.02,
+"text": "But there's a difference between remembering a friend and remembering a feeling."
+}
+],
+"shots": [
+{
+"id": "ch9-001",
+"start": 0.0,
+"end": 2.88,
+"set": "void",
+"text": "Chapter nine. The theory."
+},
+{
+"id": "ch9-002",
+"start": 2.88,
+"end": 5.76,
+"set": "void",
+"text": "This part is fan theory. Not canon. Just us, reading the clues."
+},
+{
+"id": "ch9-003",
+"start": 5.76,
+"end": 7.78,
+"set": "nedRoom",
+"text": ""
+},
+{
+"id": "ch9-004",
+"start": 7.78,
+"end": 11.0,
+"set": "nedRoom",
+"text": "Let's lay it out like a proper conspiracy board. Three clues for. Three clues against."
+},
+{
+"id": "ch9-005",
+"start": 11.0,
+"end": 13.5,
+"set": "nedRoom",
+"text": ""
+},
+{
+"id": "ch9-006",
+"start": 13.5,
+"end": 15.58,
+"set": "spell",
+"text": "The theory goes like this. The spell erased Peter Parker. But it didn't erase everything Peter Parker left behind."
+},
+{
+"id": "ch9-006b",
+"start": 15.58,
+"end": 17.24,
+"set": "spell",
+"text": ""
+},
+{
+"id": "ch9-007",
+"start": 17.24,
+"end": 19.2,
+"set": "nedRoom",
+"text": ""
+},
+{
+"id": "ch9-007b",
+"start": 19.2,
+"end": 20.98,
+"set": "nedRoom",
+"text": ""
+},
+{
+"id": "ch9-008",
+"start": 20.98,
+"end": 23.28,
+"set": "nedRoom",
+"text": "Clue one, for. The Spidey Tracker."
+},
+{
+"id": "ch9-009",
+"start": 23.28,
+"end": 25.82,
+"set": "city",
+"text": "Out of eight million people in New York, the one building a Spider-Man tracking app is the guy who used to be Spider-Man's tech support."
+},
+{
+"id": "ch9-010",
+"start": 25.82,
+"end": 28.0,
+"set": "city",
+"text": ""
+},
+{
+"id": "ch9-011",
+"start": 28.0,
+"end": 30.44,
+"set": "nedRoom",
+"text": ""
+},
+{
+"id": "ch9-012",
+"start": 30.44,
+"end": 32.8,
+"set": "nedRoom",
+"text": "That's a muscle-memory kind of hobby."
+},
+{
+"id": "ch9-013",
+"start": 32.8,
+"end": 35.08,
+"set": "hallway",
+"text": "And muscle memory is a real clue. Jacob Batalon has said he thinks the handshake worked on muscle memory. His hands remembered, even if his head didn't."
+},
+{
+"id": "ch9-014",
+"start": 35.08,
+"end": 37.66,
+"set": "hallway",
+"text": ""
+},
+{
+"id": "ch9-015",
+"start": 37.66,
+"end": 40.1,
+"set": "void",
+"text": ""
+},
+{
+"id": "ch9-016",
+"start": 40.1,
+"end": 41.94,
+"set": "void",
+"text": ""
+},
+{
+"id": "ch9-017",
+"start": 41.94,
+"end": 44.68,
+"set": "nedRoom",
+"text": "Clue two, for. The sling ring. Ned did real magic in No Way Home."
+},
+{
+"id": "ch9-018",
+"start": 44.68,
+"end": 47.32,
+"set": "lolaHome",
+"text": ""
+},
+{
+"id": "ch9-019",
+"start": 47.32,
+"end": 50.22,
+"set": "void",
+"text": "And in the comics, Ned becomes a sorcerer. If anyone could resist a memory spell even a little, it's the guy with magic already in him."
+},
+{
+"id": "ch9-020",
+"start": 50.22,
+"end": 52.98,
+"set": "spell",
+"text": ""
+},
+{
+"id": "ch9-021",
+"start": 52.98,
+"end": 56.14,
+"set": "nedRoom",
+"text": ""
+},
+{
+"id": "ch9-022",
+"start": 56.14,
+"end": 59.22,
+"set": "nedRoom",
+"text": "Clue three, for. Something's missing. People who lose something important usually feel the hole."
+},
+{
+"id": "ch9-023",
+"start": 59.22,
+"end": 61.0,
+"set": "nedRoom",
+"text": ""
+},
+{
+"id": "ch9-023b",
+"start": 61.0,
+"end": 63.4,
+"set": "nedRoom",
+"text": ""
+},
+{
+"id": "ch9-024",
+"start": 63.4,
+"end": 65.697,
+"set": "nedRoom",
+"text": "Now, against."
+},
+{
+"id": "ch9-025",
+"start": 65.697,
+"end": 69.0,
+"set": "hallway",
+"text": "Clue four, against. The handshake. If Ned really remembered Peter, Peter wouldn't need a secret handshake to get back in."
+},
+{
+"id": "ch9-026",
+"start": 69.0,
+"end": 72.2,
+"set": "void",
+"text": ""
+},
+{
+"id": "ch9-027",
+"start": 72.2,
+"end": 74.52,
+"set": "hallway",
+"text": "You don't need a password with someone who already knows you."
+},
+{
+"id": "ch9-028",
+"start": 74.52,
+"end": 76.94,
+"set": "spell",
+"text": "Clue five, against. The spell is the whole point of No Way Home."
+},
+{
+"id": "ch9-029",
+"start": 76.94,
+"end": 79.38,
+"set": "spell",
+"text": ""
+},
+{
+"id": "ch9-030",
+"start": 79.38,
+"end": 82.58,
+"set": "rooftop",
+"text": "If Ned could just shrug it off, the ending stops meaning anything. The movie would be undoing its own sacrifice."
+},
+{
+"id": "ch9-031",
+"start": 82.58,
+"end": 85.173,
+"set": "void",
+"text": ""
+},
+{
+"id": "ch9-032",
+"start": 85.173,
+"end": 86.74,
+"set": "nedRoom",
+"text": "Clue six, against. The Tracker is about Spider-Man, not Peter. And Spider-Man is famous."
+},
+{
+"id": "ch9-032b",
+"start": 86.74,
+"end": 88.62,
+"set": "nedRoom",
+"text": ""
+},
+{
+"id": "ch9-033",
+"start": 88.62,
+"end": 90.56,
+"set": "city",
+"text": ""
+},
+{
+"id": "ch9-033b",
+"start": 90.56,
+"end": 92.079,
+"set": "city",
+"text": ""
+},
+{
+"id": "ch9-034",
+"start": 92.079,
+"end": 94.22,
+"set": "city",
+"text": "Half of Queens probably has that app."
+},
+{
+"id": "ch9-035",
+"start": 94.22,
+"end": 97.1,
+"set": "nedRoom",
+"text": "So where does that leave us?"
+},
+{
+"id": "ch9-036",
+"start": 97.1,
+"end": 99.12,
+"set": "nedRoom",
+"text": "[pause] Ned doesn't remember. Not the name. Not the face. Not the ceiling."
+},
+{
+"id": "ch9-037",
+"start": 99.12,
+"end": 102.08,
+"set": "peterRoom",
+"text": ""
+},
+{
+"id": "ch9-038",
+"start": 102.08,
+"end": 104.38,
+"set": "nedRoom",
+"text": "But there's a difference between remembering a friend and remembering a feeling."
+},
+{
+"id": "ch9-039",
+"start": 104.38,
+"end": 106.833,
+"set": "nedRoom",
+"text": ""
+}
+]
+}

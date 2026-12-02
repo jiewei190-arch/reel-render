@@ -1,0 +1,298 @@
+{
+"section": "ch6",
+"total": 78.6667,
+"fps": 24,
+"paras": [
+{
+"i": 0,
+"start": 0.0,
+"text": "Chapter six. Ned does magic."
+},
+{
+"i": 1,
+"start": 2.48,
+"text": "Peter asks Doctor Strange for a spell to make the world forget he's Spider-Man."
+},
+{
+"i": 2,
+"start": 7.86,
+"text": "Strange agrees. Then, mid-spell, Peter keeps adding exceptions. Not MJ. Not Ned. Not May."
+},
+{
+"i": 3,
+"start": 15.44,
+"text": "The spell breaks. And instead of forgetting, the multiverse starts leaking."
+},
+{
+"i": 4,
+"start": 20.4,
+"text": "People from other universes who know who Spider-Man is start showing up. Including some villains."
+},
+{
+"i": 5,
+"start": 26.54,
+"text": "Peter ends up with Strange's sling ring. That's the ring sorcerers use to open portals."
+},
+{
+"i": 6,
+"start": 31.66,
+"text": "Later, at the home of his grandmother, his lola, that's Tagalog for grandmother, Ned puts the ring on. Just to try."
+},
+{
+"i": 7,
+"start": 38.54,
+"text": "And it works."
+},
+{
+"i": 8,
+"start": 39.66,
+"text": "Ned Leeds, guy in the chair, opens a portal. Then another."
+},
+{
+"i": 9,
+"start": 44.3,
+"text": "He and MJ are trying to find Peter. Instead, by accident, they find two other Peters from two other universes."
+},
+{
+"i": 10,
+"start": 51.92,
+"text": "Think about that. Sorcerers train for years to do this. Ned did it in a living room. In socks."
+},
+{
+"i": 11,
+"start": 58.56,
+"text": "And fans noticed something. In the comics, Ned Leeds has a long, strange history. In the eighties, he was revealed as the villain Hobgoblin, and later that got retconned. And one storyline even makes him the apprentice of a sorcerer."
+},
+{
+"i": 12,
+"start": 72.08,
+"text": "So when MCU Ned started opening portals, a lot of people thought: oh. This is going somewhere."
+}
+],
+"shots": [
+{
+"id": "ch6-001",
+"start": 0.0,
+"end": 3.2,
+"set": "void",
+"text": "Chapter six. Ned does magic."
+},
+{
+"id": "ch6-002",
+"start": 3.2,
+"end": 5.6,
+"set": "sanctum",
+"text": "Peter asks Doctor Strange for a spell to make the world forget he's Spider-Man."
+},
+{
+"id": "ch6-003",
+"start": 5.6,
+"end": 8.525,
+"set": "sanctum",
+"text": ""
+},
+{
+"id": "ch6-004",
+"start": 8.525,
+"end": 10.64,
+"set": "spell",
+"text": "Strange agrees. Then, mid-spell, Peter keeps adding exceptions. Not MJ. Not Ned. Not May."
+},
+{
+"id": "ch6-004b",
+"start": 10.64,
+"end": 12.353,
+"set": "spell",
+"text": ""
+},
+{
+"id": "ch6-005",
+"start": 12.353,
+"end": 13.9,
+"set": "spell",
+"text": ""
+},
+{
+"id": "ch6-005b",
+"start": 13.9,
+"end": 15.92,
+"set": "spell",
+"text": ""
+},
+{
+"id": "ch6-006",
+"start": 15.92,
+"end": 19.12,
+"set": "spell",
+"text": "The spell breaks. And instead of forgetting, the multiverse starts leaking."
+},
+{
+"id": "ch6-007",
+"start": 19.12,
+"end": 21.26,
+"set": "sanctumBasement (new)",
+"text": ""
+},
+{
+"id": "ch6-008",
+"start": 21.26,
+"end": 23.04,
+"set": "city",
+"text": "People from other universes who know who Spider-Man is start showing up. Including some villains."
+},
+{
+"id": "ch6-008b",
+"start": 23.04,
+"end": 24.78,
+"set": "city",
+"text": ""
+},
+{
+"id": "ch6-009",
+"start": 24.78,
+"end": 27.46,
+"set": "sanctumBasement",
+"text": ""
+},
+{
+"id": "ch6-010",
+"start": 27.46,
+"end": 30.24,
+"set": "sanctum",
+"text": "Peter ends up with Strange's sling ring. That's the ring sorcerers use to open portals."
+},
+{
+"id": "ch6-011",
+"start": 30.24,
+"end": 32.68,
+"set": "void",
+"text": ""
+},
+{
+"id": "ch6-012",
+"start": 32.68,
+"end": 35.26,
+"set": "lolaHome (new)",
+"text": "Later, at the home of his grandmother, his lola, that's Tagalog for grandmother, Ned puts the ring on. Just to try."
+},
+{
+"id": "ch6-013",
+"start": 35.26,
+"end": 38.6,
+"set": "lolaHome",
+"text": ""
+},
+{
+"id": "ch6-014",
+"start": 38.6,
+"end": 40.68,
+"set": "lolaHome",
+"text": "And it works."
+},
+{
+"id": "ch6-015",
+"start": 40.68,
+"end": 43.42,
+"set": "lolaHome",
+"text": "Ned Leeds, guy in the chair, opens a portal. Then another."
+},
+{
+"id": "ch6-016",
+"start": 43.42,
+"end": 45.82,
+"set": "lolaHome",
+"text": ""
+},
+{
+"id": "ch6-017",
+"start": 45.82,
+"end": 48.98,
+"set": "lolaHome",
+"text": "He and MJ are trying to find Peter. Instead, by accident, they find two other Peters from two other universes."
+},
+{
+"id": "ch6-018",
+"start": 48.98,
+"end": 52.34,
+"set": "lolaHome",
+"text": ""
+},
+{
+"id": "ch6-019",
+"start": 52.34,
+"end": 55.04,
+"set": "sanctum",
+"text": "Think about that. Sorcerers train for years to do this. Ned did it in a living room. In socks."
+},
+{
+"id": "ch6-020",
+"start": 55.04,
+"end": 56.84,
+"set": "lolaHome",
+"text": ""
+},
+{
+"id": "ch6-020b",
+"start": 56.84,
+"end": 58.62,
+"set": "lolaHome",
+"text": ""
+},
+{
+"id": "ch6-021",
+"start": 58.62,
+"end": 60.4,
+"set": "void",
+"text": "And fans noticed something. In the comics, Ned Leeds has a long, strange history. In the eighties, he was revealed as the villain Hobgoblin, and later that got retconned. And one storyline even makes him the apprentice of a sorcerer."
+},
+{
+"id": "ch6-022",
+"start": 60.4,
+"end": 63.04,
+"set": "void",
+"text": ""
+},
+{
+"id": "ch6-023",
+"start": 63.04,
+"end": 65.24,
+"set": "void",
+"text": ""
+},
+{
+"id": "ch6-024",
+"start": 65.24,
+"end": 67.56,
+"set": "void",
+"text": ""
+},
+{
+"id": "ch6-025",
+"start": 67.56,
+"end": 69.82,
+"set": "void",
+"text": ""
+},
+{
+"id": "ch6-026",
+"start": 69.82,
+"end": 72.14,
+"set": "void",
+"text": ""
+},
+{
+"id": "ch6-027",
+"start": 72.14,
+"end": 75.4,
+"set": "nedRoom",
+"text": "So when MCU Ned started opening portals, a lot of people thought: oh. This is going somewhere."
+},
+{
+"id": "ch6-028",
+"start": 75.4,
+"end": 78.667,
+"set": "nedRoom",
+"text": ""
+}
+]
+}

@@ -1,0 +1,356 @@
+{
+"section": "ch7",
+"total": 88.3333,
+"fps": 24,
+"paras": [
+{
+"i": 0,
+"start": 0.0,
+"text": "Chapter seven. Everyone forgets."
+},
+{
+"i": 1,
+"start": 2.82,
+"text": "Things fall apart fast. Aunt May dies."
+},
+{
+"i": 2,
+"start": 6.18,
+"text": "The final battle is at the Statue of Liberty, under scaffolding, with three Spider-Men."
+},
+{
+"i": 3,
+"start": 11.56,
+"text": "Ned and MJ are right there in the middle of it. And Ned, fumbling with the sling ring, accidentally frees Doctor Strange from the Mirror Dimension."
+},
+{
+"i": 4,
+"start": 19.94,
+"text": "Guy in the chair. Accidental rescuer of wizards. The resume is getting weird."
+},
+{
+"i": 5,
+"start": 25.34,
+"text": "The cracks in the multiverse are getting worse. There's only one way out."
+},
+{
+"i": 6,
+"start": 29.88,
+"text": "Strange casts a new spell. This time there are no exceptions. Everyone forgets Peter Parker."
+},
+{
+"i": 7,
+"start": 37.16,
+"text": "MJ. Ned. The whole world."
+},
+{
+"i": 8,
+"start": 39.68,
+"text": "Before it happens, Peter promises MJ and Ned he'll find them and explain everything."
+},
+{
+"i": 9,
+"start": 44.96,
+"text": "Two weeks later, he goes to see them. MJ works at a little shop. She has a bandage on her forehead from the battle. Ned is there too."
+},
+{
+"i": 10,
+"start": 52.6,
+"text": "Peter has a whole speech ready."
+},
+{
+"i": 11,
+"start": 54.68,
+"text": "They look at him like a stranger. Polite. Friendly. Blank."
+},
+{
+"i": 12,
+"start": 58.36,
+"text": "They're talking about MIT. After everything, they're going after all."
+},
+{
+"i": 13,
+"start": 63.8,
+"text": "[pause] And Peter decides not to tell them."
+},
+{
+"i": 14,
+"start": 66.08,
+"text": "He gets a small apartment, makes a homemade suit, and swings off alone."
+},
+{
+"i": 15,
+"start": 70.56,
+"text": "No Stark tech. No Karen. No guy in the chair. Just a sewing machine and a lot of thread."
+},
+{
+"i": 16,
+"start": 76.6,
+"text": "It's one of the saddest endings in the whole MCU. And for Ned, it might be worse than sad."
+},
+{
+"i": 17,
+"start": 82.28,
+"text": "He had a best friend for years, and he doesn't even know there's a gap."
+},
+{
+"i": 18,
+"start": 86.68,
+"text": "Or does he?"
+}
+],
+"shots": [
+{
+"id": "ch7-001",
+"start": 0.0,
+"end": 1.72,
+"set": "void",
+"text": "Chapter seven. Everyone forgets."
+},
+{
+"id": "ch7-001b",
+"start": 1.72,
+"end": 3.68,
+"set": "void",
+"text": ""
+},
+{
+"id": "ch7-002",
+"start": 3.68,
+"end": 6.96,
+"set": "peterRoom",
+"text": "Things fall apart fast. Aunt May dies."
+},
+{
+"id": "ch7-003",
+"start": 6.96,
+"end": 9.58,
+"set": "statue (new)",
+"text": "The final battle is at the Statue of Liberty, under scaffolding, with three Spider-Men."
+},
+{
+"id": "ch7-004",
+"start": 9.58,
+"end": 12.26,
+"set": "statue",
+"text": ""
+},
+{
+"id": "ch7-005",
+"start": 12.26,
+"end": 15.26,
+"set": "statue",
+"text": "Ned and MJ are right there in the middle of it. And Ned, fumbling with the sling ring, accidentally frees Doctor Strange from the Mirror Dimension."
+},
+{
+"id": "ch7-006",
+"start": 15.26,
+"end": 17.9,
+"set": "statue",
+"text": ""
+},
+{
+"id": "ch7-007",
+"start": 17.9,
+"end": 20.843,
+"set": "statue",
+"text": ""
+},
+{
+"id": "ch7-008",
+"start": 20.843,
+"end": 23.58,
+"set": "void",
+"text": "Guy in the chair. Accidental rescuer of wizards. The resume is getting weird."
+},
+{
+"id": "ch7-009",
+"start": 23.58,
+"end": 26.08,
+"set": "void",
+"text": ""
+},
+{
+"id": "ch7-010",
+"start": 26.08,
+"end": 28.42,
+"set": "statue",
+"text": "The cracks in the multiverse are getting worse. There's only one way out."
+},
+{
+"id": "ch7-011",
+"start": 28.42,
+"end": 30.96,
+"set": "statue",
+"text": ""
+},
+{
+"id": "ch7-012",
+"start": 30.96,
+"end": 33.02,
+"set": "spell",
+"text": "Strange casts a new spell. This time there are no exceptions. Everyone forgets Peter Parker."
+},
+{
+"id": "ch7-012b",
+"start": 33.02,
+"end": 35.12,
+"set": "spell",
+"text": ""
+},
+{
+"id": "ch7-013",
+"start": 35.12,
+"end": 38.42,
+"set": "void",
+"text": ""
+},
+{
+"id": "ch7-014",
+"start": 38.42,
+"end": 40.92,
+"set": "statue",
+"text": "MJ. Ned. The whole world."
+},
+{
+"id": "ch7-015",
+"start": 40.92,
+"end": 43.56,
+"set": "statue",
+"text": "Before it happens, Peter promises MJ and Ned he'll find them and explain everything."
+},
+{
+"id": "ch7-016",
+"start": 43.56,
+"end": 45.9,
+"set": "statue",
+"text": ""
+},
+{
+"id": "ch7-017",
+"start": 45.9,
+"end": 48.14,
+"set": "coffeeShop (new)",
+"text": "Two weeks later, he goes to see them. MJ works at a little shop. She has a bandage on her forehead from the battle. Ned is there too."
+},
+{
+"id": "ch7-018",
+"start": 48.14,
+"end": 50.62,
+"set": "coffeeShop",
+"text": ""
+},
+{
+"id": "ch7-019",
+"start": 50.62,
+"end": 53.1,
+"set": "coffeeShop",
+"text": ""
+},
+{
+"id": "ch7-020",
+"start": 53.1,
+"end": 55.18,
+"set": "coffeeShop",
+"text": "Peter has a whole speech ready."
+},
+{
+"id": "ch7-021",
+"start": 55.18,
+"end": 58.42,
+"set": "coffeeShop",
+"text": "They look at him like a stranger. Polite. Friendly. Blank."
+},
+{
+"id": "ch7-022",
+"start": 58.42,
+"end": 60.84,
+"set": "coffeeShop",
+"text": "They're talking about MIT. After everything, they're going after all."
+},
+{
+"id": "ch7-022b",
+"start": 60.84,
+"end": 62.88,
+"set": "coffeeShop",
+"text": ""
+},
+{
+"id": "ch7-023",
+"start": 62.88,
+"end": 65.72,
+"set": "coffeeShop",
+"text": "[pause] And Peter decides not to tell them."
+},
+{
+"id": "ch7-024",
+"start": 65.72,
+"end": 67.8,
+"set": "apartment",
+"text": "He gets a small apartment, makes a homemade suit, and swings off alone."
+},
+{
+"id": "ch7-025",
+"start": 67.8,
+"end": 69.8,
+"set": "canyon",
+"text": ""
+},
+{
+"id": "ch7-026",
+"start": 69.8,
+"end": 72.72,
+"set": "apartment",
+"text": "No Stark tech. No Karen. No guy in the chair. Just a sewing machine and a lot of thread."
+},
+{
+"id": "ch7-027",
+"start": 72.72,
+"end": 75.58,
+"set": "nedRoom",
+"text": ""
+},
+{
+"id": "ch7-028",
+"start": 75.58,
+"end": 77.28,
+"set": "coffeeShop",
+"text": "It's one of the saddest endings in the whole MCU. And for Ned, it might be worse than sad."
+},
+{
+"id": "ch7-029",
+"start": 77.28,
+"end": 79.408,
+"set": "coffeeShop",
+"text": ""
+},
+{
+"id": "ch7-030",
+"start": 79.408,
+"end": 81.22,
+"set": "coffeeShop",
+"text": ""
+},
+{
+"id": "ch7-031",
+"start": 81.22,
+"end": 83.44,
+"set": "nedRoom",
+"text": "He had a best friend for years, and he doesn't even know there's a gap."
+},
+{
+"id": "ch7-032",
+"start": 83.44,
+"end": 85.78,
+"set": "nedRoom",
+"text": ""
+},
+{
+"id": "ch7-033",
+"start": 85.78,
+"end": 88.333,
+"set": "nedRoom",
+"text": "Or does he?"
+}
+]
+}

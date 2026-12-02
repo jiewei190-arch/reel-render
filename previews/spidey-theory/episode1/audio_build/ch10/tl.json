@@ -1,0 +1,313 @@
+{
+"section": "ch10",
+"total": 75.9583,
+"fps": 24,
+"paras": [
+{
+"i": 0,
+"start": 0.0,
+"text": "Chapter ten. The guy in the chair."
+},
+{
+"i": 1,
+"start": 2.2,
+"text": "Look at Ned's life after the spell. No memory of Peter. No reason to care about Spider-Man."
+},
+{
+"i": 2,
+"start": 8.52,
+"text": "And what does he do? He sits at a desk, builds a tool to keep track of Spider-Man, and keeps watch."
+},
+{
+"i": 3,
+"start": 14.56,
+"text": "Nobody told him to. There's no suit to hack. No secret to keep. He just does it."
+},
+{
+"i": 4,
+"start": 19.94,
+"text": "He's the guy in the chair. With nobody in the suit to talk to."
+},
+{
+"i": 5,
+"start": 24.02,
+"text": "[pause] The spell erased the friendship. It couldn't erase the job."
+},
+{
+"i": 6,
+"start": 28.3,
+"text": "Because the job was never really about Peter's secret."
+},
+{
+"i": 7,
+"start": 31.5,
+"text": "Ned was the guy in the chair because that's who Ned is. The guy who shows up. The guy who helps."
+},
+{
+"i": 8,
+"start": 37.72,
+"text": "Even when he doesn't know who he's helping."
+},
+{
+"i": 9,
+"start": 40.0,
+"text": "Think back to chapter one. Before the suit, before the secret, Ned was already Peter's friend. Nobody asked him. Nobody paid him. That was true then. It's still true now."
+},
+{
+"i": 10,
+"start": 50.94,
+"text": "So. Did the best friend in the MCU really forget everything?"
+},
+{
+"i": 11,
+"start": 55.22,
+"text": "Yes. He forgot the name. The face. The space station. Europe. The portals."
+},
+{
+"i": 12,
+"start": 60.68,
+"text": "But he didn't forget how to be Peter's best friend. That part was never stored in his memory."
+},
+{
+"i": 13,
+"start": 66.3,
+"text": "Oh. One more thing."
+},
+{
+"i": 14,
+"start": 67.8,
+"text": "Ned already knows how to use a sling ring. Even if he doesn't remember learning."
+},
+{
+"i": 15,
+"start": 71.96,
+"text": "And if he ever picks one up again\u2026 [pause] that's another video."
+}
+],
+"shots": [
+{
+"id": "ch10-001",
+"start": 0.0,
+"end": 2.26,
+"set": "void",
+"text": "Chapter ten. The guy in the chair."
+},
+{
+"id": "ch10-002",
+"start": 2.26,
+"end": 5.16,
+"set": "nedRoom",
+"text": "Look at Ned's life after the spell. No memory of Peter. No reason to care about Spider-Man."
+},
+{
+"id": "ch10-003",
+"start": 5.16,
+"end": 8.0,
+"set": "coffeeShop",
+"text": ""
+},
+{
+"id": "ch10-004",
+"start": 8.0,
+"end": 10.36,
+"set": "nedRoom",
+"text": "And what does he do? He sits at a desk, builds a tool to keep track of Spider-Man, and keeps watch."
+},
+{
+"id": "ch10-005",
+"start": 10.36,
+"end": 12.38,
+"set": "nedRoom",
+"text": ""
+},
+{
+"id": "ch10-006",
+"start": 12.38,
+"end": 14.62,
+"set": "nedRoom",
+"text": ""
+},
+{
+"id": "ch10-007",
+"start": 14.62,
+"end": 16.86,
+"set": "nedRoom",
+"text": "Nobody told him to. There's no suit to hack. No secret to keep. He just does it."
+},
+{
+"id": "ch10-008",
+"start": 16.86,
+"end": 19.48,
+"set": "nedRoom",
+"text": ""
+},
+{
+"id": "ch10-009",
+"start": 19.48,
+"end": 21.88,
+"set": "nedRoom",
+"text": "He's the guy in the chair. With nobody in the suit to talk to."
+},
+{
+"id": "ch10-010",
+"start": 21.88,
+"end": 24.08,
+"set": "rooftop",
+"text": ""
+},
+{
+"id": "ch10-011",
+"start": 24.08,
+"end": 25.944,
+"set": "nedRoom",
+"text": "[pause] The spell erased the friendship. It couldn't erase the job."
+},
+{
+"id": "ch10-012",
+"start": 25.944,
+"end": 28.36,
+"set": "void",
+"text": ""
+},
+{
+"id": "ch10-013",
+"start": 28.36,
+"end": 31.56,
+"set": "peterRoom",
+"text": "Because the job was never really about Peter's secret."
+},
+{
+"id": "ch10-014",
+"start": 31.56,
+"end": 33.2,
+"set": "monumentElevator",
+"text": "Ned was the guy in the chair because that's who Ned is. The guy who shows up. The guy who helps."
+},
+{
+"id": "ch10-015",
+"start": 33.2,
+"end": 35.48,
+"set": "computerLab",
+"text": ""
+},
+{
+"id": "ch10-016",
+"start": 35.48,
+"end": 37.78,
+"set": "lolaHome",
+"text": ""
+},
+{
+"id": "ch10-017",
+"start": 37.78,
+"end": 40.06,
+"set": "rooftop",
+"text": "Even when he doesn't know who he's helping."
+},
+{
+"id": "ch10-018",
+"start": 40.06,
+"end": 42.62,
+"set": "peterRoom",
+"text": "Think back to chapter one. Before the suit, before the secret, Ned was already Peter's friend. Nobody asked him. Nobody paid him. That was true then. It's still true now."
+},
+{
+"id": "ch10-019",
+"start": 42.62,
+"end": 45.42,
+"set": "peterRoom",
+"text": ""
+},
+{
+"id": "ch10-020",
+"start": 45.42,
+"end": 47.76,
+"set": "void",
+"text": ""
+},
+{
+"id": "ch10-021",
+"start": 47.76,
+"end": 50.631,
+"set": "void",
+"text": ""
+},
+{
+"id": "ch10-022",
+"start": 50.631,
+"end": 53.76,
+"set": "nedRoom",
+"text": "So. Did the best friend in the MCU really forget everything?"
+},
+{
+"id": "ch10-023",
+"start": 53.76,
+"end": 55.28,
+"set": "void",
+"text": "Yes. He forgot the name. The face. The space station. Europe. The portals."
+},
+{
+"id": "ch10-023b",
+"start": 55.28,
+"end": 57.34,
+"set": "void",
+"text": ""
+},
+{
+"id": "ch10-024",
+"start": 57.34,
+"end": 59.9,
+"set": "lolaHome",
+"text": ""
+},
+{
+"id": "ch10-025",
+"start": 59.9,
+"end": 62.88,
+"set": "nedRoom",
+"text": "But he didn't forget how to be Peter's best friend. That part was never stored in his memory."
+},
+{
+"id": "ch10-026",
+"start": 62.88,
+"end": 65.66,
+"set": "hallway",
+"text": ""
+},
+{
+"id": "ch10-027",
+"start": 65.66,
+"end": 67.86,
+"set": "void",
+"text": "Oh. One more thing."
+},
+{
+"id": "ch10-028",
+"start": 67.86,
+"end": 69.58,
+"set": "nedRoom",
+"text": "Ned already knows how to use a sling ring. Even if he doesn't remember learning."
+},
+{
+"id": "ch10-029",
+"start": 69.58,
+"end": 72.02,
+"set": "nedRoom",
+"text": ""
+},
+{
+"id": "ch10-030",
+"start": 72.02,
+"end": 74.24,
+"set": "nedRoom",
+"text": "And if he ever picks one up again\u2026 [pause] that's another video."
+},
+{
+"id": "ch10-031",
+"start": 74.24,
+"end": 75.958,
+"set": "void",
+"text": ""
+}
+]
+}

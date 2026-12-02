@@ -1,0 +1,287 @@
+{
+"section": "ch5",
+"total": 70.5417,
+"fps": 24,
+"paras": [
+{
+"i": 0,
+"start": 0.0,
+"text": "Chapter five. The whole world finds out."
+},
+{
+"i": 1,
+"start": 3.06,
+"text": "In the mid-credits scene of Far From Home, a doctored video goes public."
+},
+{
+"i": 2,
+"start": 7.84,
+"text": "It frames Spider-Man for Mysterio's death. And it reveals his name. Peter Parker."
+},
+{
+"i": 3,
+"start": 13.7,
+"text": "In one second, Peter's secret is everyone's secret."
+},
+{
+"i": 4,
+"start": 17.22,
+"text": "And everyone close to him is suddenly part of the story."
+},
+{
+"i": 5,
+"start": 20.2,
+"text": "For a guy who once dropped a Death Star because of a surprise, this is a lot."
+},
+{
+"i": 6,
+"start": 24.8,
+"text": "Spider-Man: No Way Home picks up right there. Peter, MJ, Ned and Aunt May get questioned by the authorities."
+},
+{
+"i": 7,
+"start": 31.76,
+"text": "The legal case falls apart. The damage doesn't."
+},
+{
+"i": 8,
+"start": 35.4,
+"text": "Then the college letters arrive. Peter, MJ and Ned all applied to MIT."
+},
+{
+"i": 9,
+"start": 40.86,
+"text": "All three are rejected. Because of the controversy."
+},
+{
+"i": 10,
+"start": 44.5,
+"text": "Imagine the college essay. Hobbies: LEGO. Weaknesses: my best friend is internationally famous."
+},
+{
+"i": 11,
+"start": 51.16,
+"text": "Read that again. Ned didn't wear the suit. Ned didn't fight Mysterio."
+},
+{
+"i": 12,
+"start": 55.44,
+"text": "Ned's only crime was being Peter's friend. And it cost him the school he wanted."
+},
+{
+"i": 13,
+"start": 61.28,
+"text": "Peter can't live with that. So he goes to the one person who might fix it with magic."
+},
+{
+"i": 14,
+"start": 67.0,
+"text": "And Ned's life goes from weird to cosmic."
+}
+],
+"shots": [
+{
+"id": "ch5-001",
+"start": 0.0,
+"end": 3.12,
+"set": "void",
+"text": "Chapter five. The whole world finds out."
+},
+{
+"id": "ch5-002",
+"start": 3.12,
+"end": 5.64,
+"set": "newsSet",
+"text": "In the mid-credits scene of Far From Home, a doctored video goes public."
+},
+{
+"id": "ch5-003",
+"start": 5.64,
+"end": 7.9,
+"set": "newsSet",
+"text": ""
+},
+{
+"id": "ch5-004",
+"start": 7.9,
+"end": 10.96,
+"set": "newsSet",
+"text": "It frames Spider-Man for Mysterio's death. And it reveals his name. Peter Parker."
+},
+{
+"id": "ch5-005",
+"start": 10.96,
+"end": 13.84,
+"set": "newsSet",
+"text": ""
+},
+{
+"id": "ch5-006",
+"start": 13.84,
+"end": 15.48,
+"set": "hallway",
+"text": "In one second, Peter's secret is everyone's secret."
+},
+{
+"id": "ch5-006b",
+"start": 15.48,
+"end": 17.28,
+"set": "hallway",
+"text": ""
+},
+{
+"id": "ch5-007",
+"start": 17.28,
+"end": 19.58,
+"set": "hallway",
+"text": "And everyone close to him is suddenly part of the story."
+},
+{
+"id": "ch5-008",
+"start": 19.58,
+"end": 22.06,
+"set": "hallway",
+"text": "For a guy who once dropped a Death Star because of a surprise, this is a lot."
+},
+{
+"id": "ch5-009",
+"start": 22.06,
+"end": 24.317,
+"set": "hallway",
+"text": ""
+},
+{
+"id": "ch5-010",
+"start": 24.317,
+"end": 26.3,
+"set": "void",
+"text": "Spider-Man: No Way Home picks up right there. Peter, MJ, Ned and Aunt May get questioned by the authorities."
+},
+{
+"id": "ch5-011",
+"start": 26.3,
+"end": 29.34,
+"set": "interrogation (new)",
+"text": ""
+},
+{
+"id": "ch5-012",
+"start": 29.34,
+"end": 32.56,
+"set": "interrogation",
+"text": "The legal case falls apart. The damage doesn't."
+},
+{
+"id": "ch5-013",
+"start": 32.56,
+"end": 35.46,
+"set": "hallway",
+"text": ""
+},
+{
+"id": "ch5-014",
+"start": 35.46,
+"end": 38.06,
+"set": "kitchen (new)",
+"text": "Then the college letters arrive. Peter, MJ and Ned all applied to MIT."
+},
+{
+"id": "ch5-015",
+"start": 38.06,
+"end": 40.92,
+"set": "kitchen",
+"text": ""
+},
+{
+"id": "ch5-016",
+"start": 40.92,
+"end": 43.1,
+"set": "kitchen",
+"text": "All three are rejected. Because of the controversy."
+},
+{
+"id": "ch5-016b",
+"start": 43.1,
+"end": 44.56,
+"set": "kitchen",
+"text": ""
+},
+{
+"id": "ch5-017",
+"start": 44.56,
+"end": 47.66,
+"set": "void",
+"text": "Imagine the college essay. Hobbies: LEGO. Weaknesses: my best friend is internationally famous."
+},
+{
+"id": "ch5-018",
+"start": 47.66,
+"end": 49.52,
+"set": "void",
+"text": ""
+},
+{
+"id": "ch5-018b",
+"start": 49.52,
+"end": 51.22,
+"set": "void",
+"text": ""
+},
+{
+"id": "ch5-019",
+"start": 51.22,
+"end": 53.28,
+"set": "void",
+"text": "Read that again. Ned didn't wear the suit. Ned didn't fight Mysterio."
+},
+{
+"id": "ch5-020",
+"start": 53.28,
+"end": 55.5,
+"set": "void",
+"text": ""
+},
+{
+"id": "ch5-021",
+"start": 55.5,
+"end": 58.3,
+"set": "void",
+"text": "Ned's only crime was being Peter's friend. And it cost him the school he wanted."
+},
+{
+"id": "ch5-022",
+"start": 58.3,
+"end": 61.48,
+"set": "kitchen",
+"text": ""
+},
+{
+"id": "ch5-023",
+"start": 61.48,
+"end": 64.24,
+"set": "peterRoom",
+"text": "Peter can't live with that. So he goes to the one person who might fix it with magic."
+},
+{
+"id": "ch5-024",
+"start": 64.24,
+"end": 67.06,
+"set": "sanctum (new)",
+"text": ""
+},
+{
+"id": "ch5-025",
+"start": 67.06,
+"end": 68.68,
+"set": "void",
+"text": "And Ned's life goes from weird to cosmic."
+},
+{
+"id": "ch5-025b",
+"start": 68.68,
+"end": 70.542,
+"set": "void",
+"text": ""
+}
+]
+}

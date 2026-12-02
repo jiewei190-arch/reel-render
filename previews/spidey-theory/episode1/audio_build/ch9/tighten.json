@@ -1,0 +1,212 @@
+[
+ {
+  "at": 0.76,
+  "was": 0.58,
+  "now": 0.36,
+  "beat": false
+ },
+ {
+  "at": 1.87,
+  "was": 0.65,
+  "now": 0.36,
+  "beat": false
+ },
+ {
+  "at": 7.09,
+  "was": 0.5,
+  "now": 0.36,
+  "beat": false
+ },
+ {
+  "at": 9.88,
+  "was": 0.5,
+  "now": 0.36,
+  "beat": false
+ },
+ {
+  "at": 13.06,
+  "was": 0.58,
+  "now": 0.36,
+  "beat": false
+ },
+ {
+  "at": 15.0,
+  "was": 0.57,
+  "now": 0.36,
+  "beat": false
+ },
+ {
+  "at": 17.66,
+  "was": 0.62,
+  "now": 0.36,
+  "beat": false
+ },
+ {
+  "at": 21.29,
+  "was": 0.63,
+  "now": 0.36,
+  "beat": false
+ },
+ {
+  "at": 22.43,
+  "was": 0.48,
+  "now": 0.36,
+  "beat": false
+ },
+ {
+  "at": 23.31,
+  "was": 0.52,
+  "now": 0.36,
+  "beat": false
+ },
+ {
+  "at": 24.75,
+  "was": 0.58,
+  "now": 0.36,
+  "beat": false
+ },
+ {
+  "at": 32.62,
+  "was": 0.61,
+  "now": 0.36,
+  "beat": false
+ },
+ {
+  "at": 34.9,
+  "was": 0.48,
+  "now": 0.36,
+  "beat": false
+ },
+ {
+  "at": 37.47,
+  "was": 0.62,
+  "now": 0.36,
+  "beat": false
+ },
+ {
+  "at": 41.59,
+  "was": 0.53,
+  "now": 0.36,
+  "beat": false
+ },
+ {
+  "at": 44.53,
+  "was": 0.57,
+  "now": 0.36,
+  "beat": false
+ },
+ {
+  "at": 46.51,
+  "was": 0.46,
+  "now": 0.36,
+  "beat": false
+ },
+ {
+  "at": 47.62,
+  "was": 0.57,
+  "now": 0.36,
+  "beat": false
+ },
+ {
+  "at": 53.14,
+  "was": 0.6,
+  "now": 0.36,
+  "beat": false
+ },
+ {
+  "at": 58.78,
+  "was": 0.61,
+  "now": 0.36,
+  "beat": false
+ },
+ {
+  "at": 60.86,
+  "was": 0.48,
+  "now": 0.36,
+  "beat": false
+ },
+ {
+  "at": 62.24,
+  "was": 0.65,
+  "now": 0.36,
+  "beat": false
+ },
+ {
+  "at": 66.05,
+  "was": 0.69,
+  "now": 0.36,
+  "beat": false
+ },
+ {
+  "at": 67.95,
+  "was": 0.48,
+  "now": 0.36,
+  "beat": false
+ },
+ {
+  "at": 76.18,
+  "was": 0.59,
+  "now": 0.36,
+  "beat": false
+ },
+ {
+  "at": 79.31,
+  "was": 0.59,
+  "now": 0.36,
+  "beat": false
+ },
+ {
+  "at": 81.5,
+  "was": 0.46,
+  "now": 0.36,
+  "beat": false
+ },
+ {
+  "at": 84.52,
+  "was": 0.51,
+  "now": 0.36,
+  "beat": false
+ },
+ {
+  "at": 88.23,
+  "was": 0.57,
+  "now": 0.36,
+  "beat": false
+ },
+ {
+  "at": 91.4,
+  "was": 0.54,
+  "now": 0.36,
+  "beat": false
+ },
+ {
+  "at": 96.65,
+  "was": 0.45,
+  "now": 0.36,
+  "beat": false
+ },
+ {
+  "at": 101.05,
+  "was": 0.54,
+  "now": 0.36,
+  "beat": false
+ },
+ {
+  "at": 103.16,
+  "was": 1.35,
+  "now": 0.65,
+  "beat": true
+ },
+ {
+  "at": 105.86,
+  "was": 0.52,
+  "now": 0.36,
+  "beat": false
+ },
+ {
+  "at": 109.39,
+  "was": 0.78,
+  "now": 0.36,
+  "beat": false
+ }
+]

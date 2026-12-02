@@ -1,0 +1,265 @@
+{
+"section": "ch1",
+"total": 69.2083,
+"fps": 24,
+"paras": [
+{
+"i": 0,
+"start": 0.0,
+"text": "Chapter one. Meet Ned."
+},
+{
+"i": 1,
+"start": 2.36,
+"text": "Ned Leeds goes to Midtown School of Science and Technology in Queens."
+},
+{
+"i": 2,
+"start": 6.52,
+"text": "He's smart. He's loud. And he is extremely, extremely into LEGO."
+},
+{
+"i": 3,
+"start": 12.2,
+"text": "His best friend is Peter Parker. They eat lunch together, study together, and build things together."
+},
+{
+"i": 4,
+"start": 17.8,
+"text": "For a while, that's the whole friendship. Two nerds and a floor covered in bricks."
+},
+{
+"i": 5,
+"start": 22.72,
+"text": "In the MCU, Ned is played by Jacob Batalon, and he plays him like a golden retriever who got into a very good school."
+},
+{
+"i": 6,
+"start": 29.96,
+"text": "He laughs at his own jokes before he finishes them. He has strong opinions about minifigures. He's the friend who texts you twelve times, and every single one is a link."
+},
+{
+"i": 7,
+"start": 39.96,
+"text": "Ned's big project is the LEGO Death Star. Thousands of pieces. The kind of set you plan your whole weekend around."
+},
+{
+"i": 8,
+"start": 47.0,
+"text": "Here's what matters. Before Spider-Man, before Stark, before the multiverse, Ned is just Peter's friend."
+},
+{
+"i": 9,
+"start": 54.46,
+"text": "Nobody asked him to be. Nobody paid him. Remember that. It matters at the very end."
+},
+{
+"i": 10,
+"start": 59.72,
+"text": "And it's about to get a lot more complicated. Because one night, Ned is waiting in Peter's room with that set."
+},
+{
+"i": 11,
+"start": 66.32,
+"text": "And Peter comes home through the ceiling."
+}
+],
+"shots": [
+{
+"id": "ch1-001",
+"start": 0.0,
+"end": 3.18,
+"set": "void",
+"text": "Chapter one. Meet Ned."
+},
+{
+"id": "ch1-002",
+"start": 3.18,
+"end": 5.22,
+"set": "schoolExt (new)",
+"text": "Ned Leeds goes to Midtown School of Science and Technology in Queens."
+},
+{
+"id": "ch1-003",
+"start": 5.22,
+"end": 7.7,
+"set": "hallway",
+"text": ""
+},
+{
+"id": "ch1-004",
+"start": 7.7,
+"end": 9.61,
+"set": "classroom (new)",
+"text": "He's smart. He's loud. And he is extremely, extremely into LEGO."
+},
+{
+"id": "ch1-004b",
+"start": 9.61,
+"end": 11.52,
+"set": "classroom (new)",
+"text": ""
+},
+{
+"id": "ch1-005",
+"start": 11.52,
+"end": 14.2,
+"set": "nedRoom",
+"text": ""
+},
+{
+"id": "ch1-006",
+"start": 14.2,
+"end": 16.44,
+"set": "cafeteria (new)",
+"text": "His best friend is Peter Parker. They eat lunch together, study together, and build things together."
+},
+{
+"id": "ch1-007",
+"start": 16.44,
+"end": 18.12,
+"set": "classroom",
+"text": ""
+},
+{
+"id": "ch1-008",
+"start": 18.12,
+"end": 20.34,
+"set": "peterRoom",
+"text": ""
+},
+{
+"id": "ch1-009",
+"start": 20.34,
+"end": 22.78,
+"set": "peterRoom",
+"text": "For a while, that's the whole friendship. Two nerds and a floor covered in bricks."
+},
+{
+"id": "ch1-010",
+"start": 22.78,
+"end": 25.2,
+"set": "peterRoom",
+"text": ""
+},
+{
+"id": "ch1-011",
+"start": 25.2,
+"end": 27.32,
+"set": "void",
+"text": "In the MCU, Ned is played by Jacob Batalon, and he plays him like a golden retriever who got into a very good school."
+},
+{
+"id": "ch1-012",
+"start": 27.32,
+"end": 30.02,
+"set": "hallway",
+"text": ""
+},
+{
+"id": "ch1-013",
+"start": 30.02,
+"end": 32.64,
+"set": "classroom",
+"text": ""
+},
+{
+"id": "ch1-014",
+"start": 32.64,
+"end": 35.36,
+"set": "cafeteria",
+"text": "He laughs at his own jokes before he finishes them. He has strong opinions about minifigures. He's the friend who texts you twelve times, and every single one is a link."
+},
+{
+"id": "ch1-015",
+"start": 35.36,
+"end": 38.06,
+"set": "nedRoom",
+"text": ""
+},
+{
+"id": "ch1-016",
+"start": 38.06,
+"end": 40.82,
+"set": "peterRoom",
+"text": ""
+},
+{
+"id": "ch1-017",
+"start": 40.82,
+"end": 43.46,
+"set": "nedRoom",
+"text": "Ned's big project is the LEGO Death Star. Thousands of pieces. The kind of set you plan your whole weekend around."
+},
+{
+"id": "ch1-018",
+"start": 43.46,
+"end": 45.86,
+"set": "nedRoom",
+"text": ""
+},
+{
+"id": "ch1-019",
+"start": 45.86,
+"end": 48.46,
+"set": "nedRoom",
+"text": ""
+},
+{
+"id": "ch1-020",
+"start": 48.46,
+"end": 50.72,
+"set": "cafeteria",
+"text": "Here's what matters. Before Spider-Man, before Stark, before the multiverse, Ned is just Peter's friend."
+},
+{
+"id": "ch1-020b",
+"start": 50.72,
+"end": 52.5,
+"set": "cafeteria",
+"text": ""
+},
+{
+"id": "ch1-021",
+"start": 52.5,
+"end": 55.34,
+"set": "hallway",
+"text": ""
+},
+{
+"id": "ch1-022",
+"start": 55.34,
+"end": 58.14,
+"set": "peterRoom",
+"text": "Nobody asked him to be. Nobody paid him. Remember that. It matters at the very end."
+},
+{
+"id": "ch1-023",
+"start": 58.14,
+"end": 60.8,
+"set": "void",
+"text": ""
+},
+{
+"id": "ch1-024",
+"start": 60.8,
+"end": 63.7,
+"set": "peterRoom",
+"text": "And it's about to get a lot more complicated. Because one night, Ned is waiting in Peter's room with that set."
+},
+{
+"id": "ch1-025",
+"start": 63.7,
+"end": 66.38,
+"set": "peterRoom",
+"text": ""
+},
+{
+"id": "ch1-026",
+"start": 66.38,
+"end": 69.208,
+"set": "peterRoom",
+"text": "And Peter comes home through the ceiling."
+}
+]
+}

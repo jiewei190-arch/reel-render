@@ -1,0 +1,164 @@
+{
+"section": "coldopen",
+"total": 41.0,
+"fps": 24,
+"paras": [
+{
+"i": 0,
+"start": 0.0,
+"text": "Peter Parker is alone."
+},
+{
+"i": 1,
+"start": 1.74,
+"text": "New apartment. Homemade suit. A city that cheers for Spider-Man, and has never heard of Peter Parker."
+},
+{
+"i": 2,
+"start": 8.78,
+"text": "Across town, Ned Leeds is at his desk. Headset on. Snacks within reach."
+},
+{
+"i": 3,
+"start": 13.98,
+"text": "He's the guy in the chair. There's just nobody on the other end."
+},
+{
+"i": 4,
+"start": 17.94,
+"text": "[pause] Ned was the first friend to learn Peter's secret. He hacked the suit. He opened portals."
+},
+{
+"i": 5,
+"start": 23.58,
+"text": "Then a spell wiped Peter out of his life."
+},
+{
+"i": 6,
+"start": 26.8,
+"text": "So here's the question."
+},
+{
+"i": 7,
+"start": 28.2,
+"text": "Did the best friend in the MCU really forget everything?"
+},
+{
+"i": 8,
+"start": 32.06,
+"text": "To answer that, we have to go back. Way back."
+},
+{
+"i": 9,
+"start": 35.46,
+"text": "To a bedroom, a box of tiny bricks, and a guy crawling across a ceiling."
+}
+],
+"shots": [
+{
+"id": "coldopen-001",
+"start": 0.0,
+"end": 3.06,
+"set": "apartment (existing)",
+"text": "Peter Parker is alone."
+},
+{
+"id": "coldopen-002",
+"start": 3.06,
+"end": 5.3,
+"set": "apartment",
+"text": "New apartment. Homemade suit. A city that cheers for Spider-Man, and has never heard of Peter Parker."
+},
+{
+"id": "coldopen-003",
+"start": 5.3,
+"end": 8.02,
+"set": "canyon (city swing)",
+"text": ""
+},
+{
+"id": "coldopen-004",
+"start": 8.02,
+"end": 10.74,
+"set": "newsSet (new)",
+"text": ""
+},
+{
+"id": "coldopen-005",
+"start": 10.74,
+"end": 14.04,
+"set": "nedRoom (existing)",
+"text": "Across town, Ned Leeds is at his desk. Headset on. Snacks within reach."
+},
+{
+"id": "coldopen-006",
+"start": 14.04,
+"end": 16.7,
+"set": "nedRoom",
+"text": "He's the guy in the chair. There's just nobody on the other end."
+},
+{
+"id": "coldopen-007",
+"start": 16.7,
+"end": 18.9,
+"set": "nedRoom",
+"text": "[pause] Ned was the first friend to learn Peter's secret. He hacked the suit. He opened portals."
+},
+{
+"id": "coldopen-008",
+"start": 18.9,
+"end": 20.9,
+"set": "peterRoom (new)",
+"text": ""
+},
+{
+"id": "coldopen-009",
+"start": 20.9,
+"end": 22.7,
+"set": "lolaHome (new)",
+"text": ""
+},
+{
+"id": "coldopen-010",
+"start": 22.7,
+"end": 26.04,
+"set": "spell (existing)",
+"text": "Then a spell wiped Peter out of his life."
+},
+{
+"id": "coldopen-011",
+"start": 26.04,
+"end": 28.34,
+"set": "hallway (existing)",
+"text": "So here's the question."
+},
+{
+"id": "coldopen-012",
+"start": 28.34,
+"end": 31.713,
+"set": "nedRoom",
+"text": "Did the best friend in the MCU really forget everything?"
+},
+{
+"id": "coldopen-013",
+"start": 31.713,
+"end": 34.68,
+"set": "void (chapter card set)",
+"text": "To answer that, we have to go back. Way back."
+},
+{
+"id": "coldopen-014",
+"start": 34.68,
+"end": 37.92,
+"set": "peterRoom",
+"text": "To a bedroom, a box of tiny bricks, and a guy crawling across a ceiling."
+},
+{
+"id": "coldopen-015",
+"start": 37.92,
+"end": 41.0,
+"set": "peterRoom",
+"text": ""
+}
+]
+}

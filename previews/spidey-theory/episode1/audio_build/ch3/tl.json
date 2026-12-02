@@ -1,0 +1,428 @@
+{
+"section": "ch3",
+"total": 107.5833,
+"fps": 24,
+"paras": [
+{
+"i": 0,
+"start": 0.0,
+"text": "Chapter three. The guy in the chair."
+},
+{
+"i": 1,
+"start": 2.16,
+"text": "Every heist movie has one. The friend at the computer, headset on, telling the hero which door to go through."
+},
+{
+"i": 2,
+"start": 8.66,
+"text": "Ned wants to be that guy. He says it out loud. Guy in the chair."
+},
+{
+"i": 3,
+"start": 13.22,
+"text": "Peter's suit is a gift from Tony Stark. Stark's head of security, Happy Hogan, is supposed to keep an eye on the kid. Mostly he ignores his texts."
+},
+{
+"i": 4,
+"start": 21.78,
+"text": "The suit is packed with tech, and most of it is locked behind something called the Training Wheels Protocol. Stark even put a tracker in it."
+},
+{
+"i": 5,
+"start": 30.4,
+"text": "So on the class trip to Washington, D.C., Ned and Peter hack it. Tracker off. Training wheels off."
+},
+{
+"i": 6,
+"start": 37.18,
+"text": "Suddenly the suit has an AI voice. And she ends up with a name. Karen."
+},
+{
+"i": 7,
+"start": 42.22,
+"text": "It unlocks hundreds of web combinations. And one friend helped him get all of it."
+},
+{
+"i": 8,
+"start": 47.02,
+"text": "On that same trip, a piece of alien tech in Ned's backpack goes off at the Washington Monument. Ned and his classmates end up trapped in the elevator."
+},
+{
+"i": 9,
+"start": 55.42,
+"text": "And Spider-Man has to climb the outside of the monument to get him out."
+},
+{
+"i": 10,
+"start": 59.1,
+"text": "So now Ned has done both sides of the job. The guy in the chair, and the guy in the elevator."
+},
+{
+"i": 11,
+"start": 65.08,
+"text": "Then comes the homecoming dance. Peter leaves to stop the villain. Ned stays behind. Outside, Ned even grabs Peter's web-shooter and webs a bad guy by the school buses."
+},
+{
+"i": 12,
+"start": 75.84,
+"text": "He sneaks into the school's computer lab and plays guy in the chair for real."
+},
+{
+"i": 13,
+"start": 80.3,
+"text": "He gets caught by a teacher. He tells a very bad lie, one we will not repeat. And somehow, the lie works."
+},
+{
+"i": 14,
+"start": 88.0,
+"text": "By the end of Homecoming, Ned isn't just Peter's best friend. He's crew."
+},
+{
+"i": 15,
+"start": 92.96,
+"text": "He even has the title. Self-proclaimed, but still."
+},
+{
+"i": 16,
+"start": 96.06,
+"text": "He's the only person in Peter's life who gets both halves of him."
+},
+{
+"i": 17,
+"start": 99.96,
+"text": "Which makes what happens next so strange. Because for five years, Ned doesn't exist."
+}
+],
+"shots": [
+{
+"id": "ch3-001",
+"start": 0.0,
+"end": 2.22,
+"set": "void",
+"text": "Chapter three. The guy in the chair."
+},
+{
+"id": "ch3-002",
+"start": 2.22,
+"end": 4.34,
+"set": "heistBoard (new)",
+"text": "Every heist movie has one. The friend at the computer, headset on, telling the hero which door to go through."
+},
+{
+"id": "ch3-003",
+"start": 4.34,
+"end": 6.52,
+"set": "nedRoom",
+"text": ""
+},
+{
+"id": "ch3-004",
+"start": 6.52,
+"end": 8.72,
+"set": "nedRoom",
+"text": ""
+},
+{
+"id": "ch3-005",
+"start": 8.72,
+"end": 11.22,
+"set": "peterRoom",
+"text": "Ned wants to be that guy. He says it out loud. Guy in the chair."
+},
+{
+"id": "ch3-006",
+"start": 11.22,
+"end": 13.72,
+"set": "nedRoom",
+"text": ""
+},
+{
+"id": "ch3-007",
+"start": 13.72,
+"end": 15.805,
+"set": "peterRoom",
+"text": "Peter's suit is a gift from Tony Stark. Stark's head of security, Happy Hogan, is supposed to keep an eye on the kid. Mostly he ignores his texts."
+},
+{
+"id": "ch3-008",
+"start": 15.805,
+"end": 18.18,
+"set": "peterRoom",
+"text": ""
+},
+{
+"id": "ch3-009",
+"start": 18.18,
+"end": 20.38,
+"set": "peterRoom",
+"text": ""
+},
+{
+"id": "ch3-010",
+"start": 20.38,
+"end": 22.36,
+"set": "peterRoom",
+"text": ""
+},
+{
+"id": "ch3-011",
+"start": 22.36,
+"end": 25.5,
+"set": "peterRoom",
+"text": "The suit is packed with tech, and most of it is locked behind something called the Training Wheels Protocol. Stark even put a tracker in it."
+},
+{
+"id": "ch3-012",
+"start": 25.5,
+"end": 27.94,
+"set": "peterRoom",
+"text": ""
+},
+{
+"id": "ch3-013",
+"start": 27.94,
+"end": 31.22,
+"set": "peterRoom",
+"text": ""
+},
+{
+"id": "ch3-014",
+"start": 31.22,
+"end": 33.56,
+"set": "hotelRoom (new)",
+"text": "So on the class trip to Washington, D.C., Ned and Peter hack it. Tracker off. Training wheels off."
+},
+{
+"id": "ch3-015",
+"start": 33.56,
+"end": 35.64,
+"set": "hotelRoom",
+"text": ""
+},
+{
+"id": "ch3-016",
+"start": 35.64,
+"end": 38.04,
+"set": "peterRoom",
+"text": ""
+},
+{
+"id": "ch3-017",
+"start": 38.04,
+"end": 40.58,
+"set": "peterRoom",
+"text": "Suddenly the suit has an AI voice. And she ends up with a name. Karen."
+},
+{
+"id": "ch3-018",
+"start": 40.58,
+"end": 43.12,
+"set": "peterRoom",
+"text": ""
+},
+{
+"id": "ch3-019",
+"start": 43.12,
+"end": 45.54,
+"set": "peterRoom",
+"text": "It unlocks hundreds of web combinations. And one friend helped him get all of it."
+},
+{
+"id": "ch3-020",
+"start": 45.54,
+"end": 47.9,
+"set": "peterRoom",
+"text": ""
+},
+{
+"id": "ch3-021",
+"start": 47.9,
+"end": 50.28,
+"set": "monument (new)",
+"text": "On that same trip, a piece of alien tech in Ned's backpack goes off at the Washington Monument. Ned and his classmates end up trapped in the elevator."
+},
+{
+"id": "ch3-022",
+"start": 50.28,
+"end": 52.56,
+"set": "monument",
+"text": ""
+},
+{
+"id": "ch3-023",
+"start": 52.56,
+"end": 54.42,
+"set": "monumentElevator (new)",
+"text": ""
+},
+{
+"id": "ch3-024",
+"start": 54.42,
+"end": 56.52,
+"set": "monumentElevator",
+"text": ""
+},
+{
+"id": "ch3-025",
+"start": 56.52,
+"end": 58.42,
+"set": "monument",
+"text": "And Spider-Man has to climb the outside of the monument to get him out."
+},
+{
+"id": "ch3-026",
+"start": 58.42,
+"end": 60.38,
+"set": "monumentElevator",
+"text": ""
+},
+{
+"id": "ch3-027",
+"start": 60.38,
+"end": 62.94,
+"set": "void",
+"text": "So now Ned has done both sides of the job. The guy in the chair, and the guy in the elevator."
+},
+{
+"id": "ch3-028",
+"start": 62.94,
+"end": 65.14,
+"set": "monumentElevator",
+"text": ""
+},
+{
+"id": "ch3-029",
+"start": 65.14,
+"end": 66.86,
+"set": "schoolExt",
+"text": "Then comes the homecoming dance. Peter leaves to stop the villain. Ned stays behind. Outside, Ned even grabs Peter's web-shooter and webs a bad guy by the school buses."
+},
+{
+"id": "ch3-029b",
+"start": 66.86,
+"end": 68.58,
+"set": "schoolExt",
+"text": ""
+},
+{
+"id": "ch3-030",
+"start": 68.58,
+"end": 70.78,
+"set": "gym (new)",
+"text": ""
+},
+{
+"id": "ch3-031",
+"start": 70.78,
+"end": 72.7,
+"set": "gym",
+"text": ""
+},
+{
+"id": "ch3-032",
+"start": 72.7,
+"end": 75.14,
+"set": "gym",
+"text": ""
+},
+{
+"id": "ch3-033",
+"start": 75.14,
+"end": 77.62,
+"set": "computerLab (new)",
+"text": "He sneaks into the school's computer lab and plays guy in the chair for real."
+},
+{
+"id": "ch3-034",
+"start": 77.62,
+"end": 79.98,
+"set": "computerLab",
+"text": ""
+},
+{
+"id": "ch3-035",
+"start": 79.98,
+"end": 82.42,
+"set": "computerLab",
+"text": "He gets caught by a teacher. He tells a very bad lie, one we will not repeat. And somehow, the lie works."
+},
+{
+"id": "ch3-036",
+"start": 82.42,
+"end": 85.0,
+"set": "computerLab",
+"text": ""
+},
+{
+"id": "ch3-037",
+"start": 85.0,
+"end": 87.58,
+"set": "computerLab",
+"text": ""
+},
+{
+"id": "ch3-038",
+"start": 87.58,
+"end": 90.14,
+"set": "rooftop (existing)",
+"text": "By the end of Homecoming, Ned isn't just Peter's best friend. He's crew."
+},
+{
+"id": "ch3-039",
+"start": 90.14,
+"end": 93.02,
+"set": "rooftop",
+"text": ""
+},
+{
+"id": "ch3-040",
+"start": 93.02,
+"end": 95.7,
+"set": "hallway",
+"text": "He even has the title. Self-proclaimed, but still."
+},
+{
+"id": "ch3-041",
+"start": 95.7,
+"end": 97.82,
+"set": "hallway",
+"text": "He's the only person in Peter's life who gets both halves of him."
+},
+{
+"id": "ch3-042",
+"start": 97.82,
+"end": 99.78,
+"set": "hallway",
+"text": ""
+},
+{
+"id": "ch3-043",
+"start": 99.78,
+"end": 101.8,
+"set": "hallway",
+"text": "Which makes what happens next so strange. Because for five years, Ned doesn't exist."
+},
+{
+"id": "ch3-043b",
+"start": 101.8,
+"end": 103.68,
+"set": "hallway",
+"text": ""
+},
+{
+"id": "ch3-044",
+"start": 103.68,
+"end": 105.66,
+"set": "void",
+"text": ""
+},
+{
+"id": "ch3-044b",
+"start": 105.66,
+"end": 107.583,
+"set": "void",
+"text": ""
+}
+]
+}

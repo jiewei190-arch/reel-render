@@ -1,0 +1,353 @@
+{
+"section": "ch4",
+"total": 98.375,
+"fps": 24,
+"paras": [
+{
+"i": 0,
+"start": 0.0,
+"text": "Chapter four. Five years and a field trip."
+},
+{
+"i": 1,
+"start": 3.66,
+"text": "Between movies, the Snap happens. Half of all life disappears."
+},
+{
+"i": 2,
+"start": 8.42,
+"text": "Peter and Ned are both among the people who vanish."
+},
+{
+"i": 3,
+"start": 11.66,
+"text": "Five years later, they come back. Same age. Into a world that kept going without them."
+},
+{
+"i": 4,
+"start": 17.24,
+"text": "At the very end of Avengers: Endgame, when Peter walks back into school, Ned is there to welcome him back. No lines. Just Ned."
+},
+{
+"i": 5,
+"start": 24.84,
+"text": "Then comes Spider-Man: Far From Home. Summer trip. Europe. Venice, then Prague, then London. Peter makes a few extra stops on his own, but that's his problem."
+},
+{
+"i": 6,
+"start": 35.52,
+"text": "Peter wants to tell MJ he likes her. A one-eyed spy boss has other plans. He even quietly changes the class itinerary."
+},
+{
+"i": 7,
+"start": 43.56,
+"text": "And Ned? Ned falls in love. With Betty Brant."
+},
+{
+"i": 8,
+"start": 47.12,
+"text": "This is the funniest subplot in the movie. Ned and Betty become a couple almost overnight."
+},
+{
+"i": 9,
+"start": 52.7,
+"text": "And later they break up, very politely, like two diplomats ending a treaty."
+},
+{
+"i": 10,
+"start": 57.42,
+"text": "Somewhere in Venice, there is a gondola that has seen things."
+},
+{
+"i": 11,
+"start": 61.14,
+"text": "Meanwhile, Peter is fighting Mysterio. A guy who uses drones and illusions to look like a hero."
+},
+{
+"i": 12,
+"start": 67.46,
+"text": "Peter trusts him. Peter hands him control of Stark's tech glasses, called EDITH. They control an army of drones."
+},
+{
+"i": 13,
+"start": 74.8,
+"text": "That goes badly."
+},
+{
+"i": 14,
+"start": 76.38,
+"text": "And Ned is mostly sidelined. For once, the guy in the chair is on vacation."
+},
+{
+"i": 15,
+"start": 81.26,
+"text": "In London, the fight comes to them anyway. Drones, illusions, a whole city lit up. The class trip ends the way all class trips end. With a giant fake monster."
+},
+{
+"i": 16,
+"start": 92.26,
+"text": "It's the last normal summer Ned ever gets. Because Mysterio has one more trick."
+}
+],
+"shots": [
+{
+"id": "ch4-001",
+"start": 0.0,
+"end": 1.84,
+"set": "void",
+"text": "Chapter four. Five years and a field trip."
+},
+{
+"id": "ch4-001b",
+"start": 1.84,
+"end": 3.78,
+"set": "void",
+"text": ""
+},
+{
+"id": "ch4-002",
+"start": 3.78,
+"end": 6.82,
+"set": "city (canyon set)",
+"text": "Between movies, the Snap happens. Half of all life disappears."
+},
+{
+"id": "ch4-003",
+"start": 6.82,
+"end": 9.26,
+"set": "hallway",
+"text": ""
+},
+{
+"id": "ch4-004",
+"start": 9.26,
+"end": 11.9,
+"set": "void",
+"text": "Peter and Ned are both among the people who vanish."
+},
+{
+"id": "ch4-005",
+"start": 11.9,
+"end": 15.02,
+"set": "gym",
+"text": "Five years later, they come back. Same age. Into a world that kept going without them."
+},
+{
+"id": "ch4-006",
+"start": 15.02,
+"end": 17.78,
+"set": "hallway",
+"text": ""
+},
+{
+"id": "ch4-007",
+"start": 17.78,
+"end": 19.8,
+"set": "hallway",
+"text": "At the very end of Avengers: Endgame, when Peter walks back into school, Ned is there to welcome him back. No lines. Just Ned."
+},
+{
+"id": "ch4-008",
+"start": 19.8,
+"end": 21.66,
+"set": "hallway",
+"text": ""
+},
+{
+"id": "ch4-009",
+"start": 21.66,
+"end": 23.56,
+"set": "hallway",
+"text": ""
+},
+{
+"id": "ch4-010",
+"start": 23.56,
+"end": 25.82,
+"set": "hallway",
+"text": ""
+},
+{
+"id": "ch4-011",
+"start": 25.82,
+"end": 27.94,
+"set": "void",
+"text": "Then comes Spider-Man: Far From Home. Summer trip. Europe. Venice, then Prague, then London. Peter makes a few extra stops on his own, but that's his problem."
+},
+{
+"id": "ch4-012",
+"start": 27.94,
+"end": 30.38,
+"set": "plane (new)",
+"text": ""
+},
+{
+"id": "ch4-013",
+"start": 30.38,
+"end": 33.68,
+"set": "europeStreet (new)",
+"text": ""
+},
+{
+"id": "ch4-014",
+"start": 33.68,
+"end": 36.76,
+"set": "europeStreet",
+"text": "Peter wants to tell MJ he likes her. A one-eyed spy boss has other plans. He even quietly changes the class itinerary."
+},
+{
+"id": "ch4-015",
+"start": 36.76,
+"end": 39.14,
+"set": "europeStreet",
+"text": ""
+},
+{
+"id": "ch4-016",
+"start": 39.14,
+"end": 42.04,
+"set": "phoneScreen (new)",
+"text": ""
+},
+{
+"id": "ch4-017",
+"start": 42.04,
+"end": 45.22,
+"set": "plane",
+"text": "And Ned? Ned falls in love. With Betty Brant."
+},
+{
+"id": "ch4-018",
+"start": 45.22,
+"end": 48.32,
+"set": "europeStreet",
+"text": "This is the funniest subplot in the movie. Ned and Betty become a couple almost overnight."
+},
+{
+"id": "ch4-019",
+"start": 48.32,
+"end": 51.12,
+"set": "europeStreet",
+"text": ""
+},
+{
+"id": "ch4-020",
+"start": 51.12,
+"end": 53.68,
+"set": "europeStreet",
+"text": "And later they break up, very politely, like two diplomats ending a treaty."
+},
+{
+"id": "ch4-021",
+"start": 53.68,
+"end": 56.16,
+"set": "europeStreet",
+"text": ""
+},
+{
+"id": "ch4-022",
+"start": 56.16,
+"end": 59.1,
+"set": "europeStreet",
+"text": "Somewhere in Venice, there is a gondola that has seen things."
+},
+{
+"id": "ch4-023",
+"start": 59.1,
+"end": 62.08,
+"set": "europeStreet",
+"text": "Meanwhile, Peter is fighting Mysterio. A guy who uses drones and illusions to look like a hero."
+},
+{
+"id": "ch4-024",
+"start": 62.08,
+"end": 65.36,
+"set": "europeStreet",
+"text": ""
+},
+{
+"id": "ch4-025",
+"start": 65.36,
+"end": 67.66,
+"set": "europeStreet",
+"text": "Peter trusts him. Peter hands him control of Stark's tech glasses, called EDITH. They control an army of drones."
+},
+{
+"id": "ch4-026",
+"start": 67.66,
+"end": 70.36,
+"set": "europeStreet",
+"text": ""
+},
+{
+"id": "ch4-027",
+"start": 70.36,
+"end": 72.76,
+"set": "europeStreet",
+"text": ""
+},
+{
+"id": "ch4-028",
+"start": 72.76,
+"end": 75.44,
+"set": "europeStreet",
+"text": "That goes badly."
+},
+{
+"id": "ch4-029",
+"start": 75.44,
+"end": 78.42,
+"set": "europeStreet",
+"text": "And Ned is mostly sidelined. For once, the guy in the chair is on vacation."
+},
+{
+"id": "ch4-030",
+"start": 78.42,
+"end": 80.797,
+"set": "nedRoom",
+"text": ""
+},
+{
+"id": "ch4-031",
+"start": 80.797,
+"end": 83.575,
+"set": "bridgeNight (new)",
+"text": "In London, the fight comes to them anyway. Drones, illusions, a whole city lit up. The class trip ends the way all class trips end. With a giant fake monster."
+},
+{
+"id": "ch4-032",
+"start": 83.575,
+"end": 86.34,
+"set": "bridgeNight (new)",
+"text": ""
+},
+{
+"id": "ch4-033",
+"start": 86.34,
+"end": 89.38,
+"set": "bridgeNight",
+"text": ""
+},
+{
+"id": "ch4-034",
+"start": 89.38,
+"end": 92.32,
+"set": "bridgeNight",
+"text": ""
+},
+{
+"id": "ch4-035",
+"start": 92.32,
+"end": 95.28,
+"set": "europeStreet",
+"text": "It's the last normal summer Ned ever gets. Because Mysterio has one more trick."
+},
+{
+"id": "ch4-036",
+"start": 95.28,
+"end": 98.375,
+"set": "europeStreet",
+"text": ""
+}
+]
+}

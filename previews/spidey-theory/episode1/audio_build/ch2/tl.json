@@ -1,0 +1,273 @@
+{
+"section": "ch2",
+"total": 72.7917,
+"fps": 24,
+"paras": [
+{
+"i": 0,
+"start": 0.0,
+"text": "Chapter two. The ceiling."
+},
+{
+"i": 1,
+"start": 1.68,
+"text": "This is Spider-Man: Homecoming, from 2017. Peter has been sneaking out as Spider-Man after school."
+},
+{
+"i": 2,
+"start": 8.0,
+"text": "He's careful. Mostly."
+},
+{
+"i": 3,
+"start": 9.7,
+"text": "One night he crawls in through his bedroom window, across the ceiling, in the full suit."
+},
+{
+"i": 4,
+"start": 15.34,
+"text": "And then he realizes Ned is sitting right there."
+},
+{
+"i": 5,
+"start": 18.92,
+"text": "[pause] The set hits the floor."
+},
+{
+"i": 6,
+"start": 21.34,
+"text": "Thousands of pieces. Weeks of plans. Gone in one second."
+},
+{
+"i": 7,
+"start": 26.14,
+"text": "Ned doesn't scream. He just looks like a man watching his whole weekend die."
+},
+{
+"i": 8,
+"start": 30.78,
+"text": "Fun fact. The crew reportedly went through seven of those sets to get the shot. Somewhere, a LEGO accountant is still crying."
+},
+{
+"i": 9,
+"start": 38.68,
+"text": "That's how Ned Leeds finds out his best friend is Spider-Man. Not with a dramatic reveal. With a guy on the ceiling."
+},
+{
+"i": 10,
+"start": 45.86,
+"text": "And Ned does not panic. He does not call anyone. Ned asks questions. A lot of questions."
+},
+{
+"i": 11,
+"start": 52.46,
+"text": "About the webs. About the suit. About whether there are other people like him."
+},
+{
+"i": 12,
+"start": 57.22,
+"text": "Peter makes him promise to keep it secret. And here's the thing. He does."
+},
+{
+"i": 13,
+"start": 61.34,
+"text": "Ned is a terrible liar. He's bad at whispering. And he still keeps it."
+},
+{
+"i": 14,
+"start": 66.48,
+"text": "But keeping the secret isn't enough for Ned. He wants a job. And he already knows the title."
+}
+],
+"shots": [
+{
+"id": "ch2-001",
+"start": 0.0,
+"end": 2.62,
+"set": "void",
+"text": "Chapter two. The ceiling."
+},
+{
+"id": "ch2-002",
+"start": 2.62,
+"end": 4.98,
+"set": "void",
+"text": "This is Spider-Man: Homecoming, from 2017. Peter has been sneaking out as Spider-Man after school."
+},
+{
+"id": "ch2-003",
+"start": 4.98,
+"end": 7.12,
+"set": "peterRoom",
+"text": ""
+},
+{
+"id": "ch2-004",
+"start": 7.12,
+"end": 9.76,
+"set": "canyon",
+"text": ""
+},
+{
+"id": "ch2-005",
+"start": 9.76,
+"end": 12.16,
+"set": "peterRoom",
+"text": "He's careful. Mostly."
+},
+{
+"id": "ch2-006",
+"start": 12.16,
+"end": 14.92,
+"set": "peterRoom",
+"text": "One night he crawls in through his bedroom window, across the ceiling, in the full suit."
+},
+{
+"id": "ch2-007",
+"start": 14.92,
+"end": 18.16,
+"set": "peterRoom",
+"text": ""
+},
+{
+"id": "ch2-008",
+"start": 18.16,
+"end": 21.4,
+"set": "peterRoom",
+"text": "And then he realizes Ned is sitting right there."
+},
+{
+"id": "ch2-009",
+"start": 21.4,
+"end": 24.536,
+"set": "peterRoom",
+"text": "[pause] The set hits the floor."
+},
+{
+"id": "ch2-010",
+"start": 24.536,
+"end": 27.86,
+"set": "peterRoom",
+"text": "Thousands of pieces. Weeks of plans. Gone in one second."
+},
+{
+"id": "ch2-011",
+"start": 27.86,
+"end": 30.34,
+"set": "peterRoom",
+"text": "Ned doesn't scream. He just looks like a man watching his whole weekend die."
+},
+{
+"id": "ch2-012",
+"start": 30.34,
+"end": 32.52,
+"set": "peterRoom",
+"text": ""
+},
+{
+"id": "ch2-013",
+"start": 32.52,
+"end": 35.34,
+"set": "void",
+"text": "Fun fact. The crew reportedly went through seven of those sets to get the shot. Somewhere, a LEGO accountant is still crying."
+},
+{
+"id": "ch2-014",
+"start": 35.34,
+"end": 37.88,
+"set": "void",
+"text": ""
+},
+{
+"id": "ch2-015",
+"start": 37.88,
+"end": 40.42,
+"set": "peterRoom",
+"text": ""
+},
+{
+"id": "ch2-016",
+"start": 40.42,
+"end": 42.96,
+"set": "peterRoom",
+"text": "That's how Ned Leeds finds out his best friend is Spider-Man. Not with a dramatic reveal. With a guy on the ceiling."
+},
+{
+"id": "ch2-017",
+"start": 42.96,
+"end": 45.3,
+"set": "peterRoom",
+"text": ""
+},
+{
+"id": "ch2-018",
+"start": 45.3,
+"end": 48.14,
+"set": "peterRoom",
+"text": ""
+},
+{
+"id": "ch2-019",
+"start": 48.14,
+"end": 51.44,
+"set": "peterRoom",
+"text": "And Ned does not panic. He does not call anyone. Ned asks questions. A lot of questions."
+},
+{
+"id": "ch2-020",
+"start": 51.44,
+"end": 53.66,
+"set": "peterRoom",
+"text": ""
+},
+{
+"id": "ch2-021",
+"start": 53.66,
+"end": 56.62,
+"set": "peterRoom",
+"text": "About the webs. About the suit. About whether there are other people like him."
+},
+{
+"id": "ch2-022",
+"start": 56.62,
+"end": 59.18,
+"set": "peterRoom",
+"text": "Peter makes him promise to keep it secret. And here's the thing. He does."
+},
+{
+"id": "ch2-023",
+"start": 59.18,
+"end": 61.4,
+"set": "hallway",
+"text": ""
+},
+{
+"id": "ch2-024",
+"start": 61.4,
+"end": 64.44,
+"set": "hallway",
+"text": "Ned is a terrible liar. He's bad at whispering. And he still keeps it."
+},
+{
+"id": "ch2-025",
+"start": 64.44,
+"end": 66.88,
+"set": "hallway",
+"text": ""
+},
+{
+"id": "ch2-026",
+"start": 66.88,
+"end": 69.84,
+"set": "peterRoom",
+"text": "But keeping the secret isn't enough for Ned. He wants a job. And he already knows the title."
+},
+{
+"id": "ch2-027",
+"start": 69.84,
+"end": 72.792,
+"set": "peterRoom",
+"text": ""
+}
+]
+}
