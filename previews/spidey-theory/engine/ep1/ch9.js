@@ -200,7 +200,7 @@ const RAW = {
   'ch9-003': { set: 'nedRoom', camK: (k) => { const e = sm(k), D = V ? 3.1 : 1.6; return { p: [BD.x - 0.55 + 1.0 * e, BD.y + 0.12, BD.z + D], l: [BD.x - 0.45 + 0.9 * e, BD.y, BD.z], fov: 36 }; }, fx() { board().set(0, 0); } },
   'ch9-004': { set: 'nedRoom', cam: C([0.55, 1.6, 3.7], [0.45, 1.45, -0.9], 0.07, 38), fx() { board().set(0, 0); },
     cast: [ned(-0.3, -0.75, t => ({ ...life(t, 901), pose: poseAt(t, [[0, 'rest'], [0.35, PIN], [1.6, 'rest'], [1.9, PIN]]), brow: 'smug', mouth: 'clench', look: [0.8, -0.3], tilt: tilt(t, 0.02) }))] },
-  'ch9-005': { set: 'nedRoom', cam: C([2.7, 1.5, 1.7], [-0.1, 1.45, -0.8], 0.06, 38), fx() { board().set(0, 0); },
+  'ch9-005': { set: 'nedRoom', cam: C([2.3, 1.55, 2.7], [0.25, 1.4, -0.9], 0.05, 40), fx() { board().set(0, 0); },
     cast: [ned(-0.3, -0.75, t => ({ ...life(t, 902), pose: poseAt(t, [[0, PIN], [1.2, 'hips']]), brow: at(t, [[0, 'smug'], [1.2, 'raised']]), mouth: at(t, [[0, 'clench'], [1.2, 'grin']]), look: at(t, [[0, [0.8, -0.3]], [1.2, [0.5, 0]]]), tilt: tilt(t, 0.02) }))] },
   // ---- the theory: the spell wipes a drawing of Peter; the corner doodles stay ----
   'ch9-006': { set: 'spell', cam: C([0, 1.5, 0.6 + (V ? 3.9 : 2.9)], [0, 1.45, 0.6], 0.08, 40), fx(t) { const pp = paper().root, w = clamp((t - 0.5) / 1.2); pp.userData.draw(w.toFixed(3), (k, W, H) => drawPaper(k, W, H, w));
