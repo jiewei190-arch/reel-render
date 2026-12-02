@@ -21,6 +21,7 @@ try {
   const renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true, alpha: true }); renderer.setSize(OW * SS, OH * SS, false); renderer.setPixelRatio(1);
   renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadowMap; renderer.outputColorSpace = THREE.SRGBColorSpace;
   renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 1.12;
+  renderer.domElement.addEventListener('webglcontextlost', () => { window.CTX_LOST = true; window.ERRORS.push('webgl context lost'); });   // GPU process killed (e.g. OOM): frames would be stale
   const cardScene = new THREE.Scene();   // close-ups: puppets rendered crisp on top of a softly blurred set (depth of field)
   const layer = document.createElement('canvas'); layer.width = OW; layer.height = OH; const lctx = layer.getContext('2d');
   const bloomC = document.createElement('canvas'); bloomC.width = OW / 4; bloomC.height = OH / 4; const bctx = bloomC.getContext('2d');

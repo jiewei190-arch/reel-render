@@ -41,7 +41,9 @@ try {
       while (todo.length) { const [a, b] = todo.shift(); const nm = path.join(parts, `c${String(a).padStart(6, '0')}`);
         const ff = spawn('ffmpeg', ['-y', '-v', 'error', '-f', 'image2pipe', '-framerate', '24', '-i', '-', '-c:v', 'libx264', '-preset', 'medium', '-crf', '17', '-pix_fmt', 'yuv420p', '-r', '24', nm + '.mp4'], { stdio: ['pipe', 'inherit', 'inherit'] });
         for (let f = a; f < b; f++) { const img = await shot(page, f); if (!ff.stdin.write(img)) await new Promise(r => ff.stdin.once('drain', r)); if (++done % 96 === 0) console.log(`  ${done}/${f1 - f0}  ${el()}`); }
-        ff.stdin.end(); await new Promise(r => ff.on('close', r)); fs.writeFileSync(nm + '.ok', ''); }
+        ff.stdin.end(); await new Promise(r => ff.on('close', r));
+        if (await page.evaluate('!!window.CTX_LOST || (window.renderer && window.renderer.getContext().isContextLost())')) { console.error(`WEBGL CONTEXT LOST in chunk ${a}: not marked done; re-run this command (fewer workers / one render at a time)`); fs.rmSync(nm + '.mp4', { force: true }); process.exitCode = 2; break; }
+        fs.writeFileSync(nm + '.ok', ''); }
       (await page.evaluate('window.ERRORS')).forEach(e => errs.add(e)); await br.close(); };
     await Promise.all([...Array(NW)].map(() => work()));
     fs.writeFileSync(path.join(parts, 'list.txt'), chunks.map(([a]) => `file '${path.join(parts, `c${String(a).padStart(6, '0')}.mp4`)}'`).join('\n'));
