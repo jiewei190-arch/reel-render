@@ -49,8 +49,8 @@ function props() {
   if (PR.ok) return PR; const S = IX().sets; PR.ok = true;
   // void stage: chapter card, film card, ×7 counter + seven grey boxes, the weeping accountant, a web line
   const vs = S.void.scene;
-  PR.chapter = planeOf(tagCard(['chapter 2', 'the ceiling'], { sizes: [120, 200], colors: ['#d22a36', '#3a1a12'] }), V ? 2.1 : 3.0, V ? 0.9 : 1.29); vs.add(PR.chapter);
-  PR.film = planeOf(tagCard(['homecoming', '· 2017 ·'], { sizes: [200, 130], film: true }), V ? 2.1 : 3.4, V ? 0.9 : 1.46); vs.add(PR.film);
+  PR.chapter = planeOf(tagCard(['chapter 2', 'the ceiling'], { sizes: [120, 200], colors: ['#d22a36', '#3a1a12'] }), V ? 1.6 : 3.0, V ? 0.69 : 1.29); vs.add(PR.chapter);
+  PR.film = planeOf(tagCard(['homecoming', '· 2017 ·'], { sizes: [200, 130], film: true }), V ? 1.8 : 3.4, V ? 0.77 : 1.46); vs.add(PR.film);
   PR.x7 = planeOf(tagCard(['×7', 'reportedly'], { w: 900, h: 640, sizes: [300, 100], colors: ['#d22a36', '#3a1a12'] }), V ? 1.4 : 1.9, V ? 1.0 : 1.35); vs.add(PR.x7);
   const btex = BOXTEX(); PR.boxes = []; for (let i = 0; i < 7; i++) { const b = new THREE.Group(); bx(b, '#2a2a34', 0.95, 0.24, 0.62, 0, 0, 0); const f = new THREE.Mesh(new THREE.PlaneGeometry(0.9, 0.22), new THREE.MeshLambertMaterial({ map: btex })); f.position.set(0, 0, 0.312); b.add(f); b.rotation.y = (i % 2 ? 1 : -1) * 0.06 * (1 + (i % 3)); vs.add(b); PR.boxes.push(b); }
   PR.web = new THREE.Mesh(new THREE.CylinderGeometry(0.012, 0.012, 1, 6), new THREE.MeshBasicMaterial({ color: '#f4f2ee' })); vs.add(PR.web);
@@ -107,14 +107,14 @@ const walk = (t, a = 0.05, w = 7) => Math.abs(Math.sin(t * w)) * a;
 export const SHOTS = {
   // 1 · chapter card: Spidey lowers himself upside down into frame on a web line
   'ch2-001': S('ch2-001', { set: 'void', cam: C([0, 1.6, 5.4], [0, 1.4, 0], 0.08, 40), vcam: C([0, 1.5, 5.4], [0, 1.45, 0], 0.06, 40),
-    cast: [dyn(card(SP, 'spideyC', V ? 0.0 : 1.55, 0.2, 'full', 0.7, t => ({ ...life(t, 201), pose: poseAt(t, [[0, 'handsUp'], [0.9, 'wave']]), brow: 'raised', tilt: Math.sin(t * 2.2) * 0.05 }), { roll: R }),
-      { y: t => (V ? 4.0 : 3.55) + 0.9 * (1 - sm(cl(t / 0.8))) })] },
-    (t) => { const p = PR, y = (V ? 4.0 : 3.55) + 0.9 * (1 - sm(cl(t / 0.8))); p.chapter.visible = true; const k = 0.75 + 0.25 * pop(cl(t / 0.3)); p.chapter.scale.setScalar(Math.max(0.001, k)); p.chapter.position.set(V ? 0 : -1.15, V ? 0.95 : 1.55, 0.3); p.chapter.rotation.z = 0.03;
-      p.web.visible = true; p.web.position.set(V ? 0 : 1.55, y + 3, 0.2); p.web.scale.set(1, 6, 1); }),
+    cast: [dyn(card(SP, 'spideyC', V ? 0.62 : 1.55, 0.2, 'full', 0.7, t => ({ ...life(t, 201), pose: poseAt(t, [[0, 'handsUp'], [0.9, 'wave']]), brow: 'raised', tilt: Math.sin(t * 2.2) * 0.05 }), { roll: R }),
+      { y: t => (V ? 3.1 : 3.55) + (V ? 0.25 : 0.9) * (1 - sm(cl(t / 0.8))) })] },
+    (t) => { const p = PR, y = (V ? 3.1 : 3.55) + (V ? 0.25 : 0.9) * (1 - sm(cl(t / 0.8))); p.chapter.visible = true; const k = 0.75 + 0.25 * pop(cl(t / 0.3)); p.chapter.scale.setScalar(Math.max(0.001, k)); p.chapter.position.set(V ? -0.3 : -1.15, V ? 1.2 : 1.55, 0.3); p.chapter.rotation.z = 0.03;
+      p.web.visible = true; p.web.position.set(V ? 0.62 : 1.55, y + 3, 0.2); p.web.scale.set(1, 6, 1); }),
   // 2 · film card in our tag style (title + year only, no logo)
   'ch2-002': S('ch2-002', { set: 'void', cam: C([0, 1.5, 5.0], [0, 1.45, 0], 0.08, 40),
-    cast: [card(PE, 'peterF', V ? 0 : 1.9, -0.4, 'full', 0.7, t => ({ ...life(t, 202), pose: poseAt(t, [[0, 'rest'], [0.5, 'wave']]), brow: 'raised', mouth: 'grin', look: [-0.6, 0], turn: -0.15, flip: true }))], vfocus: { x: 0, z: 0 } },
-    (t) => { const p = PR; p.film.visible = true; p.film.scale.setScalar(Math.max(0.001, pop(cl(t / 0.35)))); p.film.position.set(V ? 0 : -0.75, V ? 0.55 : 1.55, 0.3); p.film.rotation.z = -0.03; }),
+    cast: [card(PE, 'peterF', V ? 0 : 1.9, V ? -2.6 : -0.4, 'full', 0.7, t => ({ ...life(t, 202), pose: poseAt(t, [[0, 'rest'], [0.5, 'wave']]), brow: 'raised', mouth: 'grin', look: [-0.6, 0], turn: -0.15, flip: true }))], vfocus: { x: 0, z: 0 } },
+    (t) => { const p = PR; p.film.visible = true; p.film.scale.setScalar(Math.max(0.001, pop(cl(t / 0.35)))); p.film.position.set(V ? 0 : -0.75, V ? 2.55 : 1.55, 0.3); p.film.rotation.z = -0.03; }),
   // 3 · Peter climbs out of his bedroom window
   'ch2-003': S('ch2-003', { set: 'peterRoom', cam: C([0.2, 1.55, 1.9], [1.75, 1.45, -2.6], 0.08, 40),
     cast: [dyn(card(PE, 'peterBk', 1.85, -2.25, 'full', 0.7, t => ({ ...life(t, 203), back: true, pose: poseAt(t, [[0, 'hold'], [0.5, 'handsUp']]), lean: 0.04 * Math.sin(t * 3) })), { y: t => 0.85 * sm(cl((t - 0.7) / 1.1)), z: t => -2.25 - 0.35 * sm(cl((t - 1.2) / 0.9)) })] }),
@@ -190,18 +190,18 @@ export const SHOTS = {
     cast: [card(NE, 'ned', 0.75, -0.55, 'full', 0.9, t => ({ ...life(t, 224), pose: poseAt(t, [[0, 'finger'], [1.2, 'point']]), brow: 'raised', mouth: at(t, [[0, 'o'], [1.2, 'grin']]), look: at(t, [[0, [0.3, -0.2]], [1.2, [0.8, 0.5]]]), turn: 0.2 }))] }),
   // 22 · Peter whispers, hand cupped → pinky promise
   'ch2-022': S('ch2-022', { set: 'peterRoom', cam: C([-0.1, 1.4, 2.6], [-0.1, 1.3, -0.6], 0.07, 38), vfocus: { x: -0.1, z: -0.6 },
-    cast: [card(PS, 'peterSuit', -0.5, -0.6, 'full', 0.85, t => ({ ...life(t, 225), pose: poseAt(t, [[0, 'chin'], [1.3, { ua: [0.12, 1.15], fa: [0.08, 0.85], h: ['side', 'fist'] }]]), brow: 'worried', mouth: at(t, [[0, 'o'], [1.3, 'smile']]), look: [0.8, 0], turn: 0.25 })),
-      card(NE, 'ned', 0.35, -0.6, 'full', 0.85, t => ({ ...life(t, 226), pose: poseAt(t, [[0, 'rest'], [1.3, { ua: [0.12, 1.15], fa: [0.08, 0.85], h: ['side', 'fist'] }]]), brow: 'raised', mouth: at(t, [[0, 'o'], [1.3, 'grin']]), look: [-0.8, 0], turn: -0.25, flip: true }))] }),
+    cast: [card(PS, 'peterSuit', V ? -0.42 : -0.5, -0.6, 'full', 0.85, t => ({ ...life(t, 225), pose: poseAt(t, [[0, 'chin'], [1.3, { ua: [0.12, 1.15], fa: [0.08, 0.85], h: ['side', 'fist'] }]]), brow: 'worried', mouth: at(t, [[0, 'o'], [1.3, 'smile']]), look: [0.8, 0], turn: 0.25 })),
+      card(NE, 'ned', V ? 0.22 : 0.35, -0.6, 'full', 0.85, t => ({ ...life(t, 226), pose: poseAt(t, [[0, 'rest'], [1.3, { ua: [0.12, 1.15], fa: [0.08, 0.85], h: ['side', 'fist'] }]]), brow: 'raised', mouth: at(t, [[0, 'o'], [1.3, 'grin']]), look: [-0.8, 0], turn: -0.25, flip: true }))] }),
   // 23 · hallway: Ned zips his lips… and throws away the key
   'ch2-023': S('ch2-023', { set: 'hallway', cam: C([0.0, 1.43, 1.9], [0.0, 1.4, 0], 0.07),
     cast: [card(NE, 'nedB', 0, 0, 'bust', 1.6, t => ({ ...life(t, 227), pose: poseAt(t, [[0, 'finger'], [1.1, 'wave']]), brow: at(t, [[0, 'smug'], [1.1, 'raised']]), mouth: 'clench', look: at(t, [[0, [0, 0]], [1.1, [0.7, -0.6]]]), tilt: tilt(t, 0.03) }))] },
     (t) => { const k = cl((t - 1.15) / 0.8); if (k > 0 && k < 1) { const p = PR.key; p.visible = true; p.position.set(0.35 + 1.4 * k, 2.0 + 1.6 * k - 1.2 * k * k, 0.1); p.material.rotation = -k * 9; } }),
   // 24 · Ned "casually" leans on a locker, slips, then whispers so loudly the whole hallway turns
-  'ch2-024': S('ch2-024', { set: 'hallway', cam: C([0.4, 1.6, 3.4], [-1.2, 1.2, -2.0], 0.05, 42), vfocus: { x: -1.6, z: -1.0 },
+  'ch2-024': S('ch2-024', { set: 'hallway', cam: C([0.4, 1.6, 3.4], [-1.2, 1.2, -2.0], 0.05, 42), vfocus: { x: -2.05, z: -1.0 },
     cast: [dyn(card(NE, 'ned', -2.55, -0.9, 'full', 0.8, t => ({ ...life(t, 228), pose: poseAt(t, [[0, 'hips'], [0.9, 'recoil'], [1.7, 'chin']]), brow: at(t, [[0, 'smug'], [0.9, 'shock'], [1.7, 'raised']]), mouth: at(t, [[0, 'grin'], [0.9, 'o'], [1.7, 'o']]), look: [0.8, 0], lean: t < 0.9 ? -0.16 : t < 1.4 ? 0.1 * Math.sin((t - 0.9) * 12) : 0, turn: 0.25 })), { y: t => t > 0.9 && t < 1.4 ? -0.08 * Math.sin((t - 0.9) * 6.3) : 0 }),
-      card(MJ, 'mj', 0.9, -3.2, 'full', 0.7, t => ({ ...life(t, 229), pose: POSES.hold, brow: at(t, [[0, 'neutral'], [1.9, 'raised']]), mouth: at(t, [[0, 'flat'], [1.9, 'o']]), look: at(t, [[0, [0.6, 0]], [1.9, [-0.8, 0]]]), flip: t >= 1.9 })),
-      card(BE, 'betty', -0.6, -4.6, 'full', 0.65, t => ({ ...life(t, 230), pose: POSES.hold, brow: at(t, [[0, 'neutral'], [2.0, 'shock']]), mouth: at(t, [[0, 'smile'], [2.0, 'o']]), look: at(t, [[0, [0.7, 0]], [2.0, [-0.8, 0.1]]]), flip: t >= 2.0 })),
-      card(PE, 'peterF', 1.9, -5.4, 'full', 0.6, t => ({ ...life(t, 231), pose: POSES.rest, brow: at(t, [[0, 'neutral'], [2.1, 'worried']]), mouth: at(t, [[0, 'flat'], [2.1, 'clench']]), look: at(t, [[0, [0.5, 0]], [2.1, [-0.8, 0]]]), flip: t >= 2.1 }))] }),
+      card(MJ, 'mj', V ? -1.5 : 0.9, -3.2, 'full', 0.7, t => ({ ...life(t, 229), pose: POSES.hold, brow: at(t, [[0, 'neutral'], [1.9, 'raised']]), mouth: at(t, [[0, 'flat'], [1.9, 'o']]), look: at(t, [[0, [0.6, 0]], [1.9, [-0.8, 0]]]), flip: t >= 1.9 })),
+      card(BE, 'betty', V ? -2.3 : -0.6, -4.6, 'full', 0.65, t => ({ ...life(t, 230), pose: POSES.hold, brow: at(t, [[0, 'neutral'], [2.0, 'shock']]), mouth: at(t, [[0, 'smile'], [2.0, 'o']]), look: at(t, [[0, [0.7, 0]], [2.0, [-0.8, 0.1]]]), flip: t >= 2.0 })),
+      card(PE, 'peterF', V ? -1.2 : 1.9, -5.4, 'full', 0.6, t => ({ ...life(t, 231), pose: POSES.rest, brow: at(t, [[0, 'neutral'], [2.1, 'worried']]), mouth: at(t, [[0, 'flat'], [2.1, 'clench']]), look: at(t, [[0, [0.5, 0]], [2.1, [-0.8, 0]]]), flip: t >= 2.1 }))] }),
   // 25 · thumbs-up energy (a raised fist), sweating
   'ch2-025': S('ch2-025', { set: 'hallway', cam: C([0.0, 1.43, 1.9], [0.0, 1.4, 0], 0.07),
     cast: [card(NE, 'nedB', 0, 0, 'bust', 1.6, t => ({ ...life(t, 232), pose: poseAt(t, [[0, 'rest'], [0.3, 'fist']]), brow: 'worried', mouth: 'grin', look: [0, 0], tilt: tilt(t, 0.04), after: c => sweat(c, t) }))] }),
