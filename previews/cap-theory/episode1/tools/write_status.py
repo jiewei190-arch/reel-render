@@ -6,7 +6,7 @@ def dur(f): return float(subprocess.run(["ffprobe", "-v", "error", "-show_entrie
 def lufs(f):
     e = subprocess.run(["ffmpeg", "-hide_banner", "-nostats", "-i", str(f), "-af", "ebur128=peak=true", "-f", "null", "-"], capture_output=True, text=True).stderr; e = e[e.rfind("Summary"):]
     return float(re.search(r"I:\s+(-?[\d.]+)", e).group(1)), float(re.search(r"Peak:\s+(-?[\d.]+)", e).group(1))
-def res(f): return subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width,height", "-of", "csv=p=0:s=x", str(f)], capture_output=True, text=True).stdout.strip()
+def res(f): return subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width,height", "-of", "csv=p=0:s=x", str(f)], capture_output=True, text=True).stdout.strip().splitlines()[0].strip("x")
 def row(f):
     I, P = lufs(f); return f"| `{f.relative_to(EP).as_posix()}` | {res(f)} | {dur(f):.2f} s | {I:.1f} LUFS | {P:.1f} dBTP | {f.stat().st_size / 1e6:.1f} MB | `{sha(f)}` |"
 S = json.load(open(R / "build" / "ep1" / "global" / "summary.json"))
