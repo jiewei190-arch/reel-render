@@ -67,6 +67,7 @@ def tighten(x, intended):
 report = {}
 for sec, fn in SECS:
     B = BE / sec; B.mkdir(parents=True, exist_ok=True)
+    if (B / "tl.json").exists() and (B / "narr.wav").exists() and (B / "report.json").exists(): report[sec] = json.load(open(B / "report.json")); print(sec, "done already", flush=True); continue   # resumable
     raw = np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-i", str(R / "audio" / "ep1" / f"{fn}.mp3"), "-ac", "1", "-ar", str(SR), "-f", "f32le", "-"], capture_output=True, check=True).stdout, np.float32).copy()
     ps = paras(CH[sec]); toks = script_tokens(ps); W0 = whisper(raw); m = align(toks, W0)
     intended = [W0[m[i]]["s"] for i, (_, f) in enumerate(toks) if f and i in m]
@@ -78,7 +79,7 @@ for sec, fn in SECS:
     sf.write(B / "narr.wav", y, SR, subtype="FLOAT"); json.dump(W, open(B / "words.json", "w"), indent=0); json.dump(rep, open(B / "tighten.json", "w"), indent=1)
     subprocess.run([sys.executable, str(EP / "tools" / "section_tl.py"), sec], env={**os.environ, "BUILD": str(B)}, check=True)
     report[sec] = {"raw_s": round(len(raw) / SR, 2), "tight_s": round(len(y) / SR, 2), "beats": sum(r["beat"] for r in rep), "gaps_tightened": len(rep), "pause_spoken": len(spoken), "intended_found": len(intended), "intended_in_script": sum(f for _, f in toks)}
-    print(sec, report[sec], flush=True)
+    json.dump(report[sec], open(B / "report.json", "w")); print(sec, report[sec], flush=True)
 # ---- global: one continuous track
 G = BE / "global"; G.mkdir(parents=True, exist_ok=True); off = 0.0; narr = []; shots = []; words = []; secs = []
 for sec, _ in SECS:
