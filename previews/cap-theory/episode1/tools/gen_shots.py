@@ -117,7 +117,7 @@ def state(act, who, i, n, o, role, seated=False):
     if i == 0 and o.get('card'): st['cardText'] = o['card']; st['prop'] = 'card'; st['pose'] = 'hold'
     if i == 0 and 'st' in o: st.update(o['st'])
     if 'prop' in st and st['prop'] in ('baby', 'bundle'): st['pose'] = 'hold'
-    if seated and 'prop' in st: st['propY'] = -230
+    if seated and 'prop' in st: st['propY'] = -120 if who == 'critic' else -230
     if st.get('prop') == 'hammer': st['pose'] = 'pointUp'; st['brow'] = 'angry'; st['mouth'] = 'grin'
     if o.get('back') and i == 0: st['back'] = True
     return st
@@ -242,7 +242,7 @@ for r in rows:
     cards = []
     for i, c in enumerate(cs):
         role = 'react' if react else ('main' if i == 0 else 'other')
-        st = state(act, c['who'], i, len(cs), o, role, c.get('seat') is not None)
+        st = state(act, c['who'], i, len(cs), o, role, c.get('seat') is not None or bool(c.get('desk')))
         if set_ == 'theater' and c['who'].startswith('fan') and kind in ('medium',) and o.get('camk') == 'screen': st['back'] = True
         if set_ == 'void' and g and g.get('kind') == 'qmarks': st.update(brow='worried', mouth='flat', look=[0.8 if i == 0 else -0.8, 0])
         if set_ == 'theater' and c['who'].startswith('fan') and 'crying' in act: st.update(brow='sad', mouth='o')
