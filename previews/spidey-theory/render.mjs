@@ -12,7 +12,7 @@ const ROOT = path.dirname(fileURLToPath(import.meta.url)), HERE = ROOT, BUILD = 
 const args = {}; { const a = process.argv.slice(2); for (let i = 0; i < a.length; i++) if (a[i].startsWith('--')) { const k = a[i].slice(2); args[k] = a[i + 1] && !a[i + 1].startsWith('--') ? a[++i] : true; } }
 const TYPES = { '.mjs': 'text/javascript', '.html': 'text/html', '.js': 'text/javascript', '.json': 'application/json', '.ttf': 'font/ttf' };
 const server = http.createServer((req, res) => { const p = path.join(ROOT, decodeURIComponent(req.url.split('?')[0])); if (!p.startsWith(ROOT) || !fs.existsSync(p) || fs.statSync(p).isDirectory()) { res.writeHead(404); return res.end(); } res.writeHead(200, { 'Content-Type': TYPES[path.extname(p)] || 'application/octet-stream', 'Cache-Control': 'no-store' }); fs.createReadStream(p).pipe(res); }).listen(0);
-const PORT = server.address().port; const VQ = args.vertical ? 'vertical=1&' : '';   // --vertical: 9:16 TikTok/Shorts cut
+const PORT = server.address().port; const VQ = (args.vertical ? 'vertical=1&' : '') + (args.build ? `build=${args.build}&` : '') + (args.shots ? `shots=${args.shots}&` : '');   // --build <dir> --shots <module>: one Episode section   // --vertical: 9:16 TikTok/Shorts cut
 const LAUNCH = { args: ['--disable-dev-shm-usage', '--force-color-profile=srgb', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] };
 async function open(browser, qs = '') { const page = await browser.newPage({ viewport: { width: 1920, height: 1080 } }); page.on('pageerror', e => console.log('[pageerror]', e.message)); await page.goto(`http://localhost:${PORT}/player.html?${qs}`); await page.waitForFunction('window.READY===true||!!window.BOOT_ERROR', null, { timeout: 60000 }); const be = await page.evaluate('window.BOOT_ERROR'); if (be) throw new Error(be); const [w, h] = await page.evaluate('window.OUT'); await page.setViewportSize({ width: w, height: h }); return page; }
 const shot = (page, f, type = 'jpeg') => page.evaluate(i => window.renderFrame(i), f).then(() => page.screenshot({ type, ...(type === 'jpeg' ? { quality: 95 } : {}) }));
@@ -30,14 +30,14 @@ try {
   } else {
     const b0 = await chromium.launch(LAUNCH); const p0 = await open(b0, VQ); const total = await p0.evaluate('window.TOTAL_FRAMES'); await b0.close();
     const f0 = Math.round((+args.from || 0) * 24), f1 = args.to ? Math.min(total, Math.round(+args.to * 24)) : total;
-    const NW = +(args.workers || Math.max(1, os.cpus().length - 1)); const chunk = Math.ceil((f1 - f0) / NW); const parts = path.join(BUILD, 'parts'); fs.rmSync(parts, { recursive: true, force: true }); fs.mkdirSync(parts);
+    const NW = +(args.workers || Math.max(1, os.cpus().length - 1)); const chunk = Math.ceil((f1 - f0) / NW); const OUTD = args.build ? path.resolve(HERE, args.build) : BUILD; const parts = path.join(OUTD, 'parts'); fs.rmSync(parts, { recursive: true, force: true }); fs.mkdirSync(parts);
     let done = 0; const errs = new Set(); console.log(`frames ${f0}-${f1} on ${NW} workers`);
     const work = async (k) => { const a = f0 + k * chunk, b = Math.min(f1, a + chunk); if (a >= b) return null; const br = await chromium.launch(LAUNCH); const page = await open(br, VQ); const out = path.join(parts, `p${String(k).padStart(3, '0')}.mp4`);
       const ff = spawn('ffmpeg', ['-y', '-v', 'error', '-f', 'image2pipe', '-framerate', '24', '-i', '-', '-c:v', 'libx264', '-preset', 'medium', '-crf', '17', '-pix_fmt', 'yuv420p', '-r', '24', out], { stdio: ['pipe', 'inherit', 'inherit'] });
       for (let f = a; f < b; f++) { const img = await shot(page, f); if (!ff.stdin.write(img)) await new Promise(r => ff.stdin.once('drain', r)); if (++done % 90 === 0) console.log(`  ${done}/${f1 - f0}  ${el()}`); }
       (await page.evaluate('window.ERRORS')).forEach(e => errs.add(e)); ff.stdin.end(); await new Promise(r => ff.on('close', r)); await br.close(); return out; };
     const outs = (await Promise.all([...Array(NW)].map((_, k) => work(k)))).filter(Boolean); fs.writeFileSync(path.join(parts, 'list.txt'), outs.map(o => `file '${o}'`).join('\n'));
-    const out = path.join(BUILD, args.vertical ? (args.from || args.to ? 'vertical_preview.mp4' : 'vertical_silent.mp4') : (args.from || args.to ? 'preview.mp4' : 'video_silent.mp4'));
+    const out = path.join(args.build ? path.resolve(HERE, args.build) : BUILD, args.vertical ? (args.from || args.to ? 'vertical_preview.mp4' : 'vertical_silent.mp4') : (args.from || args.to ? 'preview.mp4' : 'video_silent.mp4'));
     await new Promise((res, rej) => spawn('ffmpeg', ['-y', '-v', 'error', '-f', 'concat', '-safe', '0', '-i', path.join(parts, 'list.txt'), '-c', 'copy', out], { stdio: 'inherit' }).on('close', c => (c ? rej(new Error('concat')) : res())));
     if (errs.size) console.log('scene errors:', [...errs].slice(0, 20)); console.log('done', out, el());
   }

@@ -61,3 +61,4 @@ export const SHOTS = {
   s24c: { set: 'rooftop', cam: C([0.3, 1.45, 2.6], [0.1, 1.35, 0], 0.06), cast: [card(SP, 'spidey', 0.1, 0, 'full', 1.0, t => ({ ...life(t, 48), pose: poseAt(t, [[0, 'rest'], [0.5, 'shrug']]), brow: 'raised', tilt: 0.08 + tilt(t, 0.02) }))] },
   s24b: { set: 'nedRoom', fx: 'portalSmall', cam: C([0.6, 1.42, 1.95], [0.6, 1.4, 0], 0.1), cast: [card(NE, 'nedB', 0.6, 0, 'bust', 1.6, t => ({ ...life(t, 44), pose: POSES.rest, brow: at(t, [[0, 'raised'], [1.2, 'smug']]), mouth: at(t, [[0, 'o'], [1.2, 'grin']]), look: at(t, [[0, [0.6, 0]], [1.2, [0, 0]]]), tilt: 0.07 }))] },
 };
+export { C, card, life, tilt, nedSeated };

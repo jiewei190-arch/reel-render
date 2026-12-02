@@ -1,10 +1,10 @@
 # Original synthesized bed + SFX for the Ned theory pilot (no samples). 4/4 at 104 bpm, light synth-pop in B minor -> D major for the payoff.
-import json, pathlib, numpy as np, soundfile as sf
+import json, os, pathlib, numpy as np, soundfile as sf
 from scipy.signal import lfilter
-HERE = pathlib.Path(__file__).resolve().parent; B = HERE.parent / "build"; SR = 44100
+HERE = pathlib.Path(__file__).resolve().parent; B = pathlib.Path(os.environ["BUILD"]).resolve() if os.environ.get("BUILD") else HERE.parent / "build"; SR = 44100
 TL = json.load(open(B / "tl.json")); TOTAL = TL["total"]; N = int(TOTAL * SR) + SR
 SH = {s["id"]: s for s in TL["shots"]}
-for s in TL["shots"]: SH.setdefault(s["line"], s)
+for s in TL["shots"]: SH.setdefault(s.get("line", s["id"]), s)
 rng = np.random.default_rng(5); hz = lambda m: 440 * 2 ** ((m - 69) / 12); lp = lambda x, a: lfilter([a], [1, a - 1], x)
 def tone(f, d, harm=(1, .5, .25), att=.01, rel=.2, vib=0):
     t = np.arange(int(d * SR)) / SR; ph = 2 * np.pi * f * t + (vib * np.sin(2 * np.pi * 5 * t) if vib else 0)
@@ -17,7 +17,8 @@ def add(buf, x, at, g=1.0, fades=False):
 BEAT = 60 / 104; BAR = BEAT * 4
 MINOR = [(59, [59, 62, 66]), (55, [55, 59, 62]), (62, [62, 66, 69]), (57, [57, 61, 64])]     # Bm G D A
 MAJOR = [(62, [62, 66, 69]), (57, [57, 61, 64]), (59, [59, 62, 66]), (55, [55, 59, 62])]     # D A Bm G
-t_recap, t_clue, t_counter, t_pay = SH["s08"]["start"], SH["s11"]["start"], SH["s18"]["start"], SH["s21"]["start"]
+PILOT = "s08" in SH   # Episode sections: one steady "clues"-level bed + per-shot SFX cues from tl.json ("sfx": [[name, at_s, gain], ...])
+t_recap, t_clue, t_counter, t_pay = (SH["s08"]["start"], SH["s11"]["start"], SH["s18"]["start"], SH["s21"]["start"]) if PILOT else (-2, -1, 1e9, 1e9)
 def section(t):
     if t < t_recap: return 'hook'
     if t < t_clue: return 'recap'
@@ -57,19 +58,23 @@ def crackle(d=1.2): x = noise(d) * (rng.uniform(0, 1, int(d * SR)) > .995); retu
 def fx(x, at, g): add(sfx, x, at, g, fades=True)
 def thwip(): tt = np.arange(int(.22 * SR)) / SR; f = 2600 * np.exp(-tt * 9) + 500; return (np.sin(2 * np.pi * np.cumsum(f) / SR) * .6 + lp(noise(.22), .5) * .4) * np.exp(-tt * 14)
 def keys(d): x = np.zeros(int(d * SR)); [add(x, tok(900 + 300 * rng.uniform()) * .5, t) for t in np.cumsum(rng.uniform(.07, .16, int(d / .1)))]; return x
-for sid in ("s05", "s16b"): fx(whoosh(.9), SH[sid]["start"] + .1, .2); fx(thwip(), SH[sid]["start"] + .35, .2)
-fx(thwip(), SH["s04b"]["start"] + .75, .22)
-for sid in ("s08a", "s08b", "s09a"): fx(shimmer(SH[sid]["end"] - SH[sid]["start"]), SH[sid]["start"], .2)
-s9 = SH["s09b"]; fx(lp(noise(.6), .3) * np.exp(-np.arange(int(.6 * SR)) / SR * 6), s9["start"] + .3, .4); fx(crackle(1.2), s9["start"] + .3, .5)
-for sid in ("s12a", "s12b", "s24a", "s24b"): s0 = SH[sid]; fx(shimmer(1.4) * 1.2 + crackle(1.4)[:int(1.4 * SR)] * .6, s0["start"] + .1, .22 if sid in ("s12a", "s12b") else .12)
-for sid, fr in (("s01b", .3), ("s03", .2), ("s06", .25), ("s14b", .5), ("s22", .3)): fx(tok(), SH[sid]["start"] + fr, .18)
-for sid in ("s14b", "s16a", "s23b"): s0 = SH[sid]; fx(keys(min(1.4, s0["end"] - s0["start"] - .4)), s0["start"] + .2, .1)
-s0 = SH["s15"]; [fx(np.sin(2 * np.pi * 1400 * np.arange(int(.08 * SR)) / SR) * np.exp(-np.arange(int(.08 * SR)) / SR * 30), s0["start"] + .4 + i * .55, .1) for i in range(4)]
-s0 = SH["s19b"]; fx(lp(noise(.15), .5) * np.exp(-np.arange(int(.15 * SR)) / SR * 30), s0["start"] + 1.2, .3)   # handshake clap
+FX = {"whoosh": lambda: whoosh(.9), "thwip": thwip, "shimmer": lambda: shimmer(1.4), "crackle": lambda: crackle(1.2), "tok": tok, "keys": lambda: keys(1.2)}
+for s0 in TL["shots"]:
+    for name, at, gn in s0.get("sfx", []): fx(FX[name](), s0["start"] + at, gn)
+for sid in ("s05", "s16b") if PILOT else (): fx(whoosh(.9), SH[sid]["start"] + .1, .2); fx(thwip(), SH[sid]["start"] + .35, .2)
+if PILOT:
+  fx(thwip(), SH["s04b"]["start"] + .75, .22)
+  for sid in ("s08a", "s08b", "s09a"): fx(shimmer(SH[sid]["end"] - SH[sid]["start"]), SH[sid]["start"], .2)
+  s9 = SH["s09b"]; fx(lp(noise(.6), .3) * np.exp(-np.arange(int(.6 * SR)) / SR * 6), s9["start"] + .3, .4); fx(crackle(1.2), s9["start"] + .3, .5)
+  for sid in ("s12a", "s12b", "s24a", "s24b"): s0 = SH[sid]; fx(shimmer(1.4) * 1.2 + crackle(1.4)[:int(1.4 * SR)] * .6, s0["start"] + .1, .22 if sid in ("s12a", "s12b") else .12)
+  for sid, fr in (("s01b", .3), ("s03", .2), ("s06", .25), ("s14b", .5), ("s22", .3)): fx(tok(), SH[sid]["start"] + fr, .18)
+  for sid in ("s14b", "s16a", "s23b"): s0 = SH[sid]; fx(keys(min(1.4, s0["end"] - s0["start"] - .4)), s0["start"] + .2, .1)
+  s0 = SH["s15"]; [fx(np.sin(2 * np.pi * 1400 * np.arange(int(.08 * SR)) / SR) * np.exp(-np.arange(int(.08 * SR)) / SR * 30), s0["start"] + .4 + i * .55, .1) for i in range(4)]
+  s0 = SH["s19b"]; fx(lp(noise(.15), .5) * np.exp(-np.arange(int(.15 * SR)) / SR * 30), s0["start"] + 1.2, .3)   # handshake clap
 # continuous city hum, faded up/down over 0.4 s around outdoor shots (no hard edges at cuts)
 amb = np.zeros(N)
 for s0 in TL["shots"]:
-    if any(s0["id"].startswith(x) for x in ("s04b", "s05", "s08c", "s10a", "s16b", "s18", "s23a", "s24c")): amb[int(s0["start"] * SR):int(s0["end"] * SR)] = 1
+    if s0.get("outdoor") or any(s0["id"].startswith(x) for x in ("s04b", "s05", "s08c", "s10a", "s16b", "s18", "s23a", "s24c")): amb[int(s0["start"] * SR):int(s0["end"] * SR)] = 1
 k = int(.4 * SR); amb = np.convolve(amb, np.ones(k) / k, 'same'); sfx += lp(lp(noise(N / SR), .03), .06)[:N] * 4 * amb * .08
 sf.write(B / "sfx.wav", (sfx * fade).astype(np.float32), SR)
 print("music + sfx", TOTAL)

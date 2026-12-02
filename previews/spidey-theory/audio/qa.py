@@ -3,7 +3,7 @@
 #  - voice-vs-ducked-music separation while speaking; limiter gain reduction
 #  - 20 ms click check at every shot boundary (max sample step vs the surrounding 200 ms)
 import json, pathlib, subprocess, re, os, numpy as np, soundfile as sf
-HERE = pathlib.Path(__file__).resolve().parent; ROOT = HERE.parent; B = ROOT / "build"
+HERE = pathlib.Path(__file__).resolve().parent; ROOT = HERE.parent; B = pathlib.Path(os.environ["BUILD"]).resolve() if os.environ.get("BUILD") else ROOT / "build"
 TL = json.load(open(B / "tl.json")); R = {}
 def ff(args): return subprocess.run(["ffmpeg", "-hide_banner", "-nostats", *args], capture_output=True, text=True).stderr
 e = ff(["-i", str(B / "mix.wav"), "-af", "ebur128=peak=true", "-f", "null", "-"]); tail = e[e.rfind("Summary:"):]
@@ -47,4 +47,4 @@ for r in json.load(open(B / "tighten.json")):
 R["pause_edit_points"] = {"n": len(ed), "loudest_dBFS": max(e["peak_dBFS_in_60ms"] for e in ed), "note": "every tightening cut sits in silence with a 25 ms equal-power crossfade"}
 R["duration_s"] = round(len(x) / sr, 3)
 json.dump(R, open(B / "audio_qa.json", "w"), indent=1); print(json.dumps(R, indent=1))
-subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", B / "mix.wav", "-filter_complex", "showwavespic=s=1920x360:colors=#d22a36|#2f5aa8:split_channels=0", "-frames:v", "1", ROOT / "audio_qa.png"], check=True)
+subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", B / "mix.wav", "-filter_complex", "showwavespic=s=1920x360:colors=#d22a36|#2f5aa8:split_channels=0", "-frames:v", "1", (B if os.environ.get("BUILD") else ROOT) / "audio_qa.png"], check=True)

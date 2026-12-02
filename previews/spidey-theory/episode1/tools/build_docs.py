@@ -5,7 +5,10 @@
 #   = set | characters | action / pose | camera | label        (one or more pictures for the paragraph above)
 # Timing estimate: 185 wpm + 0.65 s per [pause]. A paragraph's time is split across its pictures in proportion to the
 # words each covers (evenly by default); any picture longer than 2.8 s is split into extra cut-ins so every shot is 2.0-2.8 s.
-import re, pathlib, math
+import re, pathlib, math, os, json
+# env MEASURED=<json {"CH3:5": seconds}> replaces the 185-wpm estimate for those paragraphs (real narration timings);
+# env ROWS_OUT=<path> dumps the shot rows as JSON; env NO_DOCS=1 skips rewriting script.md / shotlist.md (used by section_tl.py)
+MEAS = json.load(open(os.environ['MEASURED'])) if os.environ.get('MEASURED') else {}
 HERE = pathlib.Path(__file__).resolve().parent.parent
 WPM, PAUSE, MAXS, MINS, TGT = 185, 0.65, 2.8, 2.0, 2.4
 src = (HERE / "src" / "ep1.txt").read_text().splitlines()
@@ -20,8 +23,8 @@ CUTIN = ["tighter: push-in on the speaker", "reaction cut-in: listener's face", 
 t = 0.0; rows = []; n = 0; tot_words = 0
 for ch in chapters:
     ch["start"] = t; k = 0
-    for p in ch["paras"]:
-        d = dur(p["text"]); tot_words += words(p["text"]); pics = p["pics"] or [["(same set)", "", "hold", "", ""]]
+    for pi, p in enumerate(ch["paras"]):
+        d = MEAS.get(f"{ch['id']}:{pi}", dur(p["text"])); tot_words += words(p["text"]); pics = p["pics"] or [["(same set)", "", "hold", "", ""]]
         share = d / len(pics)
         for pi, pic in enumerate(pics):
             m = max(1, math.ceil(share / MAXS - 1e-6)) if share > MAXS else 1
@@ -60,6 +63,8 @@ for ch in chapters:
     for r, v in zip(seg, d): r["t"] = tt; r["d"] = v; tt += v
     for q, r in enumerate(seg): r["id"] = f"{ch['id'].lower().replace(' ', '')}-{q + 1:03d}"
     rows[:] = rest + seg
+if os.environ.get('ROWS_OUT'): json.dump({'chapters': [{k: v for k, v in c.items() if k != 'paras'} for c in chapters], 'rows': rows}, open(os.environ['ROWS_OUT'], 'w'), indent=0)
+if os.environ.get('NO_DOCS'): raise SystemExit(0)
 mmss = lambda x: f"{int(x // 60)}:{x % 60:04.1f}"
 # ---- script.md
 S = ["# Episode 1: The ENTIRE History of Ned Leeds (narration script)", "",

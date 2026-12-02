@@ -1,6 +1,7 @@
 # build/vo.wav + music.wav + sfx.wav -> build/mix.wav at -14 LUFS (two-pass ffmpeg loudnorm), music ducked under the voice.
 import json, pathlib, subprocess
-B = pathlib.Path(__file__).resolve().parent.parent / "build"
+import os
+B = pathlib.Path(os.environ["BUILD"]).resolve() if os.environ.get("BUILD") else pathlib.Path(__file__).resolve().parent.parent / "build"
 FC = ("[0:a]aresample=48000,apad=whole_dur=TOTALDUR,highpass=f=70,acompressor=threshold=-24dB:ratio=2.5:attack=8:release=160:makeup=1,asplit=3[vo][sc][sc2];"
       "[1:a]aresample=48000,volume=1.0[mu];[mu][sc]sidechaincompress=threshold=0.015:ratio=8:attack=80:release=400:knee=4[duck];"
       "[2:a]aresample=48000,volume=0.22[fx0];[fx0][sc2]sidechaincompress=threshold=0.02:ratio=4:attack=15:release=300[fx];[vo][duck][fx]amix=inputs=3:normalize=0:weights=1 MW 0.75[m]")

@@ -1,9 +1,9 @@
 # ElevenLabs narration -> build/narr.wav with pauses tightened (cuts only inside silence, equal-power 25 ms crossfades, no time-stretch).
 # Intended beats ([pause] before "But what if…" and "So no.") are kept at ~0.65 s; other gaps > 0.5 s are cut to ~0.36 s.
-import json, pathlib, subprocess, numpy as np, soundfile as sf
-HERE = pathlib.Path(__file__).resolve().parent; ROOT = HERE.parent; B = ROOT / "build"; B.mkdir(exist_ok=True)
+import json, os, pathlib, subprocess, numpy as np, soundfile as sf   # env: BUILD=<dir> NARR=<mp3> (Episode sections); default = the pilot
+HERE = pathlib.Path(__file__).resolve().parent; ROOT = HERE.parent; B = pathlib.Path(os.environ["BUILD"]).resolve() if os.environ.get("BUILD") else ROOT / "build"; B.mkdir(parents=True, exist_ok=True)
 SR = 48000
-raw = subprocess.run(["ffmpeg", "-v", "error", "-i", str(HERE / "narration_clark.mp3"), "-ac", "1", "-ar", str(SR), "-f", "f32le", "-"], capture_output=True, check=True).stdout
+raw = subprocess.run(["ffmpeg", "-v", "error", "-i", os.environ.get("NARR") or str(HERE / "narration_clark.mp3"), "-ac", "1", "-ar", str(SR), "-f", "f32le", "-"], capture_output=True, check=True).stdout
 x = np.frombuffer(raw, np.float32).copy()
 hop = int(0.01 * SR); fr = np.sqrt(np.convolve(x ** 2, np.ones(hop) / hop, "same")[::hop] + 1e-12); db = 20 * np.log10(fr)
 sil = db < -48
@@ -14,12 +14,12 @@ while i < len(sil):
         while j < len(sil) and sil[j]: j += 1
         gaps.append((i * 0.01, j * 0.01)); i = j
     else: i += 1
-INTENDED = [21.0, 71.0]
+INTENDED = [21.0, 71.0] if not os.environ.get('NARR') else []   # sections: a [pause] beat is any original gap >= 0.9 s
 out = []; pos = 0.0; report = []; X = int(0.025 * SR)
 for a, b in gaps:
     d = b - a
     if a < 0.05 or b > len(x) / SR - 0.05 or d < 0.5: continue
-    tgt = 0.65 if any(abs(a - t) < 0.6 for t in INTENDED) else 0.36
+    tgt = 0.65 if (any(abs(a - t) < 0.6 for t in INTENDED) or (os.environ.get('NARR') and d >= 0.9)) else 0.36
     if d <= tgt + 0.02: continue
     keepA = a + tgt / 2; keepB = b - tgt / 2          # >= 0.18 s of silence kept on each side of every word
     out.append((pos, keepA)); pos = keepB; report.append({"at": round(a, 2), "was": round(d, 2), "now": tgt})
