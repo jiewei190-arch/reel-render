@@ -42,7 +42,15 @@ function plane(setName, name, w, h, px = 1024) {
   const m = new THREE.Mesh(new THREE.PlaneGeometry(w, h), new THREE.MeshBasicMaterial({ map: tx, transparent: true, toneMapped: false, depthWrite: false, fog: false }));
   m.userData = { cv, tx, w, h }; m.renderOrder = 5; I().sets[setName].scene.add(m); reg[name] = m; return m;
 }
-function show(setName, camPos, list) {   // list: [{ n, w, h, px, pos, face, rot, scale, draw(k2d, W, H) }]
+// 9:16 only: the shared player centres the hook at 46% of the width and does not shrink a long line, so "learned the secret 📺"
+// ran off the left edge. Cap the hook font's width (canvas fillText maxWidth condenses the glyphs) - only for the 118px hook font.
+let hookFix = false;
+function fixHook() { if (hookFix || !V) return; hookFix = true; const k = I().ctx, MW = 880, isHook = () => /^118px Lilita/.test(k.font);
+  const mt = k.measureText.bind(k), ft = k.fillText.bind(k), st = k.strokeText.bind(k);
+  k.measureText = s => { const m = mt(s); if (!isHook() || m.width <= MW) return m; return { width: MW, actualBoundingBoxAscent: m.actualBoundingBoxAscent, actualBoundingBoxDescent: m.actualBoundingBoxDescent }; };
+  k.fillText = (s, x, y, w) => (isHook() ? ft(s, x, y, Math.min(w ?? MW, MW)) : w === undefined ? ft(s, x, y) : ft(s, x, y, w));
+  k.strokeText = (s, x, y, w) => (isHook() ? st(s, x, y, Math.min(w ?? MW, MW)) : w === undefined ? st(s, x, y) : st(s, x, y, w)); }
+function show(setName, camPos, list) { fixHook();   // list: [{ n, w, h, px, pos, face, rot, scale, draw(k2d, W, H) }]
   const reg = OV[setName] || {}; const keep = new Set(list.map(o => o.n)); for (const [n, m] of Object.entries(reg)) if (!keep.has(n)) m.visible = false;
   for (const o of list) { const m = plane(setName, o.n, o.w, o.h, o.px); m.visible = true; m.position.set(...o.pos); if (o.face !== false) m.lookAt(...camPos); else m.rotation.set(...(o.rot || [0, 0, 0]));
     if (o.spin) m.rotateY(o.spin); m.scale.setScalar((o.scale ?? 1) * o.w / m.userData.w); m.material.opacity = o.opacity ?? 1;
@@ -107,7 +115,7 @@ function screen(mode, t) {
 // ---------- graphic cards on the void stage ----------
 const VW = V ? 2.15 : 4.8;   // usable card width at the void camera distance (16:9 vs 9:16)
 function chapterCard(t) {
-  return [{ n: 'chap', w: VW, h: VW * 0.5625, pos: [0, 1.55, 0], scale: pop(t / 0.35), draw: (k, W, H) => {
+  return [{ n: 'chap', w: VW, h: VW * 0.5625, pos: [0, V ? 1.45 : 1.55, 0], scale: V ? pop(0.6 + 0.4 * t / 0.35) : pop(t / 0.35), draw: (k, W, H) => {
     const s = W / 1024; tagBox(k, 40 * s, 70 * s, W - 80 * s, H - 150 * s, 60 * s);
     txt(k, 'chapter 5', W / 2, H * 0.3, 80 * s, RED); txt(k, 'the whole world', W / 2, H * 0.5, 120 * s); txt(k, 'finds out', W / 2, H * 0.69, 120 * s);
     const n = Math.max(0, 1 - t / 0.5); if (n > 0) { k.save(); k.globalAlpha = n; staticNoise(k, W, H, 1, Math.floor(t * 24)); k.restore(); }
@@ -149,7 +157,7 @@ function cosmic(t, T, cp) {
   const L = [{ n: 'sky', w: 24, h: 13.5, pos: [0, 2.4, -3.0], face: false, opacity: dark, draw: (k, W, H) => { const g = k.createRadialGradient(W / 2, H * 0.45, 20, W / 2, H * 0.45, W * 0.6); g.addColorStop(0, '#3a2a7a'); g.addColorStop(1, '#0e0a24'); k.fillStyle = g; k.fillRect(0, 0, W, H);
       for (let i = 0; i < 260; i++) { const x = (Math.sin(i * 12.9898) * 43758.5453 % 1 + 1) % 1, y = (Math.sin(i * 78.233) * 12345.678 % 1 + 1) % 1, r = 1 + (i % 7 === 0 ? 3 : 1.2), tw = 0.5 + 0.5 * Math.sin(T * 3 + i);
         k.fillStyle = `rgba(255,${230 + (i % 3) * 8},${200 + (i % 5) * 10},${0.4 + 0.6 * tw})`; k.beginPath(); k.arc(x * W, y * H, r, 0, 7); k.fill(); } } },
-    { n: 'tag', w: V ? 1.9 : 2.6, h: (V ? 1.9 : 2.6) * 0.42, pos: [0, 1.6, 0.4], spin: T < S0['ch5-025b'] ? (1 - eo(t / 1.4)) * Math.PI * 4 : Math.sin(T * 1.2) * 0.25, draw: (k, W, H) => { const s = W / 1024; k.save(); k.translate(W / 2, H / 2); k.rotate(-0.05); tagBox(k, -440 * s, -150 * s, 880 * s, 300 * s, 80 * s); txt(k, 'ned leeds', 30 * s, -10 * s, 170 * s); k.restore(); } }];
+    { n: 'tag', w: V ? 1.45 : 2.6, h: (V ? 1.45 : 2.6) * 0.42, pos: [0, 1.6, 0.4], spin: T < S0['ch5-025b'] ? (1 - eo(t / 1.4)) * Math.PI * 4 : Math.sin(T * 1.2) * 0.25, draw: (k, W, H) => { const s = W / 1024; k.save(); k.translate(W / 2, H / 2); k.rotate(-0.05); tagBox(k, -440 * s, -150 * s, 880 * s, 300 * s, 80 * s); txt(k, 'ned leeds', 30 * s, -10 * s, 170 * s); k.restore(); } }];
   for (let i = 0; i < 9; i++) { const a = i / 9 * Math.PI * 2 + T * 0.4, r = 1.6 + (i % 3) * 0.5, kk = cl((T - wordAt(/cosmic/, 66) + 0.4 - i * 0.06) / 0.3);
     if (kk > 0) L.push({ n: 'star' + i, w: 0.5, h: 0.5, px: 128, pos: [Math.cos(a) * r * (V ? 0.45 : 1), 1.6 + Math.sin(a) * r * 0.6, 0.2], scale: pop(kk) * (0.6 + (i % 3) * 0.3), draw: (k, W, H) => { k.translate(W / 2, H / 2); k.rotate(T); k.fillStyle = i % 2 ? YEL : CREAM; k.beginPath(); for (let j = 0; j < 10; j++) { const rr = j % 2 ? W * 0.18 : W * 0.46, aa = j / 10 * Math.PI * 2; k.lineTo(Math.cos(aa) * rr, Math.sin(aa) * rr); } k.fill(); } }); }
   return L;
@@ -239,9 +247,9 @@ export const SHOTS = {
   // 015 Peter, MJ and Ned open them at the same time
   'ch5-015': S('kitchen', C([0.3, 1.6, 3.2], [0.0, 1.3, -0.3], 0.06, 42), { id: 'ch5-015', camV: C([0.0, 1.6, 3.4], [0.0, 1.35, -0.3], 0.06, 46),
     setup: () => I().sets.kitchen.refs.envelopes.forEach(e => e.visible = false),
-    cast: [card(PE, 'peterK', -0.85, -0.3, 'counter', 1.0, t => ({ ...life(t, 78), pose: POSES.hold, prop: 'scroll', brow: at(t, [[0, 'raised'], [1.6, 'worried']]), mouth: at(t, [[0, 'flat'], [1.6, 'frown']]), look: [0.1, 0.5], turn: 0.25 })),
-      card(MJ, 'mjK', 0.85, -0.3, 'counter', 1.0, t => ({ ...life(t, 79), pose: POSES.hold, prop: 'scroll', brow: at(t, [[0, 'neutral'], [1.7, 'sad']]), mouth: 'flat', look: [-0.1, 0.5], turn: -0.25, flip: true })),
-      card(NE, 'nedK', 0.0, -0.6, 'counter', 1.0, t => ({ ...life(t, 80), pose: POSES.hold, prop: 'scroll', brow: at(t, [[0, 'raised'], [1.8, 'worried']]), mouth: at(t, [[0, 'grin'], [1.8, 'flat']]), look: [0, 0.5] }))] }),
+    cast: [card(NE, 'nedK', 0.0, -0.6, 'counter', 1.0, t => ({ ...life(t, 80), pose: POSES.hold, prop: 'scroll', brow: at(t, [[0, 'raised'], [1.8, 'worried']]), mouth: at(t, [[0, 'grin'], [1.8, 'flat']]), look: [0, 0.5] })),
+      card(PE, 'peterK', -0.85, -0.3, 'counter', 1.0, t => ({ ...life(t, 78), pose: POSES.hold, prop: 'scroll', brow: at(t, [[0, 'raised'], [1.6, 'worried']]), mouth: at(t, [[0, 'flat'], [1.6, 'frown']]), look: [0.1, 0.5], turn: 0.25 })),
+      card(MJ, 'mjK', 0.85, -0.3, 'counter', 1.0, t => ({ ...life(t, 79), pose: POSES.hold, prop: 'scroll', brow: at(t, [[0, 'neutral'], [1.7, 'sad']]), mouth: 'flat', look: [-0.1, 0.5], turn: -0.25, flip: true }))] }),
   // 016 Ned reads; his face falls -> folds the letter, quiet
   'ch5-016': S('kitchen', C([0.15, 1.45, 1.9], [0.0, 1.42, -0.2], 0.06, 36), { id: 'ch5-016', camV: C([0.0, 1.45, 2.0], [0.0, 1.42, -0.2], 0.06, 38),
     cast: [card(NE, 'nedK2', 0.0, -0.2, 'bust', 1.6, t => ({ ...life(t, 81), pose: poseAt(t, [[0, 'hold'], [1.5, 'rest']]), prop: t < 1.5 ? 'scroll' : undefined, brow: at(t, [[0, 'raised'], [0.8, 'sad']]), browAmt: 1.2, mouth: at(t, [[0, 'smile'], [0.8, 'frown']]), look: at(t, [[0, [0, 0.6]], [1.5, [0.4, 0.3]]]), tilt: at(t, [[0, 0.03], [0.8, -0.07]]) + tilt(t, 0.015) }))] }),
@@ -250,7 +258,7 @@ export const SHOTS = {
     cast: [card(NE, 'nedK3', 0.0, -0.2, 'face', 1.6, t => ({ ...life(t, 82), pose: POSES.rest, brow: 'sad', mouth: 'frown', look: [0.5, 0.35], tilt: -0.07 + tilt(t, 0.015) }))] }),
   // 017 the essay page, cursor blinking after "weaknesses:" (Ned beside it)
   'ch5-017': S('void', C([0, 1.6, 4.6], [0, 1.45, 0], 0.06, 40), { id: 'ch5-017', camV: C([0, 1.55, 4.6], [0, 1.45, 0], 0.06, 42),
-    fx: t => [essay(sec('ch5-017') + t, V ? [0, 2.1, -0.4] : [0.75, 1.55, -0.3], V ? 1.3 : 2.1)],
+    fx: t => [essay(sec('ch5-017') + t, V ? [0, 2.0, -0.4] : [0.75, 1.55, -0.3], V ? 1.9 : 2.1)],
     cast: [card(NE, 'nedV', V ? 0 : -1.0, 0.8, 'full', 0.8, t => ({ ...life(t, 83), pose: poseAt(t, [[0, 'chin'], [1.6, 'finger']]), brow: at(t, [[0, 'neutral'], [1.6, 'raised']]), mouth: at(t, [[0, 'flat'], [1.6, 'grin']]), look: V ? [0, -0.6] : [0.7, 0], turn: 0.2 }), V ? { y: -0.55, scale: 0.85 } : {})] }),
   // 018 cut-in: Ned's face while the page types "weaknesses: my best friend is…"
   'ch5-018': S('void', C([-0.15, 1.5, 1.6], [-0.2, 1.47, 0], 0.05, 36), { id: 'ch5-018', camV: C([0.0, 1.5, 1.6], [0.0, 1.47, 0], 0.05, 36),
@@ -261,7 +269,7 @@ export const SHOTS = {
     fx: t => [essay(sec('ch5-018b') + t, V ? [0, 1.6, -0.4] : [0.75, 1.5, -0.3], V ? 1.25 : 1.75)] }),
   // 019 checklist: "wore the suit ✗ fought mysterio ✗"
   'ch5-019': S('void', C([0, 1.6, 4.8], [0, 1.45, 0], 0.06, 40), { id: 'ch5-019', camV: C([0, 1.55, 4.8], [0, 1.45, 0], 0.06, 42),
-    fx: t => [checklist(sec('ch5-019') + t, V ? [0, 2.15, -0.4] : [0.75, 1.5, -0.3], V ? 2.0 : 2.7)],
+    fx: t => [checklist(sec('ch5-019') + t, V ? [0, 2.05, -0.4] : [0.75, 1.5, -0.3], V ? 2.5 : 2.7)],
     cast: [card(NE, 'nedV', V ? 0 : -1.7, 0.3, 'full', 0.8, t => ({ ...life(t, 85), pose: POSES.palms, brow: 'raised', mouth: 'o', look: V ? [0, -0.6] : [0.7, -0.1], turn: 0.2 }), V ? { y: -0.6, scale: 0.85 } : {})] }),
   // 020 reverse angle: Ned turns to us, palms up (the list behind him)
   'ch5-020': S('void', C([-0.3, 1.75, 2.6], [-0.1, 1.55, -0.4], 0.06, 40), { id: 'ch5-020', camV: C([0.0, 1.75, 2.7], [0.0, 1.6, -0.4], 0.06, 42),
@@ -269,7 +277,7 @@ export const SHOTS = {
     cast: [card(NE, 'nedV3', V ? 0 : -0.55, 0.0, 'bust', 1.5, t => ({ ...life(t, 86), pose: poseAt(t, [[0, 'rest'], [0.4, 'palms']]), brow: at(t, [[0, 'raised'], [1.0, 'worried']]), mouth: at(t, [[0, 'o'], [1.0, 'flat']]), look: [0, 0], tilt: tilt(t, 0.03) }), V ? { y: -0.3 } : {})] }),
   // 021 last line: "was peter's friend ✓" (+ "cost: dream school")
   'ch5-021': S('void', C([0, 1.6, 4.8], [0, 1.45, 0], 0.05, 40), { id: 'ch5-021', camV: C([0, 1.55, 4.8], [0, 1.45, 0], 0.05, 42),
-    fx: t => [checklist(sec('ch5-021') + t, V ? [0, 2.15, -0.4] : [0.75, 1.5, -0.3], V ? 2.0 : 2.7)],
+    fx: t => [checklist(sec('ch5-021') + t, V ? [0, 2.05, -0.4] : [0.75, 1.5, -0.3], V ? 2.5 : 2.7)],
     cast: [card(NE, 'nedV', V ? 0 : -1.7, 0.3, 'full', 0.8, t => ({ ...life(t, 87), pose: poseAt(t, [[0, 'rest'], [0.9, 'shrug']]), brow: at(t, [[0, 'raised'], [0.9, 'sad']]), mouth: at(t, [[0, 'smile'], [0.9, 'flat']]), look: V ? [0, -0.6] : [0.6, 0], turn: 0.2 }), V ? { y: -0.6, scale: 0.85 } : {})] }),
   // 022 Ned puts the letter down, shrugs bravely
   'ch5-022': S('kitchen', C([0.35, 1.55, 2.5], [0.0, 1.3, -0.4], 0.07, 40), { id: 'ch5-022', camV: C([0.0, 1.55, 2.6], [0.0, 1.35, -0.4], 0.07, 42),
