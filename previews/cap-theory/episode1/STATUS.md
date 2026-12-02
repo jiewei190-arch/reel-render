@@ -23,11 +23,11 @@ Built 2026-12-02 on this PC (RTX 4060). Nothing is uploaded or scheduled.
 | `tiktok/part09.mp4` | 1080x1920 | 71.63 s | -14.0 LUFS | -1.7 dBTP | 7.6 MB | `64c93f5a6ea675ec14b6223aa39a5c379889a6304f083a48a2a5786c8d1b35cd` |
 | `tiktok/part10.mp4` | 1080x1920 | 95.42 s | -14.2 LUFS | -1.6 dBTP | 11.4 MB | `f35c12e75ec933a6fc72d60e26374db9a1d30ec0d7095cb8b323db1479d7aa6b` |
 | `tiktok/part11.mp4` | 1080x1920 | 73.55 s | -14.0 LUFS | -1.4 dBTP | 8.5 MB | `a6a88f46e3f3582a61a266924829522f8290fc3e99a48b9c3a72a65789b18823` |
-| `shorts/short01_three-theories.mp4` | 1080x1920 | 48.67 s | -14.0 LUFS | -1.8 dBTP | 5.3 MB | `9515206d61ee16f4c0a2ec71854c63397b3b6bc5ecdc455f24a9f2dfcb744878` |
+| `shorts/short01_three-theories.mp4` | 1080x1920 | 48.67 s | -14.0 LUFS | -1.8 dBTP | 5.3 MB | `97445ac6f8292f91baa5e5114e3fd9401d3f82060b43525ae37f4196d1cc8480` |
 | `shorts/short02_old-steve.mp4` | 1080x1920 | 41.75 s | -14.2 LUFS | -2.0 dBTP | 4.2 MB | `0d9b15f8b36c13805a83a1a9b55c93f3334892e597df55b030302b4ecd085174` |
 | `shorts/short03_will-return.mp4` | 1080x1920 | 46.71 s | -14.0 LUFS | -2.1 dBTP | 5.2 MB | `308a00f046c5ebc65e966535dc6354340d0f199b538cdbabd86b4ab446136a4b` |
 | `shorts/short04_two-answers.mp4` | 1080x1920 | 45.54 s | -13.7 LUFS | -2.0 dBTP | 5.4 MB | `00db94f58105f121257f48dbaa3e4db520d3df6cc2c672ba44dd0424da27dcd3` |
-| `shorts/short05_tva-delete.mp4` | 1080x1920 | 45.50 s | -13.9 LUFS | -2.1 dBTP | 5.3 MB | `130c2043c310ce1ea4e9aabb8424c4a472e19b94ea7af391c28c3bc65da782d0` |
+| `shorts/short05_tva-delete.mp4` | 1080x1920 | 45.46 s | -13.9 LUFS | -2.1 dBTP | 5.2 MB | `6fa14f6ce1ab958e4ffab976dd70aead57588312ba371ee66912d85808d9bc56` |
 | `shorts/short06_ending-no-sense.mp4` | 1080x1920 | 39.50 s | -14.5 LUFS | -1.9 dBTP | 4.4 MB | `a7bf9118d374850cf2187e9fc013529d1ce1b2a29769fac59b2841ddbea1210e` |
 | `shorts/short07_lose-the-shield.mp4` | 1080x1920 | 38.00 s | -14.0 LUFS | -2.2 dBTP | 4.8 MB | `ca09bf04f80ccd66ad4f533900bb8b218ecae6ea308e9b764effccb88c1c172b` |
 | `shorts/short08_darkest-day.mp4` | 1080x1920 | 34.75 s | -14.1 LUFS | -2.1 dBTP | 4.9 MB | `633b0469015ef1a8751eedb0f712375f0e3c1abb8f980c42f97848967b45d578` |

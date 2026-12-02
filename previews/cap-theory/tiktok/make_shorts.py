@@ -59,9 +59,13 @@ for sid, slug, sec, a, b, hook, title, desc in SHORTS:
     if sid in want:
         if not src.exists(): print(f"short {sid}: waiting for {src.name}"); md.append(row); continue
         png = OUT / f".hook{sid:02d}.png"; hook_png(hook, png, cover=s0 < 2.8); D = s1 - s0
-        fc = f"[1:v]format=rgba,fade=out:st=2.3:d=0.25:alpha=1[h];[0:v][h]overlay=0:0:eof_action=pass,format=yuv420p[v];[0:a]afade=in:st=0:d=0.01,afade=out:st={D - 0.15:.3f}:d=0.15[a]"
-        subprocess.run(["ffmpeg", "-y", "-v", "error", "-ss", f"{s0:.3f}", "-t", f"{D:.3f}", "-i", str(src), "-loop", "1", "-t", "2.6", "-i", str(png), "-filter_complex", fc, "-map", "[v]", "-map", "[a]",
+        card = [x for x in tl["shots"] if x["id"].endswith("-001")]; cend = card[0]["end"] - poff + 1 / 24 if card and sec != "coldopen" and a > 0 else 0
+        hold = max(0.0, cend - s0)   # no chapter card in a Short: hold the first frame after the card while the voice starts on its first word
+        # held still = a frame 0.08 s after the card, once the caption has moved past the chapter title words
+        vin = (f"[0:v]trim=start={hold:.4f},setpts=PTS-STARTPTS[m];[2:v]trim=end_frame=1,loop=loop={round(hold * 24) - 1}:size=1,setpts=N/24/TB,fps=24[st];[st][m]concat=n=2:v=1:a=0[b];") if hold > 0 else "[0:v]null[b];"
+        fc = vin + f"[1:v]format=rgba,fade=out:st=2.3:d=0.25:alpha=1[h];[b][h]overlay=0:0:eof_action=pass,format=yuv420p[v];[0:a]afade=in:st=0:d=0.01,afade=out:st={D - 0.15:.3f}:d=0.15[a]"
+        subprocess.run(["ffmpeg", "-y", "-v", "error", "-ss", f"{s0:.3f}", "-t", f"{D:.3f}", "-i", str(src), "-loop", "1", "-t", "2.6", "-i", str(png), *(["-ss", f"{cend + 0.08:.3f}", "-t", "0.2", "-i", str(src)] if hold > 0 else []), "-filter_complex", fc, "-map", "[v]", "-map", "[a]",
                         "-c:v", "libx264", "-preset", "slow", "-tune", "animation", "-crf", "23", "-r", "24", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-movflags", "+faststart", str(out)], check=True)
-        png.unlink(); print(f"short {sid}: {out.name} {dur(out):.1f}s from part{part:02d} {s0:.2f}-{s1:.2f}")
+        png.unlink(); print(f"short {sid}: {out.name} {dur(out):.1f}s from part{part:02d} {s0:.2f}-{s1:.2f} hold {hold:.2f}s")
     md.append(row)
 (EP / "shorts" / "SHORTS.md").write_text("\n".join(md) + "\n")
