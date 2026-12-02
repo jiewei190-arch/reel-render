@@ -21,6 +21,7 @@ try {
   const renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true, alpha: true }); renderer.setSize(OW * SS, OH * SS, false); renderer.setPixelRatio(1);
   renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadowMap; renderer.outputColorSpace = THREE.SRGBColorSpace;
   renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 1.12;
+  renderer.domElement.addEventListener('webglcontextlost', () => { window.CTX_LOST = true; window.ERRORS.push('webgl context lost'); });   // GPU process killed (e.g. OOM): frames would be stale
   const cardScene = new THREE.Scene();   // close-ups: puppets rendered crisp on top of a softly blurred set (depth of field)
   const layer = document.createElement('canvas'); layer.width = OW; layer.height = OH; const lctx = layer.getContext('2d');
   const bloomC = document.createElement('canvas'); bloomC.width = OW / 4; bloomC.height = OH / 4; const bctx = bloomC.getContext('2d');
@@ -132,7 +133,7 @@ try {
     function hook(tv) { if (tv >= HOOK_T + 0.25) return; const k = Math.min(1, 0.6 + tv / 0.25 * 0.4),   // already readable on frame 1
       out = Math.max(0, Math.min(1, (HOOK_T + 0.25 - tv) / 0.25)), b = 1 + 2.4 * Math.pow(k - 1, 3) + 1.4 * Math.pow(k - 1, 2);
       ctx.save(); ctx.globalAlpha = out; ctx.translate(OW * 0.46, OH * 0.17); ctx.rotate(-0.03); ctx.scale(b, b); ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
-      const lines = HOOK_LINES; ctx.font = '118px Lilita, "Noto Color Emoji"'; const w = Math.max(...lines.map(l => ctx.measureText(l).width)) + 90, h = 2 * 132 + 70;
+      const lines = HOOK_LINES; ctx.font = '118px Lilita, "Noto Color Emoji"'; const w = Math.max(...lines.map(l => ctx.measureText(l).width)) + 90, h = 2 * 132 + 70; { const fit = Math.min(1, OW * 0.84 / w); ctx.scale(fit, fit); }   // long hooks shrink to fit the 9:16 frame
       ctx.shadowColor = 'rgba(20,8,4,.55)'; ctx.shadowBlur = 26; ctx.shadowOffsetY = 10; ctx.fillStyle = '#fbf0d8'; ctx.beginPath(); ctx.roundRect(-w / 2, -h / 2, w, h, 44); ctx.fill(); ctx.shadowColor = 'transparent';
       ctx.fillStyle = '#e8d6b0'; ctx.beginPath(); ctx.roundRect(-w / 2, h / 2 - 34, w, 34, [0, 0, 44, 44]); ctx.fill(); ctx.fillStyle = '#c8322e'; ctx.beginPath(); ctx.arc(-w / 2 + 44, -h / 2 + 44, 13, 0, 7); ctx.fill();
       lines.forEach((l, i) => { const y = (i - 0.5) * 132 - 12; ctx.lineWidth = 12; ctx.strokeStyle = '#3a1a12'; ctx.lineJoin = 'round'; if (i === 0) { ctx.fillStyle = '#3a1a12'; ctx.fillText(l, 0, y); } else { ctx.fillStyle = '#d22a36'; ctx.fillText(l, 0, y); } });
