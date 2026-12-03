@@ -1,4 +1,4 @@
-STATE: style-frames
+STATE: paused
 
 # HUMAN FILE: style frames (awaiting the owner's pick)
 The frame-1 test uses the case tag "HUMAN FILE #001", the date stamp "03 DEC 2026" and the placeholder hook "Scientists found a brand-new organ hiding in your throat", in three looks at 1080x1920:
@@ -12,3 +12,6 @@ The subject is an anonymous, generic anatomy model (`engine/anatomy.js`), a laye
 - The hook and date are placeholders for the style test, and each frame says so.
 - Render with `node tools/still.mjs A,B,C 1.5`.
 - Zero credits used. Nothing has been uploaded. No episode will be built until a look is picked.
+
+## PAUSED (2026-12-03)
+The owner passed on all three looks and wants a recurring adult host character instead. The work is paused as-is, waiting for a character brief from MAIN.
