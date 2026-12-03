@@ -1,4 +1,15 @@
-STATE: proof-ready
+STATE: shorts-ready
+
+## Shorts: done (2026-12-03 02:50 UTC)
+All 12 are rendered with the upgraded character rig in `shorts/S01–S12_*.mp4`:
+- 1080×1920, 30 fps CFR, H.264 High
+- 38–52 s each
+- -14 LUFS, true peak ≤ -1 dBTP
+- hook on frame 1, yellow captions, loop-clean ending
+
+Titles and descriptions are in `SHORTS.md`. Nothing has been uploaded.
+
+Next: the long-form 16:9 1080p at full quality (rendering now), then the TikTok parts.
 
 # Fortnite explainer: "The ENTIRE History of Fortnite (Before It Ends)"
 Checked 2026-12-02.
