@@ -1,4 +1,19 @@
-STATE: shorts-ready
+STATE: ready
+
+## All deliverables done (2026-12-03 08:40 UTC). Nothing has been uploaded.
+| Deliverable | Where | Specs |
+|---|---|---|
+| 12 Shorts | `shorts/S01–S12_*.mp4` (copy: `SHORTS.md`) | 1080×1920 30 fps, 38–52 s each |
+| Long-form | `longform/segments/*.mp4`; run `bash longform/join.sh` to rebuild `fortnite_history_longform.mp4` | 16:9 1080p30, 944.7 s, 28,339 frames, 0 irregular frame gaps, -14.4 LUFS, TP -1.1 dBTP. Subtitles: `longform/fortnite_history_longform.srt` |
+| 12 TikTok parts | `tiktok/Part_01–12_*.mp4` (hooks and titles: `tiktok_parts.json`) | 1080×1920 30 fps, one per chapter, 36–149 s |
+
+- **Long-form split:** GitHub rejects files over 100 MB, so the 713 MB long-form is stored as 10 stream-copied segments. Rejoining them is lossless: the decoded video MD5 is identical to the original render.
+- **TikTok parts:** each has a "PART N" tag, a hook on frame 1, yellow 1–3 word captions below the video, and an end card naming the next part.
+- **Whisper check of the final mix** (`audio/build/mix_full.wav`, faster-whisper small.en):
+  - 2,361 of 2,561 script words match exactly (92.2%).
+  - Every remaining difference is either numerals ("2017" for "twenty seventeen", "8 3" for "eight point three") or a speech-recognition mishearing ("m m" for Eminem, "response" for respawns).
+  - No missing or extra lines, and no spoken "[pause]".
+- **Recheck after the event:** S10–S12, TikTok Part 11 and long-form CH11 were written before Dec 5. Recheck the performer, Captain X and the Infinite details if posting after the event.
 
 ## Shorts: done (2026-12-03 02:50 UTC)
 All 12 are rendered with the upgraded character rig in `shorts/S01–S12_*.mp4`:
