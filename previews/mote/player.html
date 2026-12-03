@@ -29,6 +29,10 @@ try {
   const cards = new Map(); const getCard = (a) => { const k = a.key + '|' + a.region.join(','); if (!cards.has(k)) cards.set(k, new Card(a.region, { height: a.height, res: a.res })); const c = cards.get(k); if (Math.abs(c.res - a.res) > 1e-3) c.setRes(a.res); return c; };
   const glows = []; const glowPool = (i, color) => { if (!glows[i]) { glows[i] = glowSprite(color, 1, 0.9); glows[i].renderOrder = 10; } glows[i].material.color.set(color); return glows[i]; };
   const v3 = new THREE.Vector3();
+  // drawn sprites: animated canvas paintings (bespoke subject art) on camera-facing planes; pivot at (ax, ay) of the canvas (0..1)
+  const sprites = new Map(); function getSprite(o) { const k = o.key; if (!sprites.has(k)) { const cv = document.createElement('canvas'); cv.width = Math.min(2048, Math.round(o.w * o.px)); cv.height = Math.min(2048, Math.round(o.h * o.px)); const tex = new THREE.CanvasTexture(cv); tex.colorSpace = THREE.SRGBColorSpace;
+      const geo = new THREE.PlaneGeometry(o.w, o.h); geo.translate(o.w * (0.5 - (o.ax ?? 0.5)), o.h * ((o.ay ?? 0.5) - 0.5), 0); const m = new THREE.Mesh(geo, new THREE.MeshBasicMaterial({ map: tex, transparent: true, depthWrite: false, toneMapped: false, side: THREE.DoubleSide, fog: o.fog ?? true }));
+      m.userData = { cv, tex }; sprites.set(k, m); } return sprites.get(k); }
   window.renderFrame = async (f) => {
     const t0 = performance.now(); const T = f / TL.FPS; const sh = TL.frameAt(T, { V });
     const set = getSet(sh.set); set.update(T, sh.setState || {});
@@ -36,6 +40,9 @@ try {
     const shown = []; for (const c of cards.values()) c.group.parent?.remove(c.group);
     for (const a of sh.actors) { const c = getCard(a); await c.draw(a.svg, a.flip); c.group.position.set(a.x, a.y || 0, a.z); c.group.rotation.set(0, a.face ?? Math.atan2(camera.position.x - a.x, camera.position.z - a.z), a.roll || 0); c.group.scale.setScalar(a.scale || 1);
       c.shadow.visible = a.shadow !== false; c.shadow.scale.set(a.shadowW || 0.3, (a.shadowW || 0.3) * 0.32, 1); c.mesh.material.color.set(a.tint || '#ffffff'); c.group.updateMatrixWorld(true); shown.push({ a, c }); set.scene.add(c.group); }
+    for (const m of sprites.values()) m.parent?.remove(m);
+    for (const o of (sh.sprites || [])) { const m = getSprite(o); const { cv, tex } = m.userData; const k = cv.getContext('2d'); k.setTransform(1, 0, 0, 1, 0, 0); k.clearRect(0, 0, cv.width, cv.height); o.draw(k, cv.width, cv.height); tex.needsUpdate = true;
+      m.position.set(...o.p); m.rotation.set(0, o.face ?? Math.atan2(camera.position.x - o.p[0], camera.position.z - o.p[2]), o.roll || 0); m.scale.setScalar(o.scale || 1); m.material.opacity = o.opacity ?? 1; m.renderOrder = o.order || 0; set.scene.add(m); }
     glows.forEach(g => g.parent?.remove(g)); (sh.glows || []).forEach((gl, i) => { const s = glowPool(i, gl.color); let p;
       if (gl.actor !== undefined) { const o = shown[gl.actor]; const [ax, ay] = gl.anchor; v3.set((o.a.flip ? -ax : ax) * o.c.k, -ay * o.c.k, 0.06); p = o.c.group.localToWorld(v3.clone()); } else p = new THREE.Vector3(...gl.p);
       s.position.copy(p); s.scale.setScalar(gl.size); s.material.opacity = gl.opacity ?? 0.9; set.scene.add(s); });

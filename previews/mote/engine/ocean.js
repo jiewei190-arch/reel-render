@@ -34,8 +34,12 @@ function ocean() {
   S.add(new THREE.HemisphereLight('#E8FFFF', '#204860', 1.2)); const key = new THREE.DirectionalLight('#FFF6E0', 1.6); key.position.set(4, 30, 8); key.castShadow = true; key.shadow.mapSize.set(2048, 2048); key.shadow.radius = 6;
   Object.assign(key.shadow.camera, { left: -14, right: 14, top: 14, bottom: -14, near: 1, far: 80 }); key.target.position.set(0, -6, 0); S.add(key, key.target);
   // light shafts from the surface
-  const shafts = []; for (let i = 0; i < 7; i++) { const m = new THREE.Mesh(new THREE.PlaneGeometry(1.6 + hash(i, 1) * 2, 60), new THREE.MeshBasicMaterial({ color: '#E8FFF6', transparent: true, opacity: 0.08, blending: THREE.AdditiveBlending, depthWrite: false, fog: false, side: THREE.DoubleSide }));
-    m.position.set(-14 + i * 4.5, 10, -14 - hash(i, 2) * 8); m.rotation.z = 0.25; S.add(m); shafts.push(m); } shafts.forEach(m => m.visible = false);
+  const beamC = document.createElement('canvas'); beamC.width = 64; beamC.height = 256; { const k = beamC.getContext('2d'); const gx = k.createLinearGradient(0, 0, 64, 0); gx.addColorStop(0, 'rgba(255,255,255,0)'); gx.addColorStop(0.5, 'rgba(255,255,255,1)'); gx.addColorStop(1, 'rgba(255,255,255,0)'); k.fillStyle = gx; k.fillRect(0, 0, 64, 256);
+    k.globalCompositeOperation = 'destination-in'; const gy = k.createLinearGradient(0, 0, 0, 256); gy.addColorStop(0, 'rgba(0,0,0,1)'); gy.addColorStop(1, 'rgba(0,0,0,0)'); k.fillStyle = gy; k.fillRect(0, 0, 64, 256); }
+  const beamT = new THREE.CanvasTexture(beamC); const shafts = []; for (let i = 0; i < 9; i++) { const m = new THREE.Mesh(new THREE.PlaneGeometry(2.4 + hash(i, 1) * 3, 34), new THREE.MeshBasicMaterial({ map: beamT, color: '#F2FFF6', transparent: true, opacity: 0.2, blending: THREE.AdditiveBlending, depthWrite: false, fog: false, side: THREE.DoubleSide }));
+    m.position.set(-16 + i * 4, 6, -10 - hash(i, 2) * 10); m.rotation.z = 0.22; S.add(m); shafts.push(m); }
+  const ringC = document.createElement('canvas'); ringC.width = ringC.height = 64; { const k = ringC.getContext('2d'); k.strokeStyle = '#fff'; k.lineWidth = 5; k.beginPath(); k.arc(32, 32, 24, 0, 7); k.stroke(); k.fillStyle = '#fff'; k.beginPath(); k.arc(24, 22, 6, 0, 7); k.fill(); }
+  const NB = 90; const bubG = new THREE.BufferGeometry(); bubG.setAttribute('position', new THREE.Float32BufferAttribute(new Float32Array(NB * 3), 3)); const bubbles = new THREE.Points(bubG, new THREE.PointsMaterial({ map: new THREE.CanvasTexture(ringC), size: 0.22, transparent: true, opacity: 0.9, depthWrite: false, color: '#F4FFFF' })); S.add(bubbles);
   const snow = motes(S, { n: 520, box: [40, 30, 30], center: [0, 2, -4], color: '#F6FFF8', size: 0.06, rise: -0.12, seed: 5, opacity: 0.85 });
   // the speck (a sand grain Mote clings to)
   const speck = new THREE.Mesh(new THREE.DodecahedronGeometry(0.26, 0), mat('#F2C46A')); speck.castShadow = true; S.add(speck); speck.visible = false;
@@ -62,7 +66,8 @@ function ocean() {
   const fish = new THREE.Group(); const fb = new THREE.Mesh(new THREE.SphereGeometry(6, 16, 10), mat('#1F2A44')); fb.scale.set(1.9, 0.75, 0.55); fish.add(fb); const tail = new THREE.Mesh(new THREE.ConeGeometry(3.4, 5, 4), mat('#1F2A44')); tail.rotation.z = Math.PI / 2; tail.position.x = -13; fish.add(tail);
   const eye = new THREE.Mesh(new THREE.SphereGeometry(0.9, 10, 8), mat('#FFD23F')); eye.position.set(8, 1.2, 2.9); fish.add(eye); fb.castShadow = tail.castShadow = true; S.add(fish); fish.visible = false;
   return { scene: S, refs: { jelly },
-    update(t, st = {}) { snow.userData.update(t); shafts.forEach((m, i) => m.material.opacity = 0.05 + 0.04 * Math.sin(t * 0.7 + i * 1.3));
+    update(t, st = {}) { snow.userData.update(t); shafts.forEach((m, i) => { m.material.opacity = (0.16 + 0.08 * Math.sin(t * 0.6 + i * 1.3)) * (st.shafts ?? 1); m.position.x = -16 + i * 4 + Math.sin(t * 0.2 + i) * 0.8; });
+      const bp = bubG.attributes.position; const bc = st.bubbleAt || [0, -4, 0]; for (let i = 0; i < NB; i++) { const life = ((t * (0.25 + hash(i, 51) * 0.3) + hash(i, 52)) % 1); bp.setXYZ(i, bc[0] + (hash(i, 53) - 0.5) * 14 + Math.sin(t * 2 + i) * 0.15, bc[1] + life * 22, bc[2] + (hash(i, 54) - 0.5) * 10); } bp.needsUpdate = true;
       floor.visible = !!st.floor; grass.forEach((m, i) => m.rotation.z = Math.sin(t * 1.2 + i) * 0.15);
       speck.visible = !!st.speck; if (st.speck) { speck.position.set(...st.speck.p); speck.rotation.set(t * 0.3, t * 0.5, 0); }
       const J = st.jelly; jelly.visible = !!J && (J.fold ?? 0) < 0.98; blob.visible = !!J && (J.fold ?? 0) > 0.02;
