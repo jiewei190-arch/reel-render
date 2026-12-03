@@ -8,7 +8,7 @@ Everything decided so far, in one place. Code lives in `bot/` (reelbot: writes, 
 | Channel | ID | What it is | Voice | Look (engine kit) | Schedule |
 |---|---|---|---|---|---|
 | **Block Money** | UC9vwlwhchNKGNuLyd5ReXRA | Spender vs Saver personal-finance Shorts | ElevenLabs Tyler / Christopher | Block Money toolkit (own 3D engine) | 2 Shorts/day, 12:00 + 19:00 ET |
-| **Justin clips** | UCGrP6kWa753YodKHZ5bCJnw | **MOTE: Tiny Field Log** (from Dec 3, 2026): one numbered series of impossible nature/science facts, riso-print look, mascot Mote. See `justinclips/mote/BIBLE.md`. Nothing off-niche. | ElevenLabs Liam (Shorts), Russ (long) | Toon 3D | 2 Shorts/day, 12:00 + 19:00 ET |
+| **Justin clips** | UCGrP6kWa753YodKHZ5bCJnw | **HUMAN FILE** (from Dec 3, 2026): a daily numbered Short on anything human (body, brain, human news), adult documentary look. See `justinclips/humanfile/BIBLE.md`. Nothing off-niche. | ElevenLabs Liam (Shorts), Russ (long) | Toon 3D | 2 Shorts/day, 12:00 + 19:00 ET |
 | **Court Of Weird** | UCir_oBtYEpBO3pLv1riPCeA | Weird true court cases, stories only, never legal advice | ElevenLabs Nichalia | `law3d` (Shorts), `doc` (long) | 1 Short/day 17:00 ET + 2 long/week (Tue, Fri 15:00 ET) |
 | **BillionDollarBlunders** | UCaLzfoL-LX1PMDx93Xlr03Q | Costly business mistakes and collapses | ElevenLabs Steven | `biz3d` with hero props (Shorts), `doc` (long) | 1 Short/day 17:00 ET + 2 long/week |
 | **ScamFilesTV** | UCsGTYs_RLdxx7CRc1gtLwJg | True scams and hacks, story level, never a how-to | Local Kokoro "Onyx" (kept off ElevenLabs) | `cyber3d` with hero props (Shorts), `doc` (long) | 1 Short/day 17:00 ET + 2 long/week (paused 48 h, see below) |
