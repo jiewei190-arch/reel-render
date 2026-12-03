@@ -1,0 +1,438 @@
+{
+  "color_space": "sRGB preview pixels; no master color pipeline available",
+  "note": "These are measured preview approximations, not original author color codes.",
+  "colors": [
+    {
+      "role": "Cloak mid green",
+      "hex": "#4C804B",
+      "rgb": [
+        76,
+        128,
+        75
+      ],
+      "source_nominal_seconds": 20,
+      "source_box_xyxy": [
+        83,
+        32,
+        103,
+        38
+      ],
+      "method": "median RGB of rectangular patch",
+      "precision": "approximation from compressed 320x180 preview"
+    },
+    {
+      "role": "Hood inner shadow",
+      "hex": "#101F11",
+      "rgb": [
+        16,
+        31,
+        17
+      ],
+      "source_nominal_seconds": 20,
+      "source_box_xyxy": [
+        81,
+        48,
+        101,
+        52
+      ],
+      "method": "median RGB of rectangular patch",
+      "precision": "approximation from compressed 320x180 preview"
+    },
+    {
+      "role": "Tunic green",
+      "hex": "#337E3E",
+      "rgb": [
+        51,
+        126,
+        62
+      ],
+      "source_nominal_seconds": 20,
+      "source_box_xyxy": [
+        101,
+        151,
+        124,
+        164
+      ],
+      "method": "median RGB of rectangular patch",
+      "precision": "approximation from compressed 320x180 preview"
+    },
+    {
+      "role": "Mask gray",
+      "hex": "#959CA2",
+      "rgb": [
+        149,
+        156,
+        162
+      ],
+      "source_nominal_seconds": 20,
+      "source_box_xyxy": [
+        115,
+        85,
+        128,
+        100
+      ],
+      "method": "median RGB of rectangular patch",
+      "precision": "approximation from compressed 320x180 preview"
+    },
+    {
+      "role": "Eye socket dark",
+      "hex": "#161A19",
+      "rgb": [
+        22,
+        26,
+        25
+      ],
+      "source_nominal_seconds": 20,
+      "source_box_xyxy": [
+        93,
+        71,
+        105,
+        76
+      ],
+      "method": "median RGB of rectangular patch",
+      "precision": "approximation from compressed 320x180 preview"
+    },
+    {
+      "role": "Clasp gold",
+      "hex": "#B99C3E",
+      "rgb": [
+        185,
+        156,
+        62
+      ],
+      "source_nominal_seconds": 20,
+      "source_box_xyxy": [
+        134,
+        130,
+        142,
+        137
+      ],
+      "method": "median RGB of rectangular patch",
+      "precision": "approximation from compressed 320x180 preview"
+    },
+    {
+      "role": "Globe blue",
+      "hex": "#4B8DCE",
+      "rgb": [
+        75,
+        141,
+        206
+      ],
+      "source_nominal_seconds": 20,
+      "source_box_xyxy": [
+        211,
+        90,
+        221,
+        98
+      ],
+      "method": "median RGB of rectangular patch",
+      "precision": "approximation from compressed 320x180 preview"
+    },
+    {
+      "role": "Skin warm midtone",
+      "hex": "#E9A073",
+      "rgb": [
+        233,
+        160,
+        115
+      ],
+      "source_nominal_seconds": 140,
+      "source_box_xyxy": [
+        99,
+        76,
+        116,
+        87
+      ],
+      "method": "median RGB of rectangular patch",
+      "precision": "approximation from compressed 320x180 preview"
+    },
+    {
+      "role": "Hair dark brown",
+      "hex": "#34251E",
+      "rgb": [
+        52,
+        37,
+        30
+      ],
+      "source_nominal_seconds": 140,
+      "source_box_xyxy": [
+        102,
+        31,
+        114,
+        37
+      ],
+      "method": "median RGB of rectangular patch",
+      "precision": "approximation from compressed 320x180 preview"
+    },
+    {
+      "role": "Vest brick red",
+      "hex": "#944033",
+      "rgb": [
+        148,
+        64,
+        51
+      ],
+      "source_nominal_seconds": 140,
+      "source_box_xyxy": [
+        125,
+        149,
+        137,
+        160
+      ],
+      "method": "median RGB of rectangular patch",
+      "precision": "approximation from compressed 320x180 preview"
+    },
+    {
+      "role": "Tent warm canvas",
+      "hex": "#AA7E52",
+      "rgb": [
+        170,
+        126,
+        82
+      ],
+      "source_nominal_seconds": 140,
+      "source_box_xyxy": [
+        196,
+        36,
+        210,
+        48
+      ],
+      "method": "median RGB of rectangular patch",
+      "precision": "approximation from compressed 320x180 preview"
+    },
+    {
+      "role": "Camp grass",
+      "hex": "#7E9163",
+      "rgb": [
+        126,
+        145,
+        99
+      ],
+      "source_nominal_seconds": 90,
+      "source_box_xyxy": [
+        10,
+        151,
+        25,
+        162
+      ],
+      "method": "median RGB of rectangular patch",
+      "precision": "approximation from compressed 320x180 preview"
+    },
+    {
+      "role": "Distant mountain green",
+      "hex": "#84998E",
+      "rgb": [
+        132,
+        153,
+        142
+      ],
+      "source_nominal_seconds": 90,
+      "source_box_xyxy": [
+        102,
+        23,
+        115,
+        30
+      ],
+      "method": "median RGB of rectangular patch",
+      "precision": "approximation from compressed 320x180 preview"
+    },
+    {
+      "role": "Space navy",
+      "hex": "#060A25",
+      "rgb": [
+        6,
+        10,
+        37
+      ],
+      "source_nominal_seconds": 450,
+      "source_box_xyxy": [
+        6,
+        17,
+        23,
+        29
+      ],
+      "method": "median RGB of rectangular patch",
+      "precision": "approximation from compressed 320x180 preview"
+    },
+    {
+      "role": "Rooftop blue gray",
+      "hex": "#6F829C",
+      "rgb": [
+        111,
+        130,
+        156
+      ],
+      "source_nominal_seconds": 500,
+      "source_box_xyxy": [
+        9,
+        174,
+        25,
+        179
+      ],
+      "method": "median RGB of rectangular patch",
+      "precision": "approximation from compressed 320x180 preview"
+    },
+    {
+      "role": "City haze blue",
+      "hex": "#7589A2",
+      "rgb": [
+        117,
+        137,
+        162
+      ],
+      "source_nominal_seconds": 500,
+      "source_box_xyxy": [
+        38,
+        143,
+        56,
+        155
+      ],
+      "method": "median RGB of rectangular patch",
+      "precision": "approximation from compressed 320x180 preview"
+    },
+    {
+      "role": "Alien ground ochre",
+      "hex": "#B07C58",
+      "rgb": [
+        176,
+        124,
+        88
+      ],
+      "source_nominal_seconds": 670,
+      "source_box_xyxy": [
+        58,
+        152,
+        70,
+        161
+      ],
+      "method": "median RGB of rectangular patch",
+      "precision": "approximation from compressed 320x180 preview"
+    },
+    {
+      "role": "Energy warm core",
+      "hex": "#FAEAC7",
+      "rgb": [
+        250,
+        234,
+        199
+      ],
+      "source_nominal_seconds": 670,
+      "source_box_xyxy": [
+        172,
+        15,
+        190,
+        20
+      ],
+      "method": "median RGB of rectangular patch",
+      "precision": "approximation from compressed 320x180 preview"
+    },
+    {
+      "role": "Mystic hall purple",
+      "hex": "#6961A3",
+      "rgb": [
+        105,
+        97,
+        163
+      ],
+      "source_nominal_seconds": 900,
+      "source_box_xyxy": [
+        72,
+        20,
+        83,
+        33
+      ],
+      "method": "median RGB of rectangular patch",
+      "precision": "approximation from compressed 320x180 preview"
+    },
+    {
+      "role": "Eye cream",
+      "hex": "#F1E1C1",
+      "rgb": [
+        241,
+        225,
+        193
+      ],
+      "source_nominal_seconds": 140,
+      "source_box_xyxy": [
+        78,
+        45,
+        155,
+        88
+      ],
+      "method": "median of color-filtered patch: low-saturation off-white pixels within the eye region, excluding peach skin",
+      "precision": "approximation from compressed 320x180 preview"
+    },
+    {
+      "role": "Purple armor",
+      "hex": "#523288",
+      "rgb": [
+        82,
+        50,
+        136
+      ],
+      "source_nominal_seconds": 450,
+      "source_box_xyxy": [
+        135,
+        55,
+        305,
+        155
+      ],
+      "method": "median of color-filtered patch: purple fill pixels excluding pale lines",
+      "precision": "approximation from compressed 320x180 preview"
+    },
+    {
+      "role": "Crystal cyan",
+      "hex": "#75CEBF",
+      "rgb": [
+        117,
+        206,
+        191
+      ],
+      "source_nominal_seconds": 670,
+      "source_box_xyxy": [
+        242,
+        45,
+        320,
+        137
+      ],
+      "method": "median of color-filtered patch: bright cyan pixels in crystal region",
+      "precision": "approximation from compressed 320x180 preview"
+    },
+    {
+      "role": "Fire orange",
+      "hex": "#F2A94A",
+      "rgb": [
+        242,
+        169,
+        74
+      ],
+      "source_nominal_seconds": 80,
+      "source_box_xyxy": [
+        0,
+        0,
+        320,
+        180
+      ],
+      "method": "median of color-filtered patch: orange fill pixels in fire scene",
+      "precision": "approximation from compressed 320x180 preview"
+    },
+    {
+      "role": "Palace ivory",
+      "hex": "#EAE4D2",
+      "rgb": [
+        234,
+        228,
+        210
+      ],
+      "source_nominal_seconds": 1190,
+      "source_box_xyxy": [
+        10,
+        0,
+        70,
+        170
+      ],
+      "method": "median of color-filtered patch: light stone pixels in left column region",
+      "precision": "approximation from compressed 320x180 preview"
+    }
+  ]
+}

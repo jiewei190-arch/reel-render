@@ -1,0 +1,124 @@
+<!doctype html><html><head><meta charset="utf-8"><title>HUMAN FILE style frames</title><style>html,body{margin:0;background:#000;overflow:hidden}canvas{display:block}</style>
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js","three/addons/":"./node_modules/three/examples/jsm/"}}</script></head>
+<body><canvas id="out"></canvas>
+<script type="module">
+// HUMAN FILE style frames: the frame-1 test (case tag, date stamp, placeholder hook) on an anonymous sagittal head-and-neck section.
+// A: anatomical engraving (hatching NPR pass). B: Abyss Noir scan. C: X-ray on a lightbox, as a classified case file.
+import * as THREE from 'three';
+import { EffectComposer } from 'three/addons/postprocessing/EffectComposer.js';
+import { RenderPass } from 'three/addons/postprocessing/RenderPass.js';
+import { UnrealBloomPass } from 'three/addons/postprocessing/UnrealBloomPass.js';
+import { ShaderPass } from 'three/addons/postprocessing/ShaderPass.js';
+import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
+import { buildHead, GLAND } from './engine/anatomy.js';
+const q = new URLSearchParams(location.search); const LOOK = q.get('look') || 'A';
+const OW = 1080, OH = 1920, SS = +(q.get('ss') || 1.5), RW = OW * SS, RH = OH * SS;
+const out = document.getElementById('out'); out.width = OW; out.height = OH; const ctx = out.getContext('2d');
+const TAG = 'HUMAN FILE #001', DATE = '03 DEC 2026', HOOK = ['SCIENTISTS FOUND A', 'BRAND-NEW ORGAN', 'HIDING IN YOUR THROAT'], NOTE = 'STYLE TEST · PLACEHOLDER HOOK';
+const FONTS = [['Serif', 'cormorant-garamond-latin-600-normal'], ['SerifI', 'cormorant-garamond-latin-500-italic'], ['Type', 'courier-prime-latin-400-normal'], ['Cond', 'oswald-latin-300-normal'], ['CondM', 'oswald-latin-500-normal'], ['Mono', 'ibm-plex-mono-latin-400-normal'], ['MonoB', 'ibm-plex-mono-latin-600-normal']];
+const FS = `varying vec2 vUv; void main(){ vUv = uv; gl_Position = vec4(position.xy, 0.0, 1.0); }`;
+const NOISE = `float h21(vec2 p){ p = fract(p * vec2(123.34, 456.21)); p += dot(p, p + 45.32); return fract(p.x * p.y); }
+float vn(vec2 p){ vec2 i = floor(p), f = fract(p); f = f*f*(3.0-2.0*f); return mix(mix(h21(i), h21(i+vec2(1,0)), f.x), mix(h21(i+vec2(0,1)), h21(i+vec2(1,1)), f.x), f.y); }
+float fbm(vec2 p){ float a = 0.5, s = 0.0; for (int i = 0; i < 5; i++) { s += a * vn(p); p *= 2.03; a *= 0.5; } return s; }`;
+const ocam = new THREE.OrthographicCamera(-1, 1, 1, -1, 0, 1);
+const PS = { vertexShader: `varying vec2 vUv; void main(){ vUv = uv; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }` };
+try {
+  for (const [n, f] of FONTS) { const ff = new FontFace(n, `url(fonts/${f}.woff2)`); await ff.load(); document.fonts.add(ff); }
+  const renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true }); renderer.setSize(RW, RH, false); renderer.setPixelRatio(1); renderer.outputColorSpace = THREE.SRGBColorSpace; renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+  const scene = new THREE.Scene(); const camera = new THREE.PerspectiveCamera(34, OW / OH, 0.05, 200);
+  let head; const proj = (x, y, z = 0.08) => { const v = new THREE.Vector3(x, y, z).applyMatrix4(head.matrixWorld).project(camera); return [(v.x + 1) / 2 * OW, (1 - v.y) / 2 * OH]; };
+  // ================================================================== A. ANATOMICAL ENGRAVING
+  if (LOOK === 'A') {
+    scene.background = new THREE.Color('#ffffff'); const key = new THREE.DirectionalLight('#ffffff', 2.4); key.position.set(-2, 3, 4); key.castShadow = true; scene.add(key); scene.add(new THREE.HemisphereLight('#ffffff', '#808080', 0.8));
+    const L = (c) => new THREE.MeshLambertMaterial({ color: c });
+    head = buildHead({ skin: L('#e6e6e6'), bone: L('#fafafa'), brain: L('#c8c8c8'), air: L('#5a5a5a'), tongue: L('#b4b4b4'), palate: L('#d8d8d8'), disc: L('#a0a0a0'), gland: L('#ff3300'), gyri: new THREE.LineBasicMaterial({ color: '#3a3a3a' }) });
+    head.rotation.set(0.05, -0.32, 0); head.position.set(-0.05, -0.35, 0); scene.add(head); camera.position.set(0.2, 0.1, 8.4); camera.lookAt(0.1, -0.15, 0); head.updateMatrixWorld(true);
+    const rtC = new THREE.WebGLRenderTarget(RW, RH, { samples: 4 }), rtN = new THREE.WebGLRenderTarget(RW, RH, { samples: 4 }); renderer.setRenderTarget(rtC); renderer.render(scene, camera);
+    scene.overrideMaterial = new THREE.MeshNormalMaterial(); scene.background = new THREE.Color('#8080ff'); renderer.setRenderTarget(rtN); renderer.render(scene, camera); scene.overrideMaterial = null;
+    const m = new THREE.ShaderMaterial({ vertexShader: FS, uniforms: { tC: { value: rtC.texture }, tN: { value: rtN.texture }, res: { value: new THREE.Vector2(RW, RH) } }, fragmentShader: `precision highp float; uniform sampler2D tC, tN; uniform vec2 res; varying vec2 vUv; ${NOISE}
+      float lum(vec3 c){ return dot(c, vec3(0.299, 0.587, 0.114)); }
+      float hatch(vec2 px, float ang, float sp, float w, float wob){ float s = sin(ang), c = cos(ang); vec2 q = mat2(c, -s, s, c) * px; q.y += (vn(q * 0.02) - 0.5) * wob; float d = abs(fract(q.y / sp) - 0.5) * sp; return 1.0 - smoothstep(w * 0.5, w * 0.5 + 0.9, d); }
+      void main(){ vec2 px = vUv * res; float sc = res.x / 1080.0; vec3 c = texture2D(tC, vUv).rgb; float L = lum(c); bool accent = (c.r - max(c.g, c.b)) > 0.16; float La = accent ? clamp(0.3 + 0.6 * max(c.g, c.b), 0.2, 0.8) : L;
+        float ink = 0.0, sp = 4.6 * sc; ink = max(ink, hatch(px, 0.785, sp, (1.0 - La) * 3.0 * sc, 2.5) * step(La, 0.9)); ink = max(ink, hatch(px, -0.785, sp * 1.05, (0.75 - La) * 3.4 * sc, 2.5) * step(La, 0.62));
+        ink = max(ink, hatch(px, 0.18, sp * 0.95, (0.5 - La) * 3.8 * sc, 2.0) * step(La, 0.4)); ink = max(ink, hatch(px, 1.35, sp * 0.8, (0.3 - La) * 4.6 * sc, 2.0) * step(La, 0.22));
+        ink = max(ink, step(0.975 - (0.95 - La) * 0.25, h21(floor(px / (1.6 * sc)))) * step(La, 0.97) * step(0.88, La) * 0.8);
+        vec2 e = 1.3 * sc / res; vec3 n0 = texture2D(tN, vUv).rgb; float ed = length(texture2D(tN, vUv + vec2(e.x, 0.0)).rgb - n0) + length(texture2D(tN, vUv + vec2(0.0, e.y)).rgb - n0) + length(texture2D(tN, vUv - vec2(e.x, 0.0)).rgb - n0) + length(texture2D(tN, vUv - vec2(0.0, e.y)).rgb - n0); float edge = smoothstep(0.3, 0.8, ed);
+        vec3 paper = vec3(0.937, 0.902, 0.824); paper *= 0.94 + 0.08 * fbm(px * 0.004 / sc); paper *= 1.0 - 0.05 * smoothstep(0.92, 1.0, vn(vec2(px.x * 0.01, px.y * 0.4) / sc)); float fox = smoothstep(0.78, 0.86, fbm(px * 0.0025 / sc + 11.0)); paper = mix(paper, vec3(0.80, 0.66, 0.48), fox * 0.35);
+        vec2 vv = vUv - 0.5; paper *= 1.0 - 0.3 * smoothstep(0.35, 0.8, length(vv * vec2(1.0, 0.75))); vec3 inkC = accent ? vec3(0.70, 0.18, 0.07) : vec3(0.06, 0.05, 0.05); vec3 col = paper; if (accent) col = mix(col, vec3(0.93, 0.47, 0.26), 0.42);
+        col = mix(col, inkC, clamp(ink * (0.86 + 0.14 * vn(px * 0.3)), 0.0, 1.0)); col = mix(col, vec3(0.05), edge * 0.95); gl_FragColor = vec4(col, 1.0); }`, depthTest: false });
+    const sq = new THREE.Scene(); sq.add(new THREE.Mesh(new THREE.PlaneGeometry(2, 2), m)); renderer.setRenderTarget(null); renderer.render(sq, ocam);
+  }
+  // ================================================================== B. ABYSS NOIR
+  if (LOOK === 'B') {
+    renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 0.95; scene.background = new THREE.Color('#010306');
+    const D = (c, o = {}) => new THREE.MeshStandardMaterial({ color: c, roughness: 0.45, metalness: 0.1, ...o });
+    head = buildHead({ skin: D('#0b1620'), bone: D('#10222e'), brain: D('#0c1a24'), air: D('#020407'), tongue: D('#0d1a22'), palate: D('#10202a'), disc: D('#0a141c'), gland: new THREE.MeshBasicMaterial({ color: '#FF7A2A' }), gyri: new THREE.LineBasicMaterial({ color: '#2a8aa8', transparent: true, opacity: 0.5 }) });
+    head.rotation.set(0.04, -0.45, 0); head.position.set(-0.05, -0.3, 0); scene.add(head);
+    const rim = new THREE.DirectionalLight('#5FE6FF', 4.5); rim.position.set(-4, 2, -3); scene.add(rim); const rim2 = new THREE.DirectionalLight('#3ab8e8', 1.4); rim2.position.set(3, 1, -2); scene.add(rim2); scene.add(new THREE.AmbientLight('#0a1a26', 0.6));
+    // cyan scan glow on the anatomy: edge lines of every internal part, brighter near the scan band
+    head.traverse(o => { if (o.isMesh && o.userData.part !== 'skin') { const e = new THREE.LineSegments(new THREE.EdgesGeometry(o.geometry, 25), new THREE.LineBasicMaterial({ color: o.userData.part === 'gland' ? '#FFB070' : '#6FE8FF', transparent: true, opacity: o.userData.part === 'gland' ? 1 : 0.55, blending: THREE.AdditiveBlending })); e.position.copy(o.position); e.position.z += 0.001; head.add(e); } });
+    { const s = head.children.find(c => c.userData.part === 'skin'); const e = new THREE.LineSegments(new THREE.EdgesGeometry(s.geometry, 30), new THREE.LineBasicMaterial({ color: '#9FF0FF', transparent: true, opacity: 0.85, blending: THREE.AdditiveBlending })); e.position.copy(s.position); head.add(e); }
+    // horizontal scan beam at the gland height
+    const bc = document.createElement('canvas'); bc.width = 4; bc.height = 128; { const k = bc.getContext('2d'); const g = k.createLinearGradient(0, 0, 0, 128); g.addColorStop(0, 'rgba(0,0,0,0)'); g.addColorStop(0.5, 'rgba(120,235,255,1)'); g.addColorStop(1, 'rgba(0,0,0,0)'); k.fillStyle = g; k.fillRect(0, 0, 4, 128); }
+    const beam = new THREE.Mesh(new THREE.PlaneGeometry(4.5, 0.22), new THREE.MeshBasicMaterial({ map: new THREE.CanvasTexture(bc), transparent: true, opacity: 0.28, blending: THREE.AdditiveBlending, depthWrite: false })); head.add(beam); beam.position.set(0.1, GLAND.y, 0.12);
+    const pts = []; for (let i = 0; i < 700; i++) pts.push((Math.sin(i * 12.98) * 43758.5 % 1 - 0.5) * 9, (Math.sin(i * 78.23) * 43758.5 % 1 - 0.5) * 14, (Math.sin(i * 39.42) * 43758.5 % 1 - 0.5) * 6 - 1);
+    const pg = new THREE.BufferGeometry(); pg.setAttribute('position', new THREE.Float32BufferAttribute(pts, 3)); scene.add(new THREE.Points(pg, new THREE.PointsMaterial({ color: '#9FDFFF', size: 0.018, transparent: true, opacity: 0.5, blending: THREE.AdditiveBlending, depthWrite: false })));
+    camera.position.set(0.25, 0.1, 8.2); camera.lookAt(0.1, -0.2, 0); head.updateMatrixWorld(true);
+    const comp = new EffectComposer(renderer); comp.setSize(RW, RH); comp.addPass(new RenderPass(scene, camera)); comp.addPass(new UnrealBloomPass(new THREE.Vector2(RW, RH), 0.9, 0.6, 0.25));
+    comp.addPass(new ShaderPass({ ...PS, uniforms: { tDiffuse: { value: null }, res: { value: new THREE.Vector2(RW, RH) } }, fragmentShader: `precision highp float; uniform sampler2D tDiffuse; uniform vec2 res; varying vec2 vUv; ${NOISE}
+      void main(){ vec2 uv = vUv, d = uv - 0.5; float ca = 0.01 * dot(d, d); vec3 c = vec3(texture2D(tDiffuse, uv + d * ca).r, texture2D(tDiffuse, uv).g, texture2D(tDiffuse, uv - d * ca).b);
+        vec3 st = vec3(0.0); for (int i = -24; i <= 24; i++) { float fi = float(i); st += max(texture2D(tDiffuse, uv + vec2(fi * 7.0 / res.x, 0.0)).rgb - 0.5, 0.0) * exp(-abs(fi) * 0.09); } c += st * vec3(0.35, 0.75, 1.0) * 0.14;
+        c = mix(vec3(0.004, 0.014, 0.026), vec3(1.0), c); c *= 1.0 - 0.55 * smoothstep(0.25, 0.85, length(d * vec2(1.0, 0.7))); c += (h21(uv * res + 17.0) - 0.5) * 0.085 * (0.4 + 0.6 * (1.0 - dot(c, vec3(0.33)))); gl_FragColor = vec4(c, 1.0); }` }));
+    comp.addPass(new OutputPass()); comp.render();
+  }
+  // ================================================================== C. X-RAY ON A LIGHTBOX
+  let xray = null;
+  if (LOOK === 'C') {
+    scene.background = new THREE.Color('#000000'); const B = (c) => new THREE.MeshBasicMaterial({ color: c, transparent: true, opacity: 1 });
+    head = buildHead({ skin: B('#3a3a3a'), bone: B('#e8e8e8'), brain: B('#4a4a4a'), air: B('#0a0a0a'), tongue: B('#555555'), palate: B('#b0b0b0'), disc: B('#2a2a2a'), gland: B('#7a7a7a'), gyri: new THREE.LineBasicMaterial({ color: '#5a5a5a' }) });
+    head.position.set(-0.02, -0.3, 0); scene.add(head); camera.position.set(0.12, -0.25, 8.0); camera.lookAt(0.12, -0.25, 0); head.updateMatrixWorld(true);
+    const comp = new EffectComposer(renderer); comp.setSize(RW, RH); comp.addPass(new RenderPass(scene, camera)); comp.addPass(new UnrealBloomPass(new THREE.Vector2(RW, RH), 0.5, 0.8, 0.5));
+    comp.addPass(new ShaderPass({ ...PS, uniforms: { tDiffuse: { value: null }, res: { value: new THREE.Vector2(RW, RH) } }, fragmentShader: `precision highp float; uniform sampler2D tDiffuse; uniform vec2 res; varying vec2 vUv; ${NOISE}
+      void main(){ vec3 acc = vec3(0.0); for (int i = 0; i < 12; i++) { float a = float(i) * 2.39996; float r = 2.2 * sqrt(float(i) / 12.0); acc += texture2D(tDiffuse, vUv + vec2(cos(a), sin(a)) * r / res).rgb; } float d = dot(acc / 12.0, vec3(0.333));
+        d = pow(d, 0.9) * (0.92 + 0.12 * fbm(vUv * res * 0.01)); d += (h21(vUv * res) - 0.5) * 0.05; gl_FragColor = vec4(vec3(d), 1.0); }` }));
+    comp.addPass(new OutputPass()); comp.render(); xray = document.createElement('canvas'); xray.width = OW; xray.height = OH; xray.getContext('2d').drawImage(renderer.domElement, 0, 0, OW, OH);
+  }
+  if (LOOK !== 'C') ctx.drawImage(renderer.domElement, 0, 0, OW, OH);
+  // ================================================================== type + overlays
+  const [gx, gy] = proj(GLAND.x, GLAND.y, 0.12);
+  if (LOOK === 'A') { ctx.strokeStyle = 'rgba(20,16,14,.85)'; ctx.lineWidth = 3; ctx.strokeRect(46, 46, OW - 92, OH - 92); ctx.lineWidth = 1.2; ctx.strokeRect(60, 60, OW - 120, OH - 120);
+    ctx.fillStyle = '#16110e'; ctx.textAlign = 'left'; ctx.font = '600 34px Serif'; ctx.letterSpacing = '8px'; ctx.fillText(TAG, 100, 140); ctx.textAlign = 'right'; ctx.font = '26px Type'; ctx.letterSpacing = '2px'; ctx.fillText(DATE, OW - 100, 138); ctx.letterSpacing = '0px';
+    ctx.strokeStyle = '#16110e'; ctx.lineWidth = 1.5; ctx.beginPath(); ctx.moveTo(100, 162); ctx.lineTo(OW - 100, 162); ctx.stroke(); ctx.textAlign = 'center'; ctx.font = '600 72px Serif'; HOOK.forEach((l, i) => ctx.fillText(l, OW / 2, 256 + i * 76));
+    // atlas leader labels
+    const lab = (x, y, tx, ty, t) => { ctx.strokeStyle = '#16110e'; ctx.lineWidth = 1.4; ctx.beginPath(); ctx.moveTo(x, y); ctx.lineTo(tx, ty); ctx.stroke(); ctx.fillStyle = '#16110e'; ctx.beginPath(); ctx.arc(x, y, 3.5, 0, 7); ctx.fill(); ctx.font = 'italic 500 34px SerifI'; ctx.textAlign = tx > x ? 'left' : 'right'; ctx.fillText(t, tx + (tx > x ? 10 : -10), ty + 10); };
+    lab(gx, gy, OW - 200, gy - 150, 'a.'); ctx.fillStyle = '#9a2a10'; ctx.font = 'italic 500 32px SerifI'; ctx.textAlign = 'left'; ctx.fillText('new gland', OW - 205, gy - 108);
+    const [px2, py2] = proj(0.1, -0.12); lab(px2, py2, OW - 130, py2 + 60, 'b.'); const [sx, sy] = proj(-0.2, -0.8); lab(sx, sy, 130, sy + 120, 'c.'); const [bx, by] = proj(-0.1, 0.7); lab(bx, by, 130, by - 60, 'd.');
+    const lx = 100, ly = OH - 300; ctx.fillStyle = 'rgba(239,228,204,.92)'; ctx.fillRect(lx, ly, 660, 190); ctx.strokeStyle = '#16110e'; ctx.lineWidth = 2; ctx.strokeRect(lx, ly, 660, 190); ctx.lineWidth = 1; ctx.strokeRect(lx + 10, ly + 10, 640, 170);
+    ctx.fillStyle = '#16110e'; ctx.font = '28px Type'; ctx.textAlign = 'left'; ['Fig. 1  Sagittal section, head & neck', 'a. gland       b. soft palate', 'c. cervical spine    d. brain'].forEach((l, i) => ctx.fillText(l, lx + 30, ly + 60 + i * 46));
+    ctx.font = '20px Type'; ctx.fillStyle = 'rgba(22,17,14,.6)'; ctx.textAlign = 'right'; ctx.fillText(NOTE, OW - 100, OH - 90); }
+  if (LOOK === 'B') { ctx.textAlign = 'left'; ctx.fillStyle = 'rgba(255,255,255,.92)'; ctx.font = '500 30px CondM'; ctx.letterSpacing = '12px'; ctx.fillText(TAG, 90, 150); ctx.textAlign = 'right'; ctx.letterSpacing = '6px'; ctx.font = '300 28px Cond'; ctx.fillStyle = 'rgba(160,230,255,.85)'; ctx.fillText(DATE, OW - 90, 150); ctx.letterSpacing = '0px';
+    ctx.strokeStyle = 'rgba(255,255,255,.35)'; ctx.lineWidth = 1.5; ctx.beginPath(); ctx.moveTo(90, 176); ctx.lineTo(OW - 90, 176); ctx.stroke(); ctx.textAlign = 'left'; ctx.fillStyle = '#ffffff'; ctx.font = '300 92px Cond'; ctx.letterSpacing = '2px'; HOOK.forEach((l, i) => ctx.fillText(l, 86, 286 + i * 100)); ctx.letterSpacing = '0px';
+    ctx.strokeStyle = 'rgba(255,176,112,.95)'; ctx.lineWidth = 2; ctx.beginPath(); ctx.arc(gx, gy, 46, 0, 7); ctx.stroke(); ctx.beginPath(); ctx.moveTo(gx + 46, gy); ctx.lineTo(OW - 140, gy); ctx.stroke(); ctx.fillStyle = 'rgba(255,190,140,.95)'; ctx.font = '300 26px Cond'; ctx.letterSpacing = '6px'; ctx.textAlign = 'right'; ctx.fillText('UNMAPPED', OW - 90, gy - 16); ctx.letterSpacing = '0px';
+    ctx.font = '300 22px Cond'; ctx.letterSpacing = '5px'; ctx.fillStyle = 'rgba(160,230,255,.55)'; ctx.textAlign = 'center'; ctx.fillText(NOTE, OW / 2, OH - 90); ctx.letterSpacing = '0px'; }
+  if (LOOK === 'C') { // lightbox, film, clips, grade, flicker, labels, redactions
+    const lb = ctx.createLinearGradient(0, 0, 0, OH); lb.addColorStop(0, '#d9e8d2'); lb.addColorStop(0.5, '#eef6e4'); lb.addColorStop(1, '#cfdcc6'); ctx.fillStyle = lb; ctx.fillRect(0, 0, OW, OH);
+    for (let i = 0; i < 4; i++) { ctx.fillStyle = 'rgba(255,255,240,.18)'; ctx.fillRect(0, OH * (0.12 + i * 0.25), OW, 60); }
+    const fx = 70, fy = 560, fw = OW - 140, fh = 1180; ctx.save(); ctx.beginPath(); ctx.roundRect(fx, fy, fw, fh, 18); ctx.clip(); ctx.fillStyle = '#0c0f0c'; ctx.fillRect(fx, fy, fw, fh); ctx.globalCompositeOperation = 'screen'; ctx.drawImage(xray, 0, 60, OW, OH); ctx.globalCompositeOperation = 'source-over';
+    ctx.fillStyle = 'rgba(240,250,230,.5)'; ctx.font = '600 40px MonoB'; ctx.fillText('R', fx + 30, fy + 70); ctx.font = '400 20px Mono'; ctx.fillText('LAT · HEAD/NECK', fx + 30, fy + fh - 30); ctx.restore();
+    ctx.strokeStyle = 'rgba(30,40,30,.6)'; ctx.lineWidth = 3; ctx.beginPath(); ctx.roundRect(fx, fy, fw, fh, 18); ctx.stroke(); for (const cx of [fx + 160, fx + fw - 160]) { ctx.fillStyle = '#3a3d38'; ctx.fillRect(cx - 50, fy - 26, 100, 52); ctx.fillStyle = '#5a5e56'; ctx.fillRect(cx - 40, fy - 18, 80, 10); }
+    // grade: green-amber + fluorescent flicker bands + grain + vignette
+    ctx.save(); ctx.globalCompositeOperation = 'multiply'; ctx.fillStyle = 'rgba(200,214,150,.55)'; ctx.fillRect(0, 0, OW, OH); ctx.globalCompositeOperation = 'soft-light'; ctx.fillStyle = 'rgba(255,190,90,.35)'; ctx.fillRect(0, 0, OW, OH); ctx.restore();
+    const vg = ctx.createRadialGradient(OW / 2, OH / 2, OH * 0.35, OW / 2, OH / 2, OH * 0.85); vg.addColorStop(0, 'rgba(0,0,0,0)'); vg.addColorStop(1, 'rgba(10,14,8,.55)'); ctx.fillStyle = vg; ctx.fillRect(0, 0, OW, OH);
+    const id = ctx.getImageData(0, 0, OW, OH); for (let i = 0; i < id.data.length; i += 4) { const n = (Math.random() - 0.5) * 18; const yy = (i / 4 / OW) | 0; const f = 1 - 0.035 * (Math.sin(yy * 0.012) > 0.6); id.data[i] = (id.data[i] + n) * f; id.data[i + 1] = (id.data[i + 1] + n) * f; id.data[i + 2] = (id.data[i + 2] + n) * f; } ctx.putImageData(id, 0, 0);
+    // marker on the gland (film offset -120px)
+    const mx = gx, my = gy + 60; ctx.strokeStyle = 'rgba(255,196,90,.95)'; ctx.lineWidth = 3; ctx.setLineDash([10, 8]); ctx.beginPath(); ctx.arc(mx, my, 56, 0, 7); ctx.stroke(); ctx.setLineDash([]); ctx.beginPath(); ctx.moveTo(mx + 56, my - 10); ctx.lineTo(mx + 160, my + 110); ctx.lineTo(OW - 110, my + 110); ctx.stroke();
+    ctx.fillStyle = 'rgba(255,206,120,.98)'; ctx.font = '600 24px MonoB'; ctx.textAlign = 'right'; ctx.fillText('FIG.A  UNLISTED STRUCTURE', OW - 110, my + 96); ctx.textAlign = 'left';
+    // file header (dark tab)
+    ctx.fillStyle = 'rgba(14,18,14,.9)'; ctx.fillRect(0, 0, OW, 520); ctx.fillStyle = '#e6eedc'; ctx.font = '600 32px MonoB'; ctx.fillText(TAG, 70, 100); ctx.textAlign = 'right'; ctx.font = '400 28px Mono'; ctx.fillStyle = 'rgba(230,238,220,.8)'; ctx.fillText(DATE, OW - 70, 100); ctx.textAlign = 'left';
+    ctx.fillStyle = '#f2f4ea'; ctx.font = '600 58px MonoB'; HOOK.forEach((l, i) => ctx.fillText(l, 70, 200 + i * 72));
+    ctx.font = '400 24px Mono'; ctx.fillStyle = 'rgba(220,230,205,.8)'; ['SUBJECT  ANONYMOUS', 'REGION   NASOPHARYNX', 'SOURCE  '].forEach((l, i) => ctx.fillText(l, 70, 430 + i * 34)); ctx.fillStyle = '#050605'; ctx.fillRect(70 + 9 * 14.4, 430 + 2 * 34 - 22, 300, 28); ctx.fillRect(OW - 380, 418, 300, 28);
+    ctx.save(); ctx.translate(OW - 230, OH - 110); ctx.rotate(-0.1); ctx.strokeStyle = 'rgba(180,36,28,.85)'; ctx.fillStyle = 'rgba(180,36,28,.85)'; ctx.lineWidth = 5; ctx.strokeRect(-170, -42, 340, 84); ctx.font = '600 36px MonoB'; ctx.textAlign = 'center'; ctx.fillText('CASE FILE', 0, 13); ctx.restore();
+    ctx.font = '400 20px Mono'; ctx.fillStyle = 'rgba(30,40,30,.75)'; ctx.fillText(NOTE, 70, OH - 70); }
+  window.READY = true;
+} catch (e) { window.BOOT_ERROR = String(e.stack || e); console.error(e); }
+</script></body></html>
