@@ -152,7 +152,7 @@ try {
     ctx.fillStyle = 'rgba(255,214,120,.95)'; ctx.font = '600 24px MonoB'; ctx.textAlign = 'center'; ctx.fillText('4.5 mm', (bx0 + bx1) / 2, cy - 22);
     ctx.strokeStyle = 'rgba(232,238,220,.7)'; ctx.lineWidth = 3; const cx0 = 200, cy0 = OH * 0.3, cx1 = OW - 120, cy1 = OH * 0.86; [[cx0, cy0, 1, 1], [cx1, cy0, -1, 1], [cx0, cy1, 1, -1], [cx1, cy1, -1, -1]].forEach(([x, y, sx, sy]) => { ctx.beginPath(); ctx.moveTo(x, y + sy * 50); ctx.lineTo(x, y); ctx.lineTo(x + sx * 50, y); ctx.stroke(); });
     ctx.save(); ctx.translate(OW - 230, OH - 190); ctx.rotate(-0.12); ctx.strokeStyle = 'rgba(190,40,30,.85)'; ctx.fillStyle = 'rgba(190,40,30,.85)'; ctx.lineWidth = 5; ctx.strokeRect(-150, -46, 300, 92); ctx.font = '600 40px MonoB'; ctx.textAlign = 'center'; ctx.fillText('ARCHIVE', 0, 14); ctx.restore();
-    ctx.font = '400 22px Mono'; ctx.fillStyle = 'rgba(220,230,205,.7)'; ctx.textAlign = 'left'; ctx.fillText('SPECIMEN FILE 001 · MAGNIFICATION × 40', 70, OH - 80); }
+    ctx.font = '400 22px Mono'; ctx.fillStyle = 'rgba(220,230,205,.7)'; ctx.textAlign = 'left'; ctx.fillText('SPECIMEN FILE 001', 70, OH - 80); }
   window.READY = true;
 } catch (e) { window.BOOT_ERROR = String(e.stack || e); console.error(e); }
 </script></body></html>
