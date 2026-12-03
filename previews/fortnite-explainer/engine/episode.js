@@ -6,6 +6,7 @@ import { clamp, hash, resetUid } from './core.js';
 import { expr, EXPRESSIONS, POSES, VISEMES } from './rig.js';
 import { actor2, glider } from './cast.js';
 import { K, E, blinkT, darts, exprT, poseT, follow } from './anim.js';
+import { makeColdOpen, COLD_END } from './coldopen.js';
 
 const q = new URLSearchParams(location.search);
 const MAN = await (await fetch('shot_manifest.json')).json();
@@ -14,6 +15,10 @@ const SHORTS = await (await fetch('shorts.json')).json().catch(() => []);
 const PART = q.get('part') ? (await (await fetch('tiktok.json')).json()).find(p => p.id === q.get('part')) : null;
 const SHORT = q.get('short') ? SHORTS.find(s => s.id === q.get('short')) : PART;
 const SHOTS = MAN.shots;
+const PARTS = await (await fetch('tiktok_parts.json')).json().catch(() => []);
+// long-form hook v2: chapter cards (0.8 s) at each chapter start after the cold open, and the first shot of a chapter is always an action shot
+const CH_FIRST = new Set(SHOTS.map((s, i) => (i > 0 && s.chapter !== SHOTS[i - 1].chapter ? i : -1)).filter(i => i > 0));
+const CARDS = SHOTS.filter((s, i) => CH_FIRST.has(i)).map(s => ({ ch: s.chapter, t: Math.max(s.start_s, COLD_END), n: +s.chapter.slice(2), title: (PARTS.find(p => p.ch === s.chapter) || {}).title || '' }));
 export const FPS = 30;
 export const TOTAL = SHOTS[SHOTS.length - 1].end_s + 0.6;
 export const DURATION = SHORT ? SHORT.t1 - SHORT.t0 : TOTAL;
@@ -93,7 +98,8 @@ const T = {
 };
 // variety: never hold the same template for 3 shots in a row — rotate to a motivated alternate composition
 const ALT = { blackhole: ['close', 'studio', 'blackhole', 'two'], aerial: ['single', 'aerial', 'two'], concert: ['two', 'concert', 'close'], space: ['close', 'space', 'studio'], studio: ['close', 'studio', 'two'], two: ['close', 'two', 'single'], single: ['two', 'close', 'single'], close: ['two', 'single'], storm: ['close', 'storm'], prop: ['single', 'prop'], fort: ['close', 'fort'] };
-const TPL = []; function tplFor(i) { if (TPL[i]) return TPL[i]; let t = template(SHOTS[i]); if (i >= 2 && tplFor(i - 1) === t && tplFor(i - 2) === t) { const alts = ALT[t] || ['two']; t = alts[i % alts.length]; if (t === tplFor(i - 1)) t = alts[(i + 1) % alts.length]; } return (TPL[i] = t); }
+const STATIC = ['single', 'close', 'two', 'studio'];
+const TPL = []; function tplFor(i) { if (TPL[i]) return TPL[i]; let t = template(SHOTS[i]); if (!SHORT && CH_FIRST.has(i) && STATIC.includes(t)) { SHOTS[i]._set = SHOTS[i]._set === 'island_dusk' ? 'island_dusk' : 'island_day'; t = 'aerial'; } if (i >= 2 && tplFor(i - 1) === t && tplFor(i - 2) === t) { const alts = ALT[t] || ['two']; t = alts[i % alts.length]; if (t === tplFor(i - 1)) t = alts[(i + 1) % alts.length]; } return (TPL[i] = t); }
 function template(sh) {
   const s = sh.set.id, fr = sh.camera.framing, n = sh.actors.length; sh._set = s;
   if (s === 'black_hole') return 'blackhole'; if (s === 'concert_stage') return 'concert'; if (s === 'cosmos') return 'space';
@@ -119,12 +125,18 @@ function hook(ctx, text, a, W, H) { if (a <= 0) return; const s = W / 1080; ctx.
   lines.forEach((ln, k) => { ctx.fillStyle = '#FFFFFF'; ctx.fillText(ln, W / 2, y0 + 30 * s + lh * (k + 0.5)); }); ctx.restore(); }
 function partTag(ctx, n, W, H, a = 1) { const s = W / 1080; ctx.save(); ctx.globalAlpha = a; ctx.font = `${58 * s}px Lilita`; const t = `PART ${n}`; const w = ctx.measureText(t).width + 56 * s; ctx.fillStyle = '#FFD93A'; ctx.beginPath(); ctx.roundRect(W - w - 40 * s, 120 * s, w, 84 * s, 18 * s); ctx.fill(); ctx.fillStyle = '#140A1A'; ctx.textBaseline = 'middle'; ctx.fillText(t, W - w - 12 * s, 164 * s); ctx.restore(); }
 function endCard(ctx, a, W, H, next) { if (a <= 0) return; const s = W / 1080; ctx.save(); ctx.globalAlpha = a; ctx.fillStyle = 'rgba(14,8,22,.86)'; ctx.fillRect(0, 0, W, H); ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillStyle = '#FFD93A'; ctx.font = `${110 * s}px Lilita`; ctx.fillText(next ? 'PART ' + next + ' NEXT' : 'THE END?', W / 2, H * 0.42); ctx.fillStyle = '#FFFFFF'; ctx.font = `${60 * s}px Lilita`; ctx.fillText(next ? 'follow for the next drop' : 'thanks for watching', W / 2, H * 0.52); ctx.restore(); }
+function chapterCard(ctx, W, H, c, lt) { const s = W / 1920, a = K(lt, [[0, 0], [0.1, 1], [0.68, 1], [0.8, 0]]); if (a <= 0) return; const slide = (1 - E.out3(clamp(lt / 0.16))) * -W * 0.6 + E.in2(clamp((lt - 0.66) / 0.14)) * W * 0.6;
+  ctx.save(); ctx.translate(slide, 0); ctx.globalAlpha = a; const y = H * 0.66, h = 170 * s; ctx.fillStyle = 'rgba(20,10,26,.86)'; ctx.beginPath(); ctx.moveTo(0, y - h / 2); ctx.lineTo(W * 0.74, y - h / 2); ctx.lineTo(W * 0.7, y + h / 2); ctx.lineTo(0, y + h / 2); ctx.fill();
+  ctx.fillStyle = '#FFD93A'; ctx.fillRect(0, y - h / 2, W * 0.012, h); ctx.textBaseline = 'middle'; ctx.font = `${150 * s}px Lilita`; ctx.fillStyle = '#FFD93A'; ctx.fillText(String(c.n).padStart(2, '0'), 70 * s, y + 8 * s);
+  ctx.font = `${72 * s}px Lilita`; ctx.fillStyle = '#FFFFFF'; ctx.fillText(c.title, 300 * s, y + 4 * s); ctx.restore(); }
+const CO = makeColdOpen({ A, act, camL, T });
 // ---------------------------------------------------------------- main entry
 export function frameAt(Tloc, { V } = {}) {
-  resetUid(); const A0abs = SHORT ? SHORT.t0 + Tloc : Tloc; let i = SHOTS.findIndex(s => A0abs >= s.start_s && A0abs < s.end_s); if (i < 0) i = A0abs < SHOTS[0].start_s ? 0 : SHOTS.length - 1;
+  resetUid(); const A0abs = SHORT ? SHORT.t0 + Tloc : Tloc; if (!SHORT && A0abs < COLD_END) return CO.frame(A0abs, V); let i = SHOTS.findIndex(s => A0abs >= s.start_s && A0abs < s.end_s); if (i < 0) i = A0abs < SHOTS[0].start_s ? 0 : SHOTS.length - 1;
   const sh = SHOTS[i]; const lt = A0abs - sh.start_s, d = Math.max(0.5, sh.end_s - sh.start_s); const tp = tplFor(i); const r = T[tp](sh, lt, d, sh.start_s, V, i * 7 + 3);
   const yr = yearIn(sh.narration); const W = V ? 1080 : 1920;
   return { ...r, glows: r.glows || [], overlay: (ctx, W, H) => {
+    if (!SHORT) { const c = CARDS.find(c => A0abs >= c.t && A0abs < c.t + 0.8); if (c) chapterCard(ctx, W, H, c, A0abs - c.t); }
     if (yr) pill(ctx, String(yr), V ? W / 2 : W * 0.14, V ? H * 0.12 : H * 0.12, K(lt, [[0.1, 0], [0.35, 1], [Math.max(0.4, d - 0.3), 1], [d, 0]]), W);
     if (SHORT && V) { captions(ctx, A0abs, W, H, SHORT.t0, SHORT.t1); if (SHORT.hook) hook(ctx, SHORT.hook, Tloc < 2.2 ? 1 : K(Tloc, [[2.2, 1], [2.5, 0]]), W, H); if (SHORT.part) { partTag(ctx, SHORT.part, W, H); endCard(ctx, K(Tloc, [[DURATION - 1.6, 0], [DURATION - 1.3, 1]]), W, H, SHORT.next); } }
   } };

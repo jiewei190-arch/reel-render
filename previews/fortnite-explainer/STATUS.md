@@ -1,4 +1,42 @@
-STATE: ready
+STATE: paused
+
+## PAUSED (owner request, 2026-12-03): hook-v2 rebuild of the long-form cold open is unfinished (WIP)
+Owner feedback via MAIN: "I don't see an intro or a hook that makes me want to stay." The rebuild was paused before anything was rendered.
+
+**Code written (WIP):**
+- **`engine/coldopen.js`:** new 0–35 s cold open. The narration and its timing are unchanged.
+  - Opens on the island torn into the black hole: a spinning bus and debris flying at the camera.
+  - Text punches: "fortnite deleted itself", "2019", "millions watching", "2 DAYS. NO GAME.", "OUT OF TIME".
+  - A fake "game gone" status screen (original UI).
+  - Shocked crowd faces.
+  - An island rebuild time-lapse.
+  - A 1.2 s flash-forward tease: concert, giant, flipping island, mystery silhouette.
+  - A countdown clock, "DEC 5 · 2 PM ET", with a red pulse.
+  - The island cracking, then the clock hand hitting 12.
+  - The title sting: "the ENTIRE history of FORTNITE (before it ends)".
+- **`engine/sets3d.js`:** new set states.
+  - Black hole: `rip` (island slab), `bus`, `fly`, `hum`.
+  - Island: `build` (time-lapse), `flip`, `crack`.
+- **`engine/episode.js`:** long-form only, so the Shorts are unchanged.
+  - Uses the cold open for t < 35 s.
+  - Adds 0.8 s chapter cards.
+  - Forces an action template for the first shot of each chapter.
+
+**Not done yet (resume here):**
+1. Review stills. Run `node render.mjs --stills 0,30,75,…,1062 --cols 5 --ss 1.25 --timeline engine/episode.js`. The cold open has never been rendered, so expect fixes.
+2. Audio: add original SFX in `audio/music.py`:
+   - riser → hit on "here's how we got here" (~32.6 s);
+   - clock ticks 22.4–29.6 s;
+   - a boom at 29.64 s;
+   - a hum or music drop during 11.2–16.5 s.
+
+   Then run `mix.py full` again.
+3. Render the 0–45 s preview, `--from 0 --to 1350 --ss 1.25`, and mux it to `longform/hook_v2_preview.mp4`. Set `STATE: hook-v2-preview`.
+4. After approval:
+   - Re-render the cold open chunks and the chunks around each chapter start (compare `PLAN()` old against new to find the shots whose template changed).
+   - Re-encode, re-segment the long-form, and rebuild the TikTok parts.
+
+The long-form, the Shorts and the TikTok parts that are already pushed are the pre-hook-v2 versions and are still valid.
 
 ## All deliverables done (2026-12-03 08:40 UTC). Nothing has been uploaded.
 | Deliverable | Where | Specs |

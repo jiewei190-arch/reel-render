@@ -3,6 +3,7 @@
 // Each builder returns { scene, update(t, state), refs, split }.
 import { THREE, mat, box, cyl, cone, ico, ground, barrel, crate, lantern, glowSprite, lightShaft, house, hill, skyDome, disc, motes, smokeColumn, hash, blob, bunting, water, waves, cloud, sunRays } from './world.js';
 
+const clampU = x => Math.max(0, Math.min(1, x));
 function base({ sky, fog, near = 40, far = 260, hemi, key, shadowBox = 30 }) {
   const scene = new THREE.Scene(); scene.fog = new THREE.Fog(fog, near, far); scene.background = new THREE.Color(fog);
   skyDome(scene, sky[0], sky[1], 300); scene.add(new THREE.HemisphereLight(hemi[0], hemi[1], hemi[2]));
@@ -46,6 +47,7 @@ export function island(variant = 'day') {
   // central plaza + paths
   const plaza = new THREE.Mesh(new THREE.CircleGeometry(9, 24), mat('#c8b894')); plaza.rotation.x = -Math.PI / 2; plaza.position.y = 0.02; plaza.receiveShadow = true; g.add(plaza);
   for (const a of [0.3, 2.2, 4.1]) { const p = new THREE.Mesh(new THREE.PlaneGeometry(2.4, 40), mat('#c8b894')); p.rotation.set(-Math.PI / 2, 0, a); p.position.set(Math.sin(a) * 24, 0.015, Math.cos(a) * 24); g.add(p); }
+  const BASE_N = g.children.length;   // terrain, beach, plaza, paths stay put; everything after pops in for the rebuild time-lapse
   // town ring of houses, a clock tower, fountain, benches, barrels, crates, fences, bunting
   const hc = ['#e8dcc2', '#f0c8a0', '#c8d8e8', '#e8e0a8', '#d8b8c8'], rc = ['#c84a3a', '#3a6aa8', '#4a8a4a', '#8a4a8a', '#d8902a'];
   for (let i = 0; i < 12; i++) { const a = i / 12 * Math.PI * 2 + 0.2, r = 14 + (i % 3) * 1.2; house(g, Math.cos(a) * r, Math.sin(a) * r, { w: 3.4, h: 3 + (i % 4) * 0.8, d: 3.2, c: hc[i % 5], roof: rc[i % 5], ry: -a + Math.PI / 2, lit: dusk ? 1 : 0.3 }); }
@@ -65,6 +67,11 @@ export function island(variant = 'day') {
   else { const m = disc(S, '#ffe2b0', 9, -100, 90, -200, 6); }
   // the bus (animated by shots) and the storm wall (radius from state)
   const bus = flyingBus(); bus.position.set(0, 42, 0); S.add(bus);
+  const buildables = g.children.slice(BASE_N).map(o => ({ o, s: o.scale.clone(), th: Math.min(0.92, Math.hypot(o.position.x, o.position.z) / 70 + hash(o.id, 171) * 0.12) }));
+  const cracks = new THREE.Group(); g.add(cracks); const crM = new THREE.MeshBasicMaterial({ color: '#ffe0a0', fog: false }); const crackSegs = [];
+  for (let r = 0; r < 5; r++) { let x = 0, z = 0, a = r / 5 * Math.PI * 2 + 0.3; for (let i = 0; i < 9; i++) { const L = 3 + hash(r * 9 + i, 172) * 3; a += (hash(r * 9 + i, 173) - 0.5) * 0.9; const nx = x + Math.cos(a) * L, nz = z + Math.sin(a) * L;
+    const m = new THREE.Mesh(new THREE.BoxGeometry(L + 0.2, 0.06, 0.35), crM); m.position.set((x + nx) / 2, 0.3 + Math.max(0, Math.hypot(nx, nz) - 18) * 0.05, (z + nz) / 2); m.rotation.y = -a; m.userData.ord = i / 9; cracks.add(m); crackSegs.push(m); x = nx; z = nz; } }
+  const crackGlow = glowSprite('#ffb060', 40, 0); crackGlow.position.set(0, 2, 0); cracks.add(crackGlow); cracks.visible = false;
   const stT = canvasTex(512, 256); const stormM = new THREE.MeshBasicMaterial({ map: stT.tex, side: THREE.DoubleSide, fog: false, toneMapped: false });
   const storm = new THREE.Mesh(new THREE.CylinderGeometry(1, 1, 1, 64, 1, true), stormM); storm.scale.set(60, 70, 60); storm.position.y = 35; S.add(storm); storm.visible = false;
   const stormRim = new THREE.Mesh(new THREE.TorusGeometry(1, 0.012, 4, 64), new THREE.MeshBasicMaterial({ color: '#e8a8ff', transparent: true, opacity: 0.8, blending: THREE.AdditiveBlending, fog: false })); stormRim.rotation.x = Math.PI / 2; S.add(stormRim);
@@ -96,7 +103,11 @@ export function island(variant = 'day') {
       dust.userData.update(t); spray.material.opacity = 0.4 + 0.15 * Math.sin(t * 5);
       cube.visible = !!st.cube; if (st.cube) { cube.position.set(...st.cube); cube.rotation.set(t * 0.4, t * 0.6, t * 0.2); cg.material.opacity = 0.45 + 0.15 * Math.sin(t * 4); }
       rocket.visible = !!st.rocket; if (st.rocket) { rocket.position.set(...st.rocket.p); rocket.rotation.z = st.rocket.tilt || 0; flameR.visible = !!st.rocket.fire; flameR.scale.setScalar(6 + Math.sin(t * 30) * 1.2); smokeR.update(t); }
-      fort.visible = !!st.fort; } };
+      fort.visible = !!st.fort;
+      const bk = st.build ?? 1; buildables.forEach(({ o, s: s0, th }) => { const u = clampU((bk - th) / 0.08); const e = u < 1 ? 1 + 2.7 * Math.pow(u - 1, 3) + 1.7 * Math.pow(u - 1, 2) : 1; o.scale.set(s0.x * e, s0.y * e, s0.z * e); o.visible = u > 0.001; });
+      const fl = st.flip || 0; g.rotation.set(0, 0, fl); g.position.set(0, Math.sin(Math.min(Math.PI, Math.abs(fl))) * 14, 0);
+      cracks.visible = !!st.crack; if (st.crack) { crackSegs.forEach(m => { const u = clampU((st.crack - m.userData.ord * 0.7) / 0.3); m.scale.set(u, 1, 0.6 + 0.6 * u); m.visible = u > 0; }); crackGlow.material.opacity = 0.5 * st.crack;
+        g.position.x = Math.sin(t * 37) * 0.25 * st.crack; g.position.y += Math.sin(t * 29) * 0.15 * st.crack; } } };
 }
 
 // ================================================================ BLACK HOLE (the game swallowed): accretion disk, debris spiralling in
@@ -112,6 +123,14 @@ export function blackhole() {
   const deb = []; for (let i = 0; i < 26; i++) { const d = new THREE.Group(); const s = 0.6 + hash(i, 91) * 1.8; const r = new THREE.Mesh(new THREE.DodecahedronGeometry(s, 0), mat('#6a5a4a')); d.add(r); const cap = new THREE.Mesh(new THREE.CylinderGeometry(s * 0.9, s * 0.9, s * 0.25, 7), mat('#7ab85a')); cap.position.y = s * 0.6; d.add(cap);
     if (i % 3 === 0) { cone(d, '#4f9a4a', s * 0.5, s * 1.2, 0, s * 0.7, 0, 6); } if (i % 5 === 1) box(d, '#e8dcc2', s, s * 0.9, s, 0, s * 0.7, 0); S.add(d); deb.push({ d, a0: hash(i, 92) * Math.PI * 2, r0: 18 + hash(i, 93) * 26, sp: 0.15 + hash(i, 94) * 0.2, y: (hash(i, 95) - 0.5) * 8 }); }
   const mini = flyingBus(); mini.scale.setScalar(0.35); S.add(mini);
+  // cold open: an island slab being torn into the hole, a full-size bus spinning in, rocks flying past camera
+  const slab = new THREE.Group(); { const sg = new THREE.CylinderGeometry(9, 5, 3, 14, 1); const top = new THREE.Mesh(sg, mat('#6a5a4a')); top.position.y = -1.5; slab.add(top); const grass = new THREE.Mesh(new THREE.CylinderGeometry(9.05, 9.05, 0.4, 14), mat('#7ab85a')); slab.add(grass);
+    const hc = ['#e8dcc2', '#f0c8a0', '#c8d8e8', '#e8e0a8'], rc = ['#c84a3a', '#3a6aa8', '#4a8a4a', '#d8902a']; for (let i = 0; i < 6; i++) { const a = i / 6 * Math.PI * 2; house(slab, Math.cos(a) * 5.2, Math.sin(a) * 5.2, { w: 2.2, h: 2.2 + (i % 3) * 0.6, d: 2, c: hc[i % 4], roof: rc[i % 4], ry: -a + Math.PI / 2, lit: 0.6 }); }
+    box(slab, '#e8dcc2', 1.4, 4.6, 1.4, 0, 0.2, 0); cone(slab, '#c84a3a', 1.2, 1.6, 0, 4.8, 0, 4); for (let i = 0; i < 10; i++) { const a = hash(i, 141) * 7, r = 2.5 + hash(i, 142) * 6; tree(slab, Math.cos(a) * r, Math.sin(a) * r, 1.6 + hash(i, 143), i % 2); } }
+  S.add(slab); slab.visible = false;
+  const chunks = []; for (let i = 0; i < 16; i++) { const c = new THREE.Group(); const s = 0.5 + hash(i, 151) * 1.3; c.add(new THREE.Mesh(new THREE.DodecahedronGeometry(s, 0), mat('#6a5a4a'))); const cp = new THREE.Mesh(new THREE.CylinderGeometry(s * 0.85, s * 0.85, s * 0.3, 6), mat('#7ab85a')); cp.position.y = s * 0.55; c.add(cp); if (i % 3 === 0) tree(c, 0, 0, s * 1.6, 1); S.add(c); c.visible = false; chunks.push(c); }
+  const bigBus = flyingBus(); S.add(bigBus); bigBus.visible = false;
+  const flyers = []; for (let i = 0; i < 22; i++) { const s = 0.25 + hash(i, 161) * 0.9; const m = new THREE.Mesh(new THREE.DodecahedronGeometry(s, 0), mat(i % 4 ? '#5a4a3e' : '#7ab85a')); S.add(m); m.visible = false; flyers.push(m); }
   const strands = motes(S, { n: 400, box: [60, 20, 40], center: [0, 4, -30], color: '#ffc890', size: 0.12, rise: 0, seed: 97, opacity: 0.6 });
   function drawDisk(t) { const k = dT.canvas.getContext('2d'); k.clearRect(0, 0, 512, 512); k.save(); k.translate(256, 256);
     for (let i = 0; i < 48; i++) { const r = 70 + hash(i, 98) * 180, a0 = hash(i, 99) * 7 + t * (2.4 - r / 200); k.strokeStyle = `hsla(${20 + hash(i, 100) * 40},100%,${55 + hash(i, 101) * 25}%,${0.35 + hash(i, 102) * 0.5})`; k.lineWidth = 3 + hash(i, 103) * 10; k.beginPath(); k.arc(0, 0, r, a0, a0 + 1 + hash(i, 104) * 2); k.stroke(); }
@@ -120,7 +139,16 @@ export function blackhole() {
     update(t, st = {}) { const hole = st.hole !== false; [core, disk, halo, big, mini].forEach(o => o.visible = hole); deb.forEach(o => o.d.visible = hole); pur.material.opacity = hole ? 0.3 : 0.5; drawDisk(t); disk.rotation.z = -t * 0.25; halo.material.opacity = 0.75 + 0.15 * Math.sin(t * 3);
       deb.forEach((o, i) => { const life = ((t * o.sp * 0.25 + hash(i, 96)) % 1); const r = o.r0 * (1 - life * 0.85), a = o.a0 + t * o.sp * 3 / Math.max(0.3, r / 20); o.d.position.set(Math.cos(a) * r, 4 + o.y * (1 - life) + Math.sin(a) * r * 0.25, -30 + Math.sin(a) * r * 0.5); o.d.rotation.set(t * 0.7 + i, t * 0.5 + i, 0); o.d.scale.setScalar(1 - life * 0.7); });
       const ml = (t * 0.06) % 1; const mr = 30 * (1 - ml * 0.8), ma = 2 + t * 0.2; mini.position.set(Math.cos(ma) * mr, 6 + Math.sin(ma) * 4, -30 + Math.sin(ma) * mr * 0.5); mini.rotation.set(t * 0.3, t * 0.6, t * 0.2); mini.userData.update(t);
-      strands.userData.update(t); strands.rotation.y = t * 0.3; } };
+      strands.userData.update(t); strands.rotation.y = t * 0.3;
+      if (st.hum !== undefined && hole) { const p = 1 + st.hum * 0.12 * Math.sin(t * 14); halo.scale.setScalar(p); big.scale.setScalar(70 * p); } else { halo.scale.setScalar(1); big.scale.setScalar(70); }
+      const C = core.position; const rip = st.rip; slab.visible = !!rip; chunks.forEach(c => c.visible = !!rip);
+      if (rip) { const k = rip.k, e = k * k; const p0 = rip.p0 || [0, 0, 12]; const p = p0.map((v, i) => v + (C.getComponent(i) - v) * e);
+        slab.position.set(...p); slab.rotation.set(0.5 + k * 1.4, t * 0.4 + k * 2, 0.3 * Math.sin(t)); const sq = Math.max(0.05, 1 - e * 0.9); slab.scale.set(sq, sq, sq * (1 + k * 2.2));
+        chunks.forEach((c, i) => { const lag = clampU(k * 1.6 - hash(i, 152) * 0.6); const off = [Math.cos(i * 2.3) * 9, Math.sin(i * 1.7) * 3, Math.sin(i * 2.3) * 9]; const q = [p[0] + off[0], p[1] + off[1], p[2] + off[2]];
+          c.position.set(...q.map((v, j) => v + (C.getComponent(j) - v) * lag * lag)); c.rotation.set(t * 2 + i, t * 1.5 + i, 0); c.scale.setScalar(Math.max(0.05, 1 - lag * 0.95)); c.visible = lag < 0.98; }); }
+      bigBus.visible = !!st.bus; if (st.bus) { bigBus.position.set(...st.bus.p); bigBus.rotation.set(st.bus.r[0], st.bus.r[1], st.bus.r[2]); bigBus.scale.setScalar(st.bus.s || 1); bigBus.userData.update(t); }
+      flyers.forEach(m => m.visible = !!st.fly); if (st.fly) { const cp = st.fly.cam; flyers.forEach((m, i) => { const life = (t * (0.55 + hash(i, 162) * 0.5) + hash(i, 163)) % 1; const a = [C.x + (hash(i, 164) - 0.5) * 14, C.y + (hash(i, 165) - 0.5) * 8, C.z + 6];
+        const b = [cp[0] + (hash(i, 166) - 0.5) * 10, cp[1] + (hash(i, 167) - 0.5) * 7, cp[2] + 4]; const e = life * life; m.position.set(a[0] + (b[0] - a[0]) * e, a[1] + (b[1] - a[1]) * e, a[2] + (b[2] - a[2]) * e); m.rotation.set(t * 3 + i, t * 2 + i, 0); }); } } };
 }
 
 // ================================================================ CONCERT: island-beach stage at night, LED wall, light towers, lasers, fireworks
