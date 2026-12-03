@@ -15,3 +15,12 @@ git commit -qm "fortnite-explainer: long-form 16:9 1080p30 rendered + SRT
 Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
 Claude-Session: https://claude.ai/code/session_01D7r6bC4kLydfWTtY4rhqgu" || true
 for i in 1 2 3 4; do git push -q origin HEAD && break || sleep $((2**i)); done
+# TikTok parts from the finished long-form (one per chapter), pushed together.
+nice -n 5 python3 tools/tiktok.py --video build/longform_video.mp4 2>&1 | tee -a build/longform.log
+git add tiktok tiktok_parts.json tools/tiktok.py
+git commit -qm "fortnite-explainer: TikTok parts 1-12 (one per chapter, cut from the long-form)
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01D7r6bC4kLydfWTtY4rhqgu" || true
+for i in 1 2 3 4; do git push -q origin HEAD && break || sleep $((2**i)); done
+echo "$(date -u +%H:%M) tiktok ok" >> build/longform.log
