@@ -92,7 +92,7 @@ fi = int(0.06 * SR); fo = int(0.25 * SR); out[:, :fi] *= np.linspace(0, 1, fi); 
 raw = os.path.join(B, "sfx.wav"); open(raw + ".f32", "wb").write(out.T.astype(np.float32).tobytes())
 subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "f32le", "-ar", str(SR), "-ac", "2", "-i", raw + ".f32", "-c:a", "pcm_s24le", raw], check=True); os.remove(raw + ".f32")
 m = subprocess.run(["ffmpeg", "-i", raw, "-af", "loudnorm=I=-14:TP=-1.5:LRA=11:print_format=json", "-f", "null", "-"], capture_output=True, text=True).stderr; js = json.loads(m[m.rindex("{"):m.rindex("}") + 1])
-ln = f"loudnorm=I=-14:TP=-1.5:LRA=11:measured_I={js['input_i']}:measured_TP={js['input_tp']}:measured_LRA={js['input_lra']}:measured_thresh={js['input_thresh']}:offset={js['target_offset']}:linear=true,alimiter=limit=0.87:level=false"
+ln = f"loudnorm=I=-14:TP=-1.5:LRA=11:measured_I={js['input_i']}:measured_TP={js['input_tp']}:measured_LRA={js['input_lra']}:measured_thresh={js['input_thresh']}:offset={js['target_offset']}:linear=true,alimiter=limit=0.74:level=false:attack=1:release=40"
 mix = os.path.join(B, "mix.wav"); subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", raw, "-af", ln, "-ar", "48000", "-c:a", "pcm_s24le", mix], check=True)
 e = subprocess.run(["ffmpeg", "-nostats", "-i", mix, "-af", "ebur128=peak=true", "-f", "null", "-"], capture_output=True, text=True).stderr
 print("I", re.findall(r"I:\s+(-?[\d.]+) LUFS", e)[-1], "TP", re.findall(r"Peak:\s+(-?[\d.]+) dBFS", e)[-1])
