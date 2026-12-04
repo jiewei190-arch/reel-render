@@ -1,0 +1,58 @@
+{
+  "kind": "new proposed visual-proof storyboard, not source shot timing",
+  "width": 1920,
+  "height": 1080,
+  "fps": 24,
+  "duration_frames": 720,
+  "audio": "silent visual proof until actual new narration is available",
+  "shots": [
+    {
+      "id": "proof_01",
+      "start_frame": 0,
+      "end_frame_exclusive": 96,
+      "set_id": "cosmos",
+      "composition": "Wide space establishing shot",
+      "action_targets": "Planets and separate star layers; a small figure enters the composition."
+    },
+    {
+      "id": "proof_02",
+      "start_frame": 96,
+      "end_frame_exclusive": 216,
+      "set_id": "village",
+      "composition": "Back-view crowd tableau",
+      "action_targets": "Hero back view, crowd eye lines, one restrained hand gesture."
+    },
+    {
+      "id": "proof_03",
+      "start_frame": 216,
+      "end_frame_exclusive": 312,
+      "set_id": "tent_interior",
+      "composition": "Expressive face close-up",
+      "action_targets": "Independent brows, pupils, blink and three facial states."
+    },
+    {
+      "id": "proof_04",
+      "start_frame": 312,
+      "end_frame_exclusive": 432,
+      "set_id": "green_throne_room",
+      "composition": "Medium seated authority shot",
+      "action_targets": "Held globe tracks the hand; body sits convincingly on the throne."
+    },
+    {
+      "id": "proof_05",
+      "start_frame": 432,
+      "end_frame_exclusive": 600,
+      "set_id": "origin_lab",
+      "composition": "Portal action tableau",
+      "action_targets": "Portal interior behind frame; magic in front of hand; one foreground prop occlusion."
+    },
+    {
+      "id": "proof_06",
+      "start_frame": 600,
+      "end_frame_exclusive": 720,
+      "set_id": "balcony",
+      "composition": "Two-character reaction",
+      "action_targets": "Alternating attention, a clear gesture/reaction and a final readable held pose."
+    }
+  ]
+}

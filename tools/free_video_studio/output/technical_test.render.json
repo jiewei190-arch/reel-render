@@ -1,0 +1,32 @@
+{
+  "manifest": "output/technical_test.json",
+  "output": "output/technical_test.mp4",
+  "width": 540,
+  "height": 960,
+  "fps": 30,
+  "duration": 15.021333,
+  "technical_test": true,
+  "shots": [
+    {
+      "id": "test_1",
+      "start": 0.0,
+      "duration": 5.0
+    },
+    {
+      "id": "test_2",
+      "start": 5.0,
+      "duration": 5.0
+    },
+    {
+      "id": "test_3",
+      "start": 10.0,
+      "duration": 5.0
+    }
+  ],
+  "new_api_charges_usd": 0,
+  "review_required": [
+    "Watch full edit",
+    "Listen to narration",
+    "Inspect captions on a phone"
+  ]
+}

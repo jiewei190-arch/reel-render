@@ -1,0 +1,103 @@
+{
+  "kind": "Proposed editable 2D vector puppet rig; inferred build method, not recovered creator rig",
+  "source_evidence": [
+    "reference/previews/0040s.jpg",
+    "reference/previews/0140s.jpg",
+    "reference/previews/0710s.jpg",
+    "reference/previews/0740s.jpg",
+    "reference/previews/1130s.jpg"
+  ],
+  "proportions": {
+    "adult_height_in_head_units": "roughly 2.5-3; visual estimate",
+    "head_fraction_of_height": "about 0.33-0.40; preserve per-character silhouette",
+    "eye_span_fraction_of_head_width": "about 0.55-0.70; visual target, not measured source geometry"
+  },
+  "draw_order_back_to_front": [
+    "cape_back",
+    "leg_far",
+    "leg_near",
+    "arm_far_upper",
+    "arm_far_lower",
+    "torso",
+    "neck",
+    "head_base",
+    "ear_far",
+    "ear_near",
+    "hair_back",
+    "eye_whites",
+    "pupils",
+    "upper_lids",
+    "brows",
+    "nose",
+    "mouth",
+    "hair_front",
+    "hood_or_helmet",
+    "arm_near_upper",
+    "arm_near_lower",
+    "hand_near",
+    "held_prop",
+    "selective_highlights"
+  ],
+  "pivots": [
+    "feet_ground",
+    "hips",
+    "shoulder_left",
+    "shoulder_right",
+    "elbow_left",
+    "elbow_right",
+    "wrist_left",
+    "wrist_right",
+    "neck",
+    "cape_top"
+  ],
+  "face_states": [
+    "neutral",
+    "warm_smile",
+    "half_lidded_dry",
+    "angry",
+    "sad",
+    "shock",
+    "eyes_closed",
+    "teeth_grit"
+  ],
+  "mouth_shapes": [
+    "closed",
+    "small_open",
+    "wide_open",
+    "round_o",
+    "teeth",
+    "smile"
+  ],
+  "body_poses": [
+    "idle",
+    "explain_one_hand",
+    "palms_up",
+    "point",
+    "folded_arms",
+    "hand_to_chest",
+    "hand_to_chin",
+    "raised_power_hand",
+    "seated",
+    "back_view"
+  ],
+  "doom_variants": [
+    "masked_green",
+    "young_unmasked",
+    "adult_unmasked",
+    "scarred_unmasked",
+    "bandaged",
+    "crowned"
+  ],
+  "proposed_animation_defaults_at_24fps": {
+    "blink_closed_frames": "2-3",
+    "blink_total_frames": "4-6",
+    "blink_gap_seconds": "vary between 2.5 and 5.5 with deterministic timing",
+    "gesture_duration_frames": "6-12",
+    "gesture_anticipation_frames": "2-3",
+    "gesture_settle_frames": "2-4",
+    "breathing_vertical_px_at_1080p": "1-3, only when appropriate",
+    "camera_push_duration_seconds": "3-6",
+    "camera_push_scale": "1.00 to 1.03-1.06"
+  },
+  "timing_note": "All animation numbers are proposed starting values. Source motion was not accessible and these are not measurements."
+}
