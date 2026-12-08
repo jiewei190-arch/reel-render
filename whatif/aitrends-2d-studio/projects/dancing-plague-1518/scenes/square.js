@@ -87,7 +87,7 @@ registerShot('s06', { kind: '3d',
     s.a.face(EXPR.sad, t); s.b.face({ ...EXPR.deadpan, lid: 0.5, pupil: [0, 0] }, t); s.c.face(EXPR.worried, t);
     s.bg.forEach((b, i) => b.pose(dance(t + i * 0.3, { speed: 3.0, seed: i })));
     const k = ease.inOut(prog(t, j - 0.15, j + 0.45));
-    s.stage.cam(...(() => { const A = { pos: [0, 2.05, 4.3], look: [0, 1.95, 0], fov: 36 }, B = { pos: [0.05, 0.5, 5.4], look: [0, 0.55, 0], fov: 20 }; const d = drift(t, 0.02, 4); return [[lerp(A.pos[0], B.pos[0], k) + d[0], lerp(A.pos[1], B.pos[1], k) + d[1], lerp(A.pos[2], B.pos[2], k) - t * 0.08], A.look.map((x, i) => lerp(x, B.look[i], k)), lerp(A.fov, B.fov, k)]; })());
+    s.stage.cam(...(() => { const A = { pos: [0, 2.05, 4.3], look: [0, 1.95, 0], fov: 36 }, B = { pos: [1.1, 0.55, 5.0], look: [1.1, 0.6, 0], fov: 24 }; const d = drift(t, 0.02, 4); return [[lerp(A.pos[0], B.pos[0], k) + d[0], lerp(A.pos[1], B.pos[1], k) + d[1], lerp(A.pos[2], B.pos[2], k) - t * 0.08], A.look.map((x, i) => lerp(x, B.look[i], k)), lerp(A.fov, B.fov, k)]; })());
     s.k = k; },
   overlay(g, t, info, s) { reactions(g, t, s, FX06); if (s.k > 0.6) reactions(g, t, s, [{ fx: 'speedlines', at: 0, scale: 1.0 }]); },
 });
