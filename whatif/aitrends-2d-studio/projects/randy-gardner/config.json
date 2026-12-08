@@ -1,0 +1,39 @@
+{
+ "title": "A Teen Stayed Awake 11 Days for a Science Fair",
+ "aspect": "9:16",
+ "resolution": "1080p",
+ "fps": 30,
+ "style": "toon",
+ "voiceover": "input/voiceover.mp3",
+ "script": "input/script.txt",
+ "duration": 39.6,
+ "captions": true,
+ "bars": "none",
+ "fadeIn": 0,
+ "fadeOut": 0.5,
+ "music": {
+  "enabled": true,
+  "file": "input/music_bed.wav",
+  "gainDb": -19
+ },
+ "sfx": {
+  "enabled": true,
+  "gainDb": -6
+ },
+ "loudness": -14,
+ "captionStyle": {
+  "y": 0.77,
+  "gold": [
+   "1964",
+   "eleven",
+   "seventeenyearold",
+   "264",
+   "sixtyfour",
+   "fourteen",
+   "stanford",
+   "pinball",
+   "insomnia",
+   "guinness"
+  ]
+ }
+}

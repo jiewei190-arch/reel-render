@@ -1,0 +1,403 @@
+{
+ "duration": 39.6,
+ "shots": [
+  {
+   "id": "s01",
+   "start": 0,
+   "end": 4.56,
+   "line": "In 1964, a seventeen-year-old stayed awake for eleven days.",
+   "scene": "bedroom",
+   "set": "bedroom",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "toon3d:clock",
+     "gain": -10
+    },
+    {
+     "at": 2.4,
+     "name": "toon3d:riser",
+     "gain": -14
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "start": 4.56,
+   "end": 6.9,
+   "line": "For a science fair.",
+   "scene": "bedroom",
+   "set": "bedroom",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "toon3d:pop",
+     "gain": -16
+    },
+    {
+     "at": 1.25,
+     "name": "toon3d:pop",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "start": 6.9,
+   "end": 12.7,
+   "line": "Randy Gardner and two friends in San Diego wanted to know what happens if you just... don't sleep.",
+   "scene": "scienceFair",
+   "set": "scienceFair",
+   "in": {
+    "type": "whipBlur",
+    "dir": 1
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "toon3d:whoosh",
+     "gain": -12
+    },
+    {
+     "word": "know",
+     "name": "toon3d:chime",
+     "gain": -10
+    },
+    {
+     "word": "what",
+     "name": "toon3d:boing",
+     "gain": -16
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "start": 12.7,
+   "end": 15.0,
+   "line": "His friends took shifts keeping him awake.",
+   "scene": "bedroom",
+   "set": "bedroom",
+   "in": {
+    "type": "dip",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "toon3d:click",
+     "gain": -8
+    },
+    {
+     "at": 0.05,
+     "name": "toon3d:paper",
+     "gain": -12
+    },
+    {
+     "at": 0.767,
+     "name": "toon3d:scratch",
+     "gain": -16
+    },
+    {
+     "at": 0.82,
+     "name": "toon3d:paper",
+     "gain": -12
+    },
+    {
+     "at": 1.533,
+     "name": "toon3d:paper",
+     "gain": -12
+    },
+    {
+     "at": 1.6,
+     "name": "toon3d:ding",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "start": 15.0,
+   "end": 18.4,
+   "line": "Then it got weird. His memory slipped.",
+   "scene": "bedroom",
+   "set": "bedroom",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "toon3d:tick",
+     "gain": -10
+    },
+    {
+     "at": 0.9,
+     "name": "toon3d:tick",
+     "gain": -12
+    },
+    {
+     "word": "weird",
+     "offset": 0.25,
+     "name": "toon3d:whoosh",
+     "gain": -12
+    },
+    {
+     "word": "memory",
+     "name": "toon3d:pop",
+     "gain": -12
+    },
+    {
+     "word": "memory",
+     "offset": 0.5,
+     "name": "toon3d:pop",
+     "gain": -12
+    },
+    {
+     "word": "memory",
+     "offset": 0.8,
+     "name": "toon3d:pop",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "start": 18.4,
+   "end": 19.55,
+   "line": "He got moody.",
+   "scene": "kitchen",
+   "set": "kitchen",
+   "in": {
+    "type": "whipBlur",
+    "dir": -1
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "toon3d:buzz",
+     "gain": -8
+    },
+    {
+     "at": 0.6,
+     "name": "toon3d:buzz",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "start": 19.55,
+   "end": 21.55,
+   "line": "He saw things that weren't there.",
+   "scene": "duskStreet",
+   "set": "duskStreet",
+   "in": {
+    "type": "fade",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "toon3d:suspense",
+     "gain": -12
+    },
+    {
+     "word": "things",
+     "offset": -0.05,
+     "name": "toon3d:magic",
+     "gain": -8
+    },
+    {
+     "word": "there",
+     "offset": 0.25,
+     "name": "toon3d:zap",
+     "gain": -14
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "start": 21.55,
+   "end": 24.65,
+   "line": "A sleep researcher from Stanford drove down to watch.",
+   "scene": "nightRoad",
+   "set": "nightRoad",
+   "in": {
+    "type": "dip",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "toon3d:engine",
+     "gain": -12
+    },
+    {
+     "word": "Stanford",
+     "offset": -0.1,
+     "name": "toon3d:whoosh",
+     "gain": -10
+    },
+    {
+     "word": "Stanford",
+     "offset": 0.0,
+     "name": "toon3d:impact",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "start": 24.65,
+   "end": 26.7,
+   "line": "Randy beat him at pinball.",
+   "scene": "arcade",
+   "set": "arcade",
+   "in": {
+    "type": "whipBlur",
+    "dir": 1
+   },
+   "sfx": [
+    {
+     "word": "beat",
+     "name": "toon3d:ding",
+     "gain": -10
+    },
+    {
+     "word": "beat",
+     "offset": 0.18,
+     "name": "toon3d:ding",
+     "gain": -10
+    },
+    {
+     "word": "beat",
+     "offset": 0.36,
+     "name": "toon3d:ding",
+     "gain": -10
+    },
+    {
+     "word": "pinball",
+     "offset": 0.15,
+     "name": "toon3d:success",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "start": 26.7,
+   "end": 29.85,
+   "line": "After two hundred and sixty-four hours, he stopped.",
+   "scene": "bedroom",
+   "set": "bedroom",
+   "in": {
+    "type": "dipWhite",
+    "dur": 0.35
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "toon3d:tick",
+     "gain": -12
+    },
+    {
+     "word": "sixty-four",
+     "offset": 0.2,
+     "name": "toon3d:ding",
+     "gain": -12
+    },
+    {
+     "word": "stopped",
+     "offset": 0.33,
+     "name": "toon3d:thud",
+     "gain": -12
+    },
+    {
+     "word": "stopped",
+     "offset": 0.6,
+     "name": "toon3d:success",
+     "gain": -16
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "start": 29.85,
+   "end": 31.95,
+   "line": "He slept about fourteen hours.",
+   "scene": "bedroom",
+   "set": "bedroom",
+   "in": {
+    "type": "fade",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "toon3d:clock",
+     "gain": -10
+    },
+    {
+     "at": 0.05,
+     "name": "toon3d:whoosh",
+     "gain": -14
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "start": 31.95,
+   "end": 35.75,
+   "line": "Decades later, he said he'd struggled with insomnia for years.",
+   "scene": "bedroom",
+   "set": "bedroom",
+   "in": {
+    "type": "iris"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "toon3d:tick",
+     "gain": -14
+    },
+    {
+     "at": 1.4,
+     "name": "toon3d:tick",
+     "gain": -14
+    },
+    {
+     "at": 2.6,
+     "name": "toon3d:tick",
+     "gain": -14
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "start": 35.75,
+   "end": 39.6,
+   "line": "And Guinness? It won't even accept the record anymore.",
+   "scene": "document",
+   "set": "document",
+   "in": {
+    "type": "dip",
+    "dur": 0.35
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "toon3d:paper",
+     "gain": -10
+    },
+    {
+     "word": "accept",
+     "name": "toon3d:stamp",
+     "gain": -6
+    }
+   ]
+  }
+ ]
+}

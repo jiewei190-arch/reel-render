@@ -1,0 +1,90 @@
+[
+ {
+  "i": 0,
+  "start": 0.0,
+  "speechStart": 0.0,
+  "speechEnd": 4.56,
+  "text": "In 1964, a seventeen-year-old stayed awake for eleven days.",
+  "end": 4.41
+ },
+ {
+  "i": 1,
+  "start": 4.41,
+  "speechStart": 4.56,
+  "speechEnd": 6.06,
+  "text": "For a science fair.",
+  "end": 6.81
+ },
+ {
+  "i": 2,
+  "start": 6.81,
+  "speechStart": 6.96,
+  "speechEnd": 12.18,
+  "text": "Randy Gardner and two friends in San Diego wanted to know what happens if you just... don't sleep.",
+  "end": 12.69
+ },
+ {
+  "i": 3,
+  "start": 12.69,
+  "speechStart": 12.84,
+  "speechEnd": 14.7,
+  "text": "His friends took shifts keeping him awake.",
+  "end": 14.95
+ },
+ {
+  "i": 4,
+  "start": 14.95,
+  "speechStart": 15.1,
+  "speechEnd": 19.26,
+  "text": "Then it got weird. His memory slipped. He got moody.",
+  "end": 19.47
+ },
+ {
+  "i": 5,
+  "start": 19.47,
+  "speechStart": 19.62,
+  "speechEnd": 21.14,
+  "text": "He saw things that weren't there.",
+  "end": 21.55
+ },
+ {
+  "i": 6,
+  "start": 21.55,
+  "speechStart": 21.7,
+  "speechEnd": 26.0,
+  "text": "A sleep researcher from Stanford drove down to watch. Randy beat him at pinball.",
+  "end": 25.85
+ },
+ {
+  "i": 7,
+  "start": 25.85,
+  "speechStart": 26.0,
+  "speechEnd": 29.4,
+  "text": "After two hundred and sixty-four hours, he stopped.",
+  "end": 29.85
+ },
+ {
+  "i": 8,
+  "start": 29.85,
+  "speechStart": 30.0,
+  "speechEnd": 31.42,
+  "text": "He slept about fourteen hours.",
+  "end": 31.93
+ },
+ {
+  "i": 9,
+  "start": 31.93,
+  "speechStart": 32.08,
+  "speechEnd": 36.4,
+  "text": "Decades later, he said he'd struggled with insomnia for years. And Guinness?",
+  "end": 36.81
+ },
+ {
+  "i": 10,
+  "start": 36.81,
+  "speechStart": 36.96,
+  "speechEnd": 38.4,
+  "text": "It won't even accept the record anymore.",
+  "end": 39.9
+ }
+]
