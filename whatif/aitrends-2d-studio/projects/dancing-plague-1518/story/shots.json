@@ -1,0 +1,309 @@
+{
+ "title": "The Town That Couldn't Stop Dancing (1518)",
+ "duration": 40.4,
+ "shots": [
+  {
+   "id": "s01",
+   "start": 0.0,
+   "end": 4.62,
+   "line": "In 1518, a town started dancing. And couldn't stop.",
+   "scene": "square",
+   "set": "square",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "toon3d:riser",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "start": 4.62,
+   "end": 5.25,
+   "line": "(beat)",
+   "scene": "square",
+   "set": "square",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": []
+  },
+  {
+   "id": "s03",
+   "start": 5.25,
+   "end": 7.25,
+   "line": "July. Strasbourg.",
+   "scene": "square",
+   "set": "square",
+   "in": {
+    "type": "whipBlur",
+    "dir": 1
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "toon3d:whoosh",
+     "gain": -8
+    },
+    {
+     "word": "july",
+     "name": "toon3d:impact",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "start": 7.25,
+   "end": 11.35,
+   "line": "A woman steps into the street and starts to dance. For days.",
+   "scene": "square",
+   "set": "square",
+   "in": {
+    "type": "fade",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "word": "for",
+     "after": 2.0,
+     "name": "toon3d:clock",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "start": 11.35,
+   "end": 15.55,
+   "line": "Within a week, dozens join her. By some accounts, hundreds.",
+   "scene": "square",
+   "set": "square",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "toon3d:crowd",
+     "gain": -14
+    },
+    {
+     "word": "dozens",
+     "name": "toon3d:tick",
+     "gain": -12
+    },
+    {
+     "word": "hundreds",
+     "name": "toon3d:impact",
+     "gain": -10
+    },
+    {
+     "word": "hundreds",
+     "name": "toon3d:footsteps",
+     "gain": -14
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "start": 15.55,
+   "end": 18.7,
+   "line": "No smiles. Just feet that won't quit.",
+   "scene": "square",
+   "set": "square",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "toon3d:footsteps",
+     "gain": -12
+    },
+    {
+     "word": "just",
+     "name": "toon3d:footsteps",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "start": 18.7,
+   "end": 21.8,
+   "line": "So the city tried a cure. They hired musicians.",
+   "scene": "council",
+   "set": "council",
+   "in": {
+    "type": "iris"
+   },
+   "sfx": [
+    {
+     "word": "musicians",
+     "name": "toon3d:ding",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "start": 21.8,
+   "end": 25.55,
+   "line": "They built a stage. More dancing, they figured, would burn it out.",
+   "scene": "square",
+   "set": "square",
+   "in": {
+    "type": "whipBlur",
+    "dir": -1
+   },
+   "sfx": [
+    {
+     "word": "built",
+     "name": "toon3d:pop",
+     "gain": -10
+    },
+    {
+     "word": "built",
+     "offset": 0.45,
+     "name": "toon3d:pop",
+     "gain": -10
+    },
+    {
+     "word": "built",
+     "offset": 0.9,
+     "name": "toon3d:pop",
+     "gain": -10
+    },
+    {
+     "word": "built",
+     "offset": 1.35,
+     "name": "toon3d:success",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "start": 25.55,
+   "end": 27.15,
+   "line": "It made it worse.",
+   "scene": "square",
+   "set": "square",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "toon3d:boing",
+     "gain": -12
+    },
+    {
+     "word": "worse",
+     "name": "toon3d:fail",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "start": 27.15,
+   "end": 32.6,
+   "line": "Later accounts claim people danced until they died. Historians still argue about that.",
+   "scene": "dusk",
+   "set": "dusk",
+   "in": {
+    "type": "dip",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "toon3d:suspense",
+     "gain": -12
+    },
+    {
+     "word": "historians",
+     "name": "toon3d:paper",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "start": 32.6,
+   "end": 35.25,
+   "line": "In the end, the city banned public dancing",
+   "scene": "square",
+   "set": "square",
+   "in": {
+    "type": "fade",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "toon3d:knock",
+     "gain": -8
+    },
+    {
+     "at": 0.55,
+     "name": "toon3d:knock",
+     "gain": -8
+    },
+    {
+     "word": "banned",
+     "name": "toon3d:stamp",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "start": 35.25,
+   "end": 37.3,
+   "line": "and sent the dancers to a shrine.",
+   "scene": "road",
+   "set": "road",
+   "in": {
+    "type": "fade",
+    "dur": 0.35
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "toon3d:creak",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "start": 37.3,
+   "end": 40.4,
+   "line": "And nobody knows why it started.",
+   "scene": "square",
+   "set": "square",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "word": "why",
+     "name": "toon3d:boing",
+     "gain": -14
+    },
+    {
+     "at": 1.85,
+     "name": "toon3d:suspense",
+     "gain": -12
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "title": "The Town That Couldn't Stop Dancing (1518)",
+ "aspect": "9:16",
+ "resolution": "1080p",
+ "fps": 30,
+ "style": "toon",
+ "voiceover": "input/voiceover.mp3",
+ "script": "input/script.txt",
+ "duration": 40.4,
+ "captions": true,
+ "bars": "none",
+ "fadeIn": 0.0,
+ "fadeOut": 0.6,
+ "music": {
+  "enabled": true,
+  "file": "toon3d:mystery",
+  "gainDb": -17
+ },
+ "sfx": {
+  "enabled": true,
+  "gainDb": -6
+ },
+ "loudness": -14,
+ "captionStyle": {
+  "y": 0.7,
+  "gold": [
+   "1518",
+   "hundreds",
+   "worse",
+   "banned",
+   "why"
+  ]
+ }
+}
