@@ -68,7 +68,20 @@ def main():
     # ---- music
     mcfg = cfg.get("music", {}) or {}
     if mcfg.get("enabled", True) and not a.no_music:
-        if mcfg.get("file"):
+        if mcfg.get("sections"):
+            # several beds on one timeline: [{file, from, to, fadeIn, fadeOut, gainDb}] (each looped/trimmed to its span)
+            mus = np.zeros((n, 2), np.float32)
+            for sec in mcfg["sections"]:
+                src = as_stereo(load_any(kit_audio(sec["file"], "music") or os.path.join(P, sec["file"])))
+                a0, a1 = secs(sec.get("from", 0)), min(n, secs(sec.get("to", total))); ln = a1 - a0
+                if ln <= 0: continue
+                seg = np.concatenate([src] * int(np.ceil(ln / len(src))))[:ln].copy()
+                fi, fo = min(ln, secs(sec.get("fadeIn", 0.3))), min(ln, secs(sec.get("fadeOut", 0.5)))
+                if fi: seg[:fi] *= np.linspace(0, 1, fi)[:, None]
+                if fo: seg[-fo:] *= np.linspace(1, 0, fo)[:, None]
+                seg *= db(sec.get("gainDb", 0) - rms_db(seg[seg.any(1)] if seg.any() else seg))
+                mus[a0:a1] += seg
+        elif mcfg.get("file"):
             mus = load_any(kit_audio(mcfg["file"], "music") or os.path.join(P, mcfg["file"]))
             reps = int(np.ceil(n / len(mus))); mus = np.concatenate([mus] * reps)[:n]
             k = secs(3); mus[-k:] *= np.linspace(1, 0, k)[:, None]
@@ -78,7 +91,7 @@ def main():
             print(f"generating music: {len(plan)} section(s) — " + ", ".join(f"{s['mood']}@{s.get('intensity', .5)}" for s in plan))
             mus = MUSIC.render_score(plan, total, mcfg.get("seed", 1), mcfg.get("key")); write_wav(path, mus)
         mus = as_stereo(mus)[:n]; mus = np.concatenate([mus, np.zeros((n - len(mus), 2), np.float32)])
-        mus *= db(v_rms + mcfg.get("gainDb", -17) - rms_db(mus))
+        mus *= db(v_rms + mcfg.get("gainDb", -17) - rms_db(mus[np.abs(mus).mean(1) > 1e-5] if np.any(np.abs(mus).mean(1) > 1e-5) else mus))
         mus *= db(-9 * env)[:, None]
         mix += mus
     # ---- sfx + ambience
@@ -125,7 +138,10 @@ def main():
     if peak > 0.95: mix = np.tanh(mix / peak * 1.2) / np.tanh(1.2) * 0.95
     raw = os.path.join(P, "build", "mix_raw.wav"); write_wav(raw, mix)
     out_wav = os.path.join(P, "build", "mix.wav"); lufs = cfg.get("loudness", -14)
-    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", raw, "-af", f"loudnorm=I={lufs}:TP=-1.5:LRA=11", "-ar", str(SR), out_wav], check=True)
+    meas = subprocess.run(["ffmpeg", "-hide_banner", "-i", raw, "-af", f"loudnorm=I={lufs}:TP=-1.5:LRA=11:print_format=json", "-f", "null", "-"], capture_output=True, text=True).stderr
+    m = json.loads(meas[meas.rindex("{"):meas.rindex("}") + 1])
+    ln2 = f"loudnorm=I={lufs}:TP=-1.5:LRA=11:measured_I={m['input_i']}:measured_TP={m['input_tp']}:measured_LRA={m['input_lra']}:measured_thresh={m['input_thresh']}:offset={m['target_offset']}:linear=true"
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", raw, "-af", ln2, "-ar", str(SR), out_wav], check=True)
     print(f"wrote {out_wav}  ({total:.1f}s, target {lufs} LUFS)")
     video = a.video or os.path.join(P, "build", "video_silent.mp4")
     if os.path.exists(video):

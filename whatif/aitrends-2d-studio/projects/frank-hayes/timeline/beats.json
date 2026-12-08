@@ -1,0 +1,90 @@
+[
+ {
+  "i": 0,
+  "start": 0.0,
+  "speechStart": 0.0,
+  "speechEnd": 2.7,
+  "text": "In 1923, a man won a horse race.",
+  "end": 3.19
+ },
+ {
+  "i": 1,
+  "start": 3.19,
+  "speechStart": 3.34,
+  "speechEnd": 4.88,
+  "text": "He'd died before the finish line.",
+  "end": 5.47
+ },
+ {
+  "i": 2,
+  "start": 5.47,
+  "speechStart": 5.62,
+  "speechEnd": 7.44,
+  "text": "Frank Hayes wasn't really a jockey.",
+  "end": 7.75
+ },
+ {
+  "i": 3,
+  "start": 7.75,
+  "speechStart": 7.9,
+  "speechEnd": 10.1,
+  "text": "He was a stable hand who'd never won a race.",
+  "end": 10.59
+ },
+ {
+  "i": 4,
+  "start": 10.59,
+  "speechStart": 10.74,
+  "speechEnd": 15.62,
+  "text": "At Belmont Park in New York, he finally got his shot, on a horse called Sweet Kiss.",
+  "end": 15.47
+ },
+ {
+  "i": 5,
+  "start": 15.47,
+  "speechStart": 15.62,
+  "speechEnd": 17.62,
+  "text": "Twenty-to-one.",
+  "end": 17.47
+ },
+ {
+  "i": 6,
+  "start": 17.47,
+  "speechStart": 17.62,
+  "speechEnd": 21.16,
+  "text": "Somewhere in the race, his heart gave out. Most likely a heart attack.",
+  "end": 21.37
+ },
+ {
+  "i": 7,
+  "start": 21.37,
+  "speechStart": 21.52,
+  "speechEnd": 22.88,
+  "text": "But he stayed in the saddle.",
+  "end": 23.43
+ },
+ {
+  "i": 8,
+  "start": 23.43,
+  "speechStart": 23.58,
+  "speechEnd": 27.24,
+  "text": "Sweet Kiss cleared the last jump... and won. By a head.",
+  "end": 27.59
+ },
+ {
+  "i": 9,
+  "start": 27.59,
+  "speechStart": 27.74,
+  "speechEnd": 30.22,
+  "text": "Nobody noticed until they came over to congratulate him.",
+  "end": 30.53
+ },
+ {
+  "i": 10,
+  "start": 30.53,
+  "speechStart": 30.68,
+  "speechEnd": 35.0,
+  "text": "He was buried in his racing silks. And Sweet Kiss? She never raced again.",
+  "end": 36.5
+ }
+]

@@ -40,6 +40,10 @@ export const POSE = {
   holdFront: P({ armL: [0.85, 0.25, 0.5], armR: [0.85, 0.25, 0.5], elbowL: 1.0, elbowR: 1.0 }),  // carrying something in front
   spearRest: P({ armR: [0.35, 0.22, 0.2], elbowR: 1.1, armL: [0.05, 0.12, 0], elbowL: 0.15 }),   // holding a spear upright in the right hand
   lean: P({ lean: 0, side: -0.1, armR: [0.35, 0.22, 0.2], elbowR: 1.15, legL: [0.12, -0.08], legR: [0, 0.12], headTilt: -0.12 }),
+  // riding (jockey crouch, astride a horse: knees out over the flanks, hands forward on the reins) and a limp, slumped ride
+  ride: P({ lean: 0.42, legL: [0.95, 0.95], legR: [0.95, 0.95], kneeL: 1.75, kneeR: 1.75, armL: [0.95, 0.22, 0], armR: [0.95, 0.22, 0], elbowL: 0.75, elbowR: 0.75, headNod: -0.3 }),
+  slumped: P({ lean: 0.78, side: -0.06, legL: [0.95, 0.95], legR: [0.95, 0.95], kneeL: 1.6, kneeR: 1.6, armL: [0.55, 0.3, 0], armR: [0.6, 0.28, 0], elbowL: 0.35, elbowR: 0.4, headNod: 0.35, headTilt: -0.12 }),
+  shovel: P({ lean: 0.3, armL: [0.9, 0.05, 0.3], armR: [0.6, 0.1, 0.4], elbowL: 0.7, elbowR: 0.4, legL: [0.25, 0.08], legR: [-0.2, 0.08], kneeL: 0.25, kneeR: 0.05 }),
   sleepy: P({ side: -0.12, armR: [0.35, 0.22, 0.2], elbowR: 1.15, headTilt: -0.3, headNod: 0.25, legL: [0.12, -0.08], legR: [0, 0.12] }),
 };
 export function mixPose(a, b, k) { return mixVal(P(a), P(b), clamp(k)); }
@@ -180,6 +184,12 @@ function bodyTexture(outfit, c) {
       band(0, 1, c.main || '#3f8a7a'); band(0, 0.4, c.legsTop || '#c2a878'); band(0.4, 0.43, shadeHex(c.legsTop || '#c2a878', -0.3));
       g.strokeStyle = shadeHex(c.main || '#3f8a7a', -0.3); g.lineWidth = 8; g.beginPath(); g.arc(cx, Y(1.02), 46, 0, Math.PI); g.stroke();
       if (c.print) { g.fillStyle = c.print; g.beginPath(); g.arc(cx, Y(0.72), 40, 0, 7); g.fill(); g.fillStyle = c.main || '#3f8a7a'; g.beginPath(); g.arc(cx, Y(0.72), 22, 0, 7); g.fill(); }
+    } else if (outfit === 'silks') {
+      const st = c.stripe || '#f2c230', mn = c.main || '#c8322a';
+      band(0, 1, mn); band(0, 0.4, c.legsTop || '#f4f0e6'); band(0.4, 0.43, shadeHex(c.legsTop || '#f4f0e6', -0.25));
+      band(0.6, 0.72, st); band(0.6, 0.615, shadeHex(st, -0.25)); band(0.705, 0.72, shadeHex(st, -0.25));
+      g.fillStyle = st; for (let i = 0; i < 8; i++) { const x = (i + 0.5) * (W / 8); g.beginPath(); g.moveTo(x, Y(0.9)); g.lineTo(x + 18, Y(0.82)); g.lineTo(x, Y(0.74)); g.lineTo(x - 18, Y(0.82)); g.fill(); }
+      g.strokeStyle = shadeHex(mn, -0.3); g.lineWidth = 8; g.beginPath(); g.arc(cx, Y(1.02), 40, 0, Math.PI); g.stroke();
     } else band(0, 1, c.main || '#888');
   }, { wrap: true, offset: [0.5, 0] });
 }
@@ -198,9 +208,11 @@ const OUTFIT = {
   hoodie:  { main: '#d9a21b', legs: '#2e3a52', feet: '#f2ead6', longSleeve: true },
   labcoat: { main: '#f4f2ec', legs: '#3a3f4a', feet: '#2a2220', longSleeve: true },
   tee:     { main: '#3f8a7a', legs: '#c2a878', feet: '#3a2a22', sleeve: true },
+  // racing silks (jockey): bold long-sleeved shirt with a chest band, white breeches, black boots. colors: { main, stripe, legsTop }
+  silks:   { main: '#c8322a', stripe: '#f2c230', legs: '#f4f0e6', feet: '#3a2a22', longSleeve: true },
 };
 export const OUTFITS = Object.keys(OUTFIT);
-export const HEADS = ['none', 'helmet', 'laurel', 'cap', 'cone', 'hood', 'beanie', 'ballcap', 'slouch'];
+export const HEADS = ['none', 'helmet', 'laurel', 'cap', 'cone', 'hood', 'beanie', 'ballcap', 'slouch', 'jockey', 'bowler', 'flatcap'];
 export const HAIRS = ['bald', 'bowl', 'curly', 'swoop', 'spiky', 'bun', 'horseshoe', 'long', 'bob', 'pigtails', 'messy'];
 
 // pill-shaped body profile (slightly fuller at the hips), uv.y = height 0..1 so outfit bands line up
@@ -355,6 +367,18 @@ export function bean(o = {}) {
   if (hg === 'ballcap') { const cm = m(hc || '#2f6fc0'); const dome = new THREE.Mesh(new THREE.SphereGeometry(R * 1.07, 32, 12, 0, Math.PI * 2, 0, 1.2), cm); dome.rotation.x = -0.2; dome.castShadow = true; head.add(dome);
     const brim = new THREE.Mesh(new THREE.CylinderGeometry(R * 0.62, R * 0.62, R * 0.06, 24, 1, false, -1.25, 2.5), cm); brim.position.set(0, R * 0.5, R * 0.62); brim.rotation.x = 0.22; brim.scale.z = 1.2; brim.castShadow = true; head.add(brim);
     const btn = new THREE.Mesh(sph(), cm); btn.scale.setScalar(R * 0.08); btn.position.set(0, R * 1.06, -R * 0.2); head.add(btn); }
+  if (hg === 'bowler') { const bm = m(hc || '#2a2428'); const dome = new THREE.Mesh(new THREE.SphereGeometry(R * 0.78, 28, 12, 0, Math.PI * 2, 0, Math.PI / 2), bm); dome.position.set(0, R * 0.72, -R * 0.04); dome.scale.y = 0.95; dome.castShadow = true; head.add(dome);
+    const brim = new THREE.Mesh(new THREE.CylinderGeometry(R * 1.12, R * 1.12, R * 0.05, 32), bm); brim.position.set(0, R * 0.72, -R * 0.04); brim.rotation.x = -0.12; brim.castShadow = true; head.add(brim);
+    const bnd = new THREE.Mesh(new THREE.CylinderGeometry(R * 0.79, R * 0.79, R * 0.1, 28), m(shadeHex(hc || '#2a2428', -0.4))); bnd.position.set(0, R * 0.79, -R * 0.04); head.add(bnd); }
+  if (hg === 'flatcap') { const fm = m(hc || '#7a6a58'); const dome = new THREE.Mesh(new THREE.SphereGeometry(R * 1.08, 28, 12, 0, Math.PI * 2, 0, 1.05), fm); dome.rotation.x = -0.32; dome.scale.set(1.02, 0.75, 1.12); dome.position.y = R * 0.12; dome.castShadow = true; head.add(dome);
+    const brim = new THREE.Mesh(new THREE.CylinderGeometry(R * 0.55, R * 0.55, R * 0.05, 24, 1, false, -1.1, 2.2), fm); brim.position.set(0, R * 0.62, R * 0.66); brim.rotation.x = 0.3; brim.castShadow = true; head.add(brim); }
+  let hatG = null;
+  if (hg === 'jockey') {   // jockey skull cap: snug dome in two colours, short peak, silk pompom. Detachable: parts.hat (a group on the head)
+    hatG = new THREE.Group(); head.add(hatG); const cm = m(hc || '#c8322a'), cm2 = m(o.headColor2 || shadeHex(hc || '#c8322a', 0.55));
+    for (let q = 0; q < 4; q++) { const seg = new THREE.Mesh(new THREE.SphereGeometry(R * 1.08, 12, 12, q * Math.PI / 2, Math.PI / 2, 0, 1.25), q % 2 ? cm2 : cm); seg.rotation.x = -0.22; seg.castShadow = true; hatG.add(seg); }
+    const peak = new THREE.Mesh(new THREE.CylinderGeometry(R * 0.55, R * 0.55, R * 0.05, 24, 1, false, -1.1, 2.2), cm); peak.position.set(0, R * 0.42, R * 0.66); peak.rotation.x = 0.28; peak.scale.z = 1.05; peak.castShadow = true; hatG.add(peak);
+    const pom = new THREE.Mesh(sph(), cm2); pom.scale.setScalar(R * 0.13); pom.position.set(0, R * 1.08, -R * 0.2); hatG.add(pom);
+  }
   if (hg === 'hoodDown' || o.hoodDown) { const hm = m(hc || c.main); const hd = new THREE.Mesh(new THREE.TorusGeometry(R * 0.62, R * 0.2, 10, 28), hm); hd.rotation.x = Math.PI / 2 + 0.35; hd.position.set(0, D.headY - R * 0.75, -R * 0.28); hd.scale.set(1, 1.15, 1); hd.castShadow = true; upper.add(hd); }
   if (hg === 'slouch') {   // Australian slouch hat: wide brim, left side pinned up, puggaree band
     const hm = m(hc || '#8a6e48'); const crown = new THREE.Mesh(new THREE.CylinderGeometry(R * 0.72, R * 0.92, R * 0.55, 28), hm); crown.position.set(0, R * 0.88, -R * 0.04); crown.rotation.x = -0.1; crown.castShadow = true; head.add(crown);
@@ -373,7 +397,7 @@ export function bean(o = {}) {
 
   // ---------- runtime API ----------
   const api = root;
-  api.parts = { rig, upper, body, head, eyes, brows, mouth, legs, arms, hairG };
+  api.parts = { rig, upper, body, head, eyes, brows, mouth, legs, arms, hairG, hat: hatG };
   api.hand = { L: arms.L.hand, R: arms.R.hand };
   api.hold = (side, obj) => { arms[side].hand.add(obj); return obj; };
   let curPose = P({});

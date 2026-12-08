@@ -1,0 +1,510 @@
+{
+ "source": "whisper:small.en+script",
+ "words": [
+  {
+   "word": "In",
+   "start": 0.0,
+   "end": 0.16
+  },
+  {
+   "word": "1923,",
+   "start": 0.16,
+   "end": 0.78
+  },
+  {
+   "word": "a",
+   "start": 1.46,
+   "end": 1.58
+  },
+  {
+   "word": "man",
+   "start": 1.58,
+   "end": 1.8
+  },
+  {
+   "word": "won",
+   "start": 1.8,
+   "end": 2.02
+  },
+  {
+   "word": "a",
+   "start": 2.02,
+   "end": 2.18
+  },
+  {
+   "word": "horse",
+   "start": 2.18,
+   "end": 2.36
+  },
+  {
+   "word": "race.",
+   "start": 2.36,
+   "end": 2.7
+  },
+  {
+   "word": "He'd",
+   "start": 3.34,
+   "end": 3.58
+  },
+  {
+   "word": "died",
+   "start": 3.58,
+   "end": 3.84
+  },
+  {
+   "word": "before",
+   "start": 3.84,
+   "end": 4.16
+  },
+  {
+   "word": "the",
+   "start": 4.16,
+   "end": 4.34
+  },
+  {
+   "word": "finish",
+   "start": 4.34,
+   "end": 4.54
+  },
+  {
+   "word": "line.",
+   "start": 4.54,
+   "end": 4.88
+  },
+  {
+   "word": "Frank",
+   "start": 5.62,
+   "end": 5.76
+  },
+  {
+   "word": "Hayes",
+   "start": 5.76,
+   "end": 6.06
+  },
+  {
+   "word": "wasn't",
+   "start": 6.06,
+   "end": 6.54
+  },
+  {
+   "word": "really",
+   "start": 6.54,
+   "end": 6.92
+  },
+  {
+   "word": "a",
+   "start": 6.92,
+   "end": 7.1
+  },
+  {
+   "word": "jockey.",
+   "start": 7.1,
+   "end": 7.44
+  },
+  {
+   "word": "He",
+   "start": 7.9,
+   "end": 8.06
+  },
+  {
+   "word": "was",
+   "start": 8.06,
+   "end": 8.16
+  },
+  {
+   "word": "a",
+   "start": 8.16,
+   "end": 8.3
+  },
+  {
+   "word": "stable",
+   "start": 8.3,
+   "end": 8.6
+  },
+  {
+   "word": "hand",
+   "start": 8.6,
+   "end": 8.92
+  },
+  {
+   "word": "who'd",
+   "start": 8.92,
+   "end": 9.2
+  },
+  {
+   "word": "never",
+   "start": 9.2,
+   "end": 9.44
+  },
+  {
+   "word": "won",
+   "start": 9.44,
+   "end": 9.68
+  },
+  {
+   "word": "a",
+   "start": 9.68,
+   "end": 9.8
+  },
+  {
+   "word": "race.",
+   "start": 9.8,
+   "end": 10.1
+  },
+  {
+   "word": "At",
+   "start": 10.74,
+   "end": 10.88
+  },
+  {
+   "word": "Belmont",
+   "start": 10.88,
+   "end": 11.22
+  },
+  {
+   "word": "Park",
+   "start": 11.22,
+   "end": 11.48
+  },
+  {
+   "word": "in",
+   "start": 11.48,
+   "end": 11.68
+  },
+  {
+   "word": "New",
+   "start": 11.68,
+   "end": 11.84
+  },
+  {
+   "word": "York,",
+   "start": 11.84,
+   "end": 12.1
+  },
+  {
+   "word": "he",
+   "start": 12.3,
+   "end": 12.48
+  },
+  {
+   "word": "finally",
+   "start": 12.48,
+   "end": 12.88
+  },
+  {
+   "word": "got",
+   "start": 12.88,
+   "end": 13.2
+  },
+  {
+   "word": "his",
+   "start": 13.2,
+   "end": 13.42
+  },
+  {
+   "word": "shot,",
+   "start": 13.42,
+   "end": 13.7
+  },
+  {
+   "word": "on",
+   "start": 13.7,
+   "end": 14.2
+  },
+  {
+   "word": "a",
+   "start": 14.2,
+   "end": 14.34
+  },
+  {
+   "word": "horse",
+   "start": 14.34,
+   "end": 14.58
+  },
+  {
+   "word": "called",
+   "start": 14.58,
+   "end": 14.92
+  },
+  {
+   "word": "Sweet",
+   "start": 14.92,
+   "end": 15.3
+  },
+  {
+   "word": "Kiss.",
+   "start": 15.3,
+   "end": 15.62
+  },
+  {
+   "word": "Twenty-to-one.",
+   "start": 15.62,
+   "end": 17.62
+  },
+  {
+   "word": "Somewhere",
+   "start": 17.62,
+   "end": 17.88
+  },
+  {
+   "word": "in",
+   "start": 17.88,
+   "end": 18.1
+  },
+  {
+   "word": "the",
+   "start": 18.1,
+   "end": 18.18
+  },
+  {
+   "word": "race,",
+   "start": 18.18,
+   "end": 18.5
+  },
+  {
+   "word": "his",
+   "start": 18.7,
+   "end": 18.88
+  },
+  {
+   "word": "heart",
+   "start": 18.88,
+   "end": 19.14
+  },
+  {
+   "word": "gave",
+   "start": 19.14,
+   "end": 19.34
+  },
+  {
+   "word": "out.",
+   "start": 19.34,
+   "end": 19.64
+  },
+  {
+   "word": "Most",
+   "start": 20.06,
+   "end": 20.18
+  },
+  {
+   "word": "likely",
+   "start": 20.18,
+   "end": 20.52
+  },
+  {
+   "word": "a",
+   "start": 20.52,
+   "end": 20.66
+  },
+  {
+   "word": "heart",
+   "start": 20.66,
+   "end": 20.82
+  },
+  {
+   "word": "attack.",
+   "start": 20.82,
+   "end": 21.16
+  },
+  {
+   "word": "But",
+   "start": 21.52,
+   "end": 21.8
+  },
+  {
+   "word": "he",
+   "start": 21.8,
+   "end": 22.04
+  },
+  {
+   "word": "stayed",
+   "start": 22.04,
+   "end": 22.32
+  },
+  {
+   "word": "in",
+   "start": 22.32,
+   "end": 22.48
+  },
+  {
+   "word": "the",
+   "start": 22.48,
+   "end": 22.6
+  },
+  {
+   "word": "saddle.",
+   "start": 22.6,
+   "end": 22.88
+  },
+  {
+   "word": "Sweet",
+   "start": 23.58,
+   "end": 23.72
+  },
+  {
+   "word": "Kiss",
+   "start": 23.72,
+   "end": 23.94
+  },
+  {
+   "word": "cleared",
+   "start": 23.94,
+   "end": 24.34
+  },
+  {
+   "word": "the",
+   "start": 24.34,
+   "end": 24.52
+  },
+  {
+   "word": "last",
+   "start": 24.52,
+   "end": 24.74
+  },
+  {
+   "word": "jump...",
+   "start": 24.74,
+   "end": 25.08
+  },
+  {
+   "word": "and",
+   "start": 25.08,
+   "end": 25.68
+  },
+  {
+   "word": "won.",
+   "start": 25.68,
+   "end": 26.04
+  },
+  {
+   "word": "By",
+   "start": 26.04,
+   "end": 26.7
+  },
+  {
+   "word": "a",
+   "start": 26.7,
+   "end": 26.94
+  },
+  {
+   "word": "head.",
+   "start": 26.94,
+   "end": 27.24
+  },
+  {
+   "word": "Nobody",
+   "start": 27.74,
+   "end": 28.0
+  },
+  {
+   "word": "noticed",
+   "start": 28.0,
+   "end": 28.42
+  },
+  {
+   "word": "until",
+   "start": 28.42,
+   "end": 28.8
+  },
+  {
+   "word": "they",
+   "start": 28.8,
+   "end": 28.94
+  },
+  {
+   "word": "came",
+   "start": 28.94,
+   "end": 29.1
+  },
+  {
+   "word": "over",
+   "start": 29.1,
+   "end": 29.3
+  },
+  {
+   "word": "to",
+   "start": 29.3,
+   "end": 29.44
+  },
+  {
+   "word": "congratulate",
+   "start": 29.44,
+   "end": 29.84
+  },
+  {
+   "word": "him.",
+   "start": 29.84,
+   "end": 30.22
+  },
+  {
+   "word": "He",
+   "start": 30.68,
+   "end": 30.78
+  },
+  {
+   "word": "was",
+   "start": 30.78,
+   "end": 30.9
+  },
+  {
+   "word": "buried",
+   "start": 30.9,
+   "end": 31.24
+  },
+  {
+   "word": "in",
+   "start": 31.24,
+   "end": 31.5
+  },
+  {
+   "word": "his",
+   "start": 31.5,
+   "end": 31.62
+  },
+  {
+   "word": "racing",
+   "start": 31.62,
+   "end": 31.98
+  },
+  {
+   "word": "silks.",
+   "start": 31.98,
+   "end": 32.54
+  },
+  {
+   "word": "And",
+   "start": 33.02,
+   "end": 33.04
+  },
+  {
+   "word": "Sweet",
+   "start": 33.04,
+   "end": 33.28
+  },
+  {
+   "word": "Kiss?",
+   "start": 33.28,
+   "end": 33.54
+  },
+  {
+   "word": "She",
+   "start": 34.04,
+   "end": 34.26
+  },
+  {
+   "word": "never",
+   "start": 34.26,
+   "end": 34.46
+  },
+  {
+   "word": "raced",
+   "start": 34.46,
+   "end": 34.7
+  },
+  {
+   "word": "again.",
+   "start": 34.7,
+   "end": 35.0
+  }
+ ]
+}

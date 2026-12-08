@@ -1,0 +1,380 @@
+{
+ "duration": 36.6,
+ "shots": [
+  {
+   "id": "s01",
+   "start": 0.0,
+   "end": 3.25,
+   "line": "In 1923, a man won a horse race.",
+   "scene": "finish line, low angle: Sweet Kiss crosses first, rider slumped; hook title",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "toon3d:crowd",
+     "gain": -10
+    },
+    {
+     "at": 1.2,
+     "name": "toon3d:crowd",
+     "gain": -12
+    },
+    {
+     "word": "race",
+     "offset": -0.15,
+     "name": "toon3d:horn",
+     "gain": -12
+    },
+    {
+     "at": 0.0,
+     "name": "toon3d:footsteps",
+     "gain": -14,
+     "pitch": 1.4
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "start": 3.25,
+   "end": 5.5,
+   "line": "He'd died before the finish line.",
+   "scene": "close side on the rider, cap low, horse slows; she snorts",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "toon3d:crowd",
+     "gain": -18
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "start": 5.5,
+   "end": 7.8,
+   "line": "Frank Hayes wasn't really a jockey.",
+   "scene": "stable: Frank shovels hay, trainers walk past",
+   "in": {
+    "type": "dip",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0.35,
+     "name": "toon3d:scratch",
+     "gain": -12
+    },
+    {
+     "at": 1.35,
+     "name": "toon3d:scratch",
+     "gain": -13
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "start": 7.8,
+   "end": 10.55,
+   "line": "He was a stable hand who'd never won a race.",
+   "scene": "insert bigtext FRANK HAYES / STABLE HAND / wins: 0",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "toon3d:whoosh",
+     "gain": -10
+    },
+    {
+     "at": 0.05,
+     "name": "toon3d:impact",
+     "gain": -10
+    },
+    {
+     "word": "never",
+     "name": "toon3d:stamp",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "start": 10.55,
+   "end": 14.9,
+   "line": "At Belmont Park in New York, he finally got his shot, on a horse called",
+   "scene": "paddock: Frank meets Sweet Kiss; she nuzzles his cap off; hearts",
+   "in": {
+    "type": "whipBlur",
+    "dir": 1
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "toon3d:whoosh",
+     "gain": -10
+    },
+    {
+     "word": "shot",
+     "offset": 0.05,
+     "name": "toon3d:pop",
+     "gain": -8
+    },
+    {
+     "word": "shot",
+     "offset": 0.35,
+     "name": "toon3d:pop",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "start": 14.9,
+   "end": 17.55,
+   "line": "Sweet Kiss. Twenty-to-one.",
+   "scene": "insert versus ODDS: SWEET KISS | 20 : 1 over the odds board",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "toon3d:swoosh",
+     "gain": -10
+    },
+    {
+     "word": "twenty",
+     "name": "toon3d:cash",
+     "gain": -9
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "start": 17.55,
+   "end": 18.85,
+   "line": "Somewhere in the race,",
+   "scene": "race tracking, speedlines, Frank happy",
+   "in": {
+    "type": "whipBlur",
+    "dir": 1
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "toon3d:whoosh",
+     "gain": -9
+    },
+    {
+     "at": 0.05,
+     "name": "toon3d:footsteps",
+     "gain": -10,
+     "pitch": 1.5
+    },
+    {
+     "at": 0.7,
+     "name": "toon3d:footsteps",
+     "gain": -10,
+     "pitch": 1.5
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "start": 18.85,
+   "end": 20.0,
+   "line": "his heart gave out.",
+   "scene": "close: eyes close, he leans forward; heartbeat, music cuts",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "word": "heart",
+     "offset": -0.05,
+     "name": "toon3d:heartbeat",
+     "gain": -4
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "start": 20.0,
+   "end": 21.45,
+   "line": "Most likely a heart attack.",
+   "scene": "insert document CAUSE / most likely a heart attack",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "toon3d:paper",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "start": 21.45,
+   "end": 23.5,
+   "line": "But he stayed in the saddle.",
+   "scene": "side tracking: the horse runs on, rider limp but upright",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "toon3d:wind",
+     "gain": -10
+    },
+    {
+     "at": 0.2,
+     "name": "toon3d:footsteps",
+     "gain": -14,
+     "pitch": 1.4
+    },
+    {
+     "at": 1.0,
+     "name": "toon3d:footsteps",
+     "gain": -14,
+     "pitch": 1.4
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "start": 23.5,
+   "end": 25.55,
+   "line": "Sweet Kiss cleared the last jump...",
+   "scene": "the last jump in slow motion, then real speed",
+   "in": {
+    "type": "whip"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "toon3d:whoosh",
+     "gain": -10
+    },
+    {
+     "word": "jump",
+     "offset": -0.2,
+     "name": "toon3d:whoosh",
+     "gain": -6,
+     "pitch": 0.6
+    },
+    {
+     "at": 1.75,
+     "name": "toon3d:thud",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "start": 25.55,
+   "end": 27.55,
+   "line": "and won. By a head.",
+   "scene": "finish post: nose ahead at the line, photo-finish freeze",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "toon3d:footsteps",
+     "gain": -12,
+     "pitch": 1.5
+    },
+    {
+     "word": "by",
+     "offset": -0.1,
+     "name": "toon3d:click",
+     "gain": -6
+    },
+    {
+     "word": "by",
+     "offset": -0.05,
+     "name": "toon3d:ding",
+     "gain": -8
+    },
+    {
+     "word": "head",
+     "name": "toon3d:crowd",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "start": 27.55,
+   "end": 30.45,
+   "line": "Nobody noticed until they came over to congratulate him.",
+   "scene": "winner's circle: officials bring the wreath, then stop, shocked",
+   "in": {
+    "type": "dipWhite",
+    "dur": 0.35
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "toon3d:crowd",
+     "gain": -16
+    },
+    {
+     "word": "congratulate",
+     "offset": 0.25,
+     "name": "toon3d:gasp",
+     "gain": -6
+    },
+    {
+     "word": "congratulate",
+     "offset": 0.3,
+     "name": "toon3d:ding",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "s14",
+   "start": 30.45,
+   "end": 32.85,
+   "line": "He was buried in his racing silks.",
+   "scene": "dusk, stable bench: folded silks and his cap",
+   "in": {
+    "type": "fade",
+    "dur": 0.6
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "toon3d:chime",
+     "gain": -16
+    }
+   ]
+  },
+  {
+   "id": "s15",
+   "start": 32.85,
+   "end": 36.6,
+   "line": "And Sweet Kiss? She never raced again.",
+   "scene": "sunset pasture: Sweet Kiss grazing alone looks at the lens; end card",
+   "in": {
+    "type": "fade",
+    "dur": 0.6
+   },
+   "sfx": [
+    {
+     "word": "kiss",
+     "offset": 0.25,
+     "name": "toon3d:boing",
+     "gain": -16
+    }
+   ]
+  }
+ ]
+}
