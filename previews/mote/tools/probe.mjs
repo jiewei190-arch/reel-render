@@ -1,0 +1,7 @@
+import { createRequire } from 'node:module'; const { chromium } = createRequire(import.meta.url)('playwright'); import http from 'node:http'; import fs from 'node:fs'; import path from 'node:path';
+const root = process.argv[2]; const srv = http.createServer((q, r) => { const p = path.join(root, decodeURIComponent(q.url.split('?')[0])); fs.readFile(p, (e, d) => { if (e) { r.statusCode = 404; return r.end(); } r.setHeader('Content-Type', p.endsWith('.js') || p.endsWith('.mjs') ? 'text/javascript' : p.endsWith('.html') ? 'text/html' : 'application/octet-stream'); r.end(d); }); }).listen(0);
+const b = await chromium.launch({ args: ['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] }); const pg = await b.newPage({ viewport: { width: 1080, height: 1920 } });
+pg.on('console', m => console.log('[c]', m.text())); pg.on('pageerror', e => console.log('[err]', e.message));
+let t = Date.now(); await pg.goto(`http://localhost:${srv.address().port}/player.html?vertical=1&timeline=ep001/timeline.js`); await pg.waitForFunction('window.READY===true||!!window.BOOT_ERROR', null, { timeout: 120000 }); console.log('boot', Date.now() - t, await pg.evaluate('window.BOOT_ERROR'));
+for (const f of [0, 1, 300]) { t = Date.now(); await pg.evaluate(i => window.renderFrame(i), f); console.log('frame', f, Date.now() - t); }
+await pg.locator('#out').screenshot({ path: process.argv[3] }); await b.close(); srv.close();

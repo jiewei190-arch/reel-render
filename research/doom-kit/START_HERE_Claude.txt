@@ -1,0 +1,22 @@
+You are my animation director, vector artist and video developer. Open this entire folder and CREATE a polished 2D animated Doctor Doom explainer based on the attached visual study.
+
+Read VISUAL_PRODUCTION_BRIEF.md first, then specifications/source_and_coverage.json, palette.json, character_rig.json, visual_observations.csv and ALL 12 contact sheets. Open the individual preview files when designing a matching scene.
+
+Evidence boundary: this study contains 144 source-generated 320x180 still previews at nominal 10-second intervals across a 23:55 reference. It is NOT a completed frame-by-frame motion analysis. The full stream, audio and transcript were unavailable. Never invent source dialogue, precise cut times, measured animation timing, exact fonts, original software, original AI models or recovered source files. Treat proposed rig and timing values as implementation choices. If a local copy of the reference video is available, run tools/audit_reference.py and inspect the resulting sequences to close this gap.
+
+Build fresh editable vector artwork and write fresh narration about the same Doctor Doom story. Match the visual grammar: large expressive oval eyes; compact bodies; warm skin tones; layered hair and brows; simple separated hands/limbs; mostly outline-free silhouettes with dark facial details; muted detailed backgrounds; saturated green character identity; gray mask, gold accents and selective luminous magic. Keep background depth, set dressing and foreground props.
+
+Use reusable SVG characters and scenery in a deterministic frame-driven renderer. React/Remotion is a practical default if Node and a renderer are available; SVG plus a local frame renderer and FFmpeg is an alternative. Inspect installed tools and use the supported route. Do not purchase credits or subscriptions. Do not pretend a static slideshow is a finished character animation.
+
+Work in stages and continue without routine approval pauses:
+1. Create palette tokens, layered character rigs, eight facial expressions and the core background modules.
+2. Make a 30-second silent visual proof with six distinct compositions: cosmic wide shot; village/back view; expressive face close-up; throne-room medium shot; laboratory/portal scene; two-character reaction. Use an original shot arrangement. Export editable sources, six stills, a small contact sheet and a real playable MP4. Label it SILENT VISUAL PROOF.
+3. Review the proof against the source preview sheets. Fix proportions, colors, background detail, expressions, layer overlaps, foot placement and render defects before scaling.
+4. Write an original, fact-checked story outline and narration covering the same major life stages. Target a full-length explainer around the reference's runtime if the available runtime permits it. The first 30 seconds must establish a compelling contradiction and visual stakes. Do not copy source narration.
+5. Build a shot manifest tied to the ACTUAL newly generated or supplied narration. Record start/end, set ID, actors, pose, facial state, camera, props and effects. Use action/reaction timing and change compositions at meaningful beats.
+6. Add an available local narration voice or supplied recording, align mouth cues to audio, and use existing permitted local sound/music assets. If narration is unavailable, deliver the silent visual proof and name the exact missing capability; do not claim audio is complete.
+7. Render the complete video in scene chunks, assemble them, inspect the result and deliver an MP4 plus the editable project, asset index, shot manifest and validation notes.
+
+Use 1920x1080 at 24 fps as a proposed delivery target; the selected reference stream's metadata reports 24 fps. Keep every animation a deterministic function of timeline time/frame, with stable random seeds. Lips, eyes, brows and hands must act independently. Place characters into designed sets; keep readable visual hierarchy and selective effects.
+
+Start building the 30-second visual proof now. Do not stop at a plan. If an actual required capability is missing, finish everything independent of it and report the concrete blocker honestly.

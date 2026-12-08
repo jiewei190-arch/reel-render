@@ -1,0 +1,68 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Tomato short player</title><style>html,body{margin:0;background:#000;overflow:hidden}canvas{display:block}</style>
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js","three/addons/":"./node_modules/three/examples/jsm/"}}</script></head>
+<body><canvas id="out"></canvas>
+<script type="module">
+// Enhanced three.js player (spidey-theory engine lineage): low-poly 3D sets + flat SVG puppet cards,
+// supersampled render, GTAO (cards excluded), ACES filmic, bloom on highlights, per-set split-tone, vignette,
+// depth of field on close-ups (crisp cards over a blurred set). window.renderFrame(f) is async and deterministic.
+import { THREE, Card, glowSprite } from './engine/world.js';
+import { SETS3D } from './engine/kitchen.js';
+import { EffectComposer } from 'three/addons/postprocessing/EffectComposer.js';
+import { RenderPass } from 'three/addons/postprocessing/RenderPass.js';
+import { GTAOPass } from 'three/addons/postprocessing/GTAOPass.js';
+import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
+const q = new URLSearchParams(location.search); const V = q.has('vertical');
+const OW = V ? 1080 : 1920, OH = V ? 1920 : 1080, SS = +(q.get('ss') || 1.5);
+const out = document.getElementById('out'); out.width = OW; out.height = OH; const ctx = out.getContext('2d');
+window.ERRORS = []; window.FRAME_MS = [];
+try {
+  for (const [n, u] of [['Lilita', 'fonts/LilitaOne-Regular.ttf'], ['Lbl', 'fonts/nunito-latin-900-normal.woff2']]) { const ff = new FontFace(n, `url(${u})`); await ff.load(); document.fonts.add(ff); }
+  const TL = await import('./' + (q.get('timeline') || 'engine/tomato.js'));
+  const renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true, alpha: true }); renderer.setSize(OW * SS, OH * SS, false); renderer.setPixelRatio(1);
+  renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadowMap; renderer.outputColorSpace = THREE.SRGBColorSpace; renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 1.12;
+  renderer.domElement.addEventListener('webglcontextlost', () => { window.CTX_LOST = true; window.ERRORS.push('webgl context lost'); });
+  const camera = new THREE.PerspectiveCamera(35, OW / OH, 0.05, 600);
+  const cardScene = new THREE.Scene(); const bloomC = document.createElement('canvas'); bloomC.width = OW / 4; bloomC.height = OH / 4; const bctx = bloomC.getContext('2d');
+  const sets = {}; const getSet = (n) => sets[n] ||= SETS3D[n]();
+  const composers = new Map();
+  function composerFor(scene) { if (composers.has(scene)) return composers.get(scene); const c = new EffectComposer(renderer); c.setSize(OW * SS, OH * SS); c.addPass(new RenderPass(scene, camera));
+    const ao = new GTAOPass(scene, camera, OW * SS, OH * SS); ao.updateGtaoMaterial({ radius: 0.5, distanceExponent: 1.5, thickness: 1.2, scale: 1.0, samples: 8 }); ao.blendIntensity = 0.85;
+    const orig = ao.renderOverride.bind(ao); ao.renderOverride = (...a) => { const hid = []; scene.traverse(o => { if (o.visible && (o.userData.isCard || o.isSprite || o.isPoints || (o.material && !Array.isArray(o.material) && (o.material.transparent || o.material.blending === THREE.AdditiveBlending)))) { o.visible = false; hid.push(o); } }); orig(...a); hid.forEach(o => o.visible = true); };
+    c.addPass(ao); c.addPass(new OutputPass()); composers.set(scene, c); return c; }
+  const cards = new Map(); const getCard = (a) => { const k = a.key + '|' + a.region.join(','); if (!cards.has(k)) cards.set(k, new Card(a.region, { height: a.height, res: a.res })); const c = cards.get(k); if (Math.abs(c.res - a.res) > 1e-3) c.setRes(a.res); return c; };
+  const glows = []; const glowPool = (i, color) => { if (!glows[i]) { glows[i] = glowSprite(color, 1, 0.9); glows[i].renderOrder = 10; } glows[i].material.color.set(color); return glows[i]; };
+  function grade([warm, cool], bloom = 0.34) {
+    bctx.filter = 'brightness(0.62) contrast(3.2) saturate(1.2)'; bctx.clearRect(0, 0, bloomC.width, bloomC.height); bctx.drawImage(out, 0, 0, bloomC.width, bloomC.height); bctx.filter = 'none';
+    ctx.save(); ctx.globalCompositeOperation = 'screen'; ctx.globalAlpha = bloom; ctx.filter = `blur(${10 * OW / 1920}px)`; ctx.drawImage(bloomC, 0, 0, OW, OH); ctx.restore();
+    ctx.save(); ctx.globalCompositeOperation = 'soft-light'; ctx.globalAlpha = 0.22; const g2 = ctx.createLinearGradient(0, 0, OW, OH); g2.addColorStop(0, warm); g2.addColorStop(1, cool); ctx.fillStyle = g2; ctx.fillRect(0, 0, OW, OH); ctx.restore();
+    const vg = ctx.createRadialGradient(OW / 2, OH / 2, OH * 0.5, OW / 2, OH / 2, OH * 1.05); vg.addColorStop(0, 'rgba(12,6,18,0)'); vg.addColorStop(1, 'rgba(12,6,18,.34)'); ctx.fillStyle = vg; ctx.fillRect(0, 0, OW, OH);
+  }
+  const v3 = new THREE.Vector3();
+  window.renderFrame = async (f) => {
+    const t0 = performance.now();
+    const T = f / TL.FPS; const sh = TL.frameAt(T, { V });
+    const set = getSet(sh.set); set.update(T, sh.setState || {});
+    camera.position.set(...sh.cam.p); camera.lookAt(...sh.cam.l); camera.fov = sh.cam.fov * (V ? 1.55 : 1); if (sh.cam.roll) camera.rotateZ(sh.cam.roll); camera.updateProjectionMatrix();
+    // puppets
+    const shown = []; for (const c of cards.values()) c.group.parent?.remove(c.group);
+    for (const a of sh.actors) { const c = getCard(a); if (window.DBG) console.log('draw', a.key, a.svg.length); await c.draw(a.svg, a.flip); if (window.DBG) console.log('drawn', a.key); c.group.position.set(a.x, a.y || 0, a.z); c.group.rotation.set(0, a.face ?? Math.atan2(camera.position.x - a.x, camera.position.z - a.z), a.roll || 0); c.group.scale.setScalar(a.scale || 1);
+      c.shadow.visible = a.shadow !== false; c.shadow.scale.set(a.shadowW || 0.45, (a.shadowW || 0.45) * 0.32, 1); c.mesh.material.color.set(a.tint || '#ffffff'); c.group.updateMatrixWorld(true); shown.push({ a, c }); }
+    // glow FX attached to actor anchors (hand, head) or world points
+    glows.forEach(g => g.parent?.remove(g)); (sh.glows || []).forEach((gl, i) => { const s = glowPool(i, gl.color); let p;
+      if (gl.actor !== undefined) { const o = shown[gl.actor]; const [ax, ay] = gl.anchor; v3.set((o.a.flip ? -ax : ax) * o.c.k, -ay * o.c.k, 0.06); p = o.c.group.localToWorld(v3.clone()); } else p = new THREE.Vector3(...gl.p);
+      s.position.copy(p); s.scale.setScalar(gl.size); s.material.opacity = gl.opacity ?? 0.9; set.scene.add(s); });
+    ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.imageSmoothingEnabled = true; ctx.imageSmoothingQuality = 'high';
+    if (sh.dof) {   // close-up: blurred set, crisp puppets on top
+      composerFor(set.scene).render(); ctx.save(); ctx.filter = `blur(${sh.dof * OW / 1920}px)`; ctx.drawImage(renderer.domElement, -14, -8, OW + 28, OH + 16); ctx.restore();
+      for (const o of shown) cardScene.add(o.c.group); renderer.setClearColor(0x000000, 0); const tm = renderer.toneMapping; renderer.toneMapping = THREE.NoToneMapping; renderer.render(cardScene, camera); renderer.toneMapping = tm; ctx.drawImage(renderer.domElement, 0, 0, OW, OH); for (const o of shown) cardScene.remove(o.c.group);
+    } else { for (const o of shown) set.scene.add(o.c.group); if (window.DBG) console.log('gl render'); composerFor(set.scene).render(); if (window.DBG) console.log('gl done'); ctx.drawImage(renderer.domElement, 0, 0, OW, OH); for (const o of shown) set.scene.remove(o.c.group); }
+    grade(set.split, set.bloom ?? 0.34);
+    if (sh.flash) { ctx.save(); ctx.globalAlpha = sh.flash[1]; ctx.fillStyle = sh.flash[0]; ctx.fillRect(0, 0, OW, OH); ctx.restore(); }
+    if (sh.overlay) sh.overlay(ctx, OW, OH);
+    window.FRAME_MS.push([f, Math.round(performance.now() - t0)]);
+  };
+  window.FPS = TL.FPS; window.TOTAL_FRAMES = Math.round(TL.DURATION * TL.FPS); window.OUT = [OW, OH];
+  if (q.has('f')) await window.renderFrame(+q.get('f'));
+  window.READY = true;
+} catch (e) { window.BOOT_ERROR = String(e.stack || e); console.error(e); }
+</script></body></html>

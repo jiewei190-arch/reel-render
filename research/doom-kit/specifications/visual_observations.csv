@@ -1,0 +1,145 @@
+index,approximate_seconds,time,phase,setting,visible_state,image,evidence_type,motion_verified
+0,0,~00:00,Cosmic authority and contrast,cosmos,"Star field, small planets and tiny spacecraft; deep navy with scattered white points.",reference/previews/0000s.jpg,source_storyboard_still,False
+1,10,~00:10,Cosmic authority and contrast,village,Back of a green cloaked figure faces a row of villagers in a timbered town square.,reference/previews/0010s.jpg,source_storyboard_still,False
+2,20,~00:20,Cosmic authority and contrast,celestial_palace,Close view of masked Doom holding a blue globe; green and gold throne architecture behind him.,reference/previews/0020s.jpg,source_storyboard_still,False
+3,30,~00:30,Cosmic authority and contrast,celestial_palace,Doom and a pale crowned figure sit in adjacent light-colored thrones.,reference/previews/0030s.jpg,source_storyboard_still,False
+4,40,~00:40,"Childhood, family and loss",snow_camp,Sad young Victor in a snowy camp; a white name label and curved arrow identify him.,reference/previews/0040s.jpg,source_storyboard_still,False
+5,50,~00:50,"Childhood, family and loss",cosmos,"A large blue globe fills the frame, with a white location label over Europe.",reference/previews/0050s.jpg,source_storyboard_still,False
+6,60,~01:00,"Childhood, family and loss",tent_interior,"Bearded Werner close-up, shelves of bottles, fabric panels and a white name label.",reference/previews/0060s.jpg,source_storyboard_still,False
+7,70,~01:10,"Childhood, family and loss",tent_interior,An angry woman stands on a red geometric rug amid warm canvas and bottles.,reference/previews/0070s.jpg,source_storyboard_still,False
+8,80,~01:20,"Childhood, family and loss",hell,A huge black horned silhouette with yellow eyes stands against orange fire and angular red mountains.,reference/previews/0080s.jpg,source_storyboard_still,False
+9,90,~01:30,"Childhood, family and loss",mountain_camp,"A small child and tall bearded adult stand among beige tents, a barrel and faceted mountains.",reference/previews/0090s.jpg,source_storyboard_still,False
+10,100,~01:40,"Childhood, family and loss",bedroom,An adult stands beside a reclining person on a cream bed; green hanging fabric and dark wood.,reference/previews/0100s.jpg,source_storyboard_still,False
+11,110,~01:50,"Childhood, family and loss",snow_forest,"A child and cloaked adult stand among dark firs, blue rock faces and snow.",reference/previews/0110s.jpg,source_storyboard_still,False
+12,120,~02:00,"Childhood, family and loss",snow_forest,"The child fills the foreground, frowning with one hand held to his chest.",reference/previews/0120s.jpg,source_storyboard_still,False
+13,130,~02:10,"Childhood, family and loss",tent_lab,A young figure is framed behind a workbench of oversized green and purple glassware.,reference/previews/0130s.jpg,source_storyboard_still,False
+14,140,~02:20,"Childhood, family and loss",tent_interior,"Victor holds a small yellow-green light; rug, books, bottles and warm canvas recur.",reference/previews/0140s.jpg,source_storyboard_still,False
+15,150,~02:30,"Childhood, family and loss",mountain_camp,A surprised child stands beside a smiling bald figure with large circular glasses.,reference/previews/0150s.jpg,source_storyboard_still,False
+16,160,~02:40,"Childhood, family and loss",mountain_camp,A woman and an older Victor stand farther apart against the same tents and mountains.,reference/previews/0160s.jpg,source_storyboard_still,False
+17,170,~02:50,"Study, invention and the mask",classroom,A young man in green stands before a chalkboard full of pale equations.,reference/previews/0170s.jpg,source_storyboard_still,False
+18,180,~03:00,"Study, invention and the mask",classroom,Wide classroom view: pupils face a scientist at the front; wood paneling and diagrams.,reference/previews/0180s.jpg,source_storyboard_still,False
+19,190,~03:10,"Study, invention and the mask",campus,An angry young man in green is shown close in front of a noticeboard and building facade.,reference/previews/0190s.jpg,source_storyboard_still,False
+20,200,~03:20,"Study, invention and the mask",origin_lab,"A circular metal apparatus with copper coils, cables and a soft green center fills the laboratory.",reference/previews/0200s.jpg,source_storyboard_still,False
+21,210,~03:30,"Study, invention and the mask",origin_lab,A cream calculation sheet with diagrams and decimal values dominates the frame.,reference/previews/0210s.jpg,source_storyboard_still,False
+22,220,~03:40,"Study, invention and the mask",origin_lab,"Young Victor gestures in a warm, cluttered laboratory with books and machines.",reference/previews/0220s.jpg,source_storyboard_still,False
+23,230,~03:50,"Study, invention and the mask",origin_lab,A red demon is visible through a bright green circular portal behind a back-facing figure.,reference/previews/0230s.jpg,source_storyboard_still,False
+24,240,~04:00,"Study, invention and the mask",hospital,"Bandaged patient, white-coated clinician and covered bed in a mint room with tall windows.",reference/previews/0240s.jpg,source_storyboard_still,False
+25,250,~04:10,"Study, invention and the mask",hospital,Closer bandaged patient and startled clinician; the same windows and cream walls recur.,reference/previews/0250s.jpg,source_storyboard_still,False
+26,260,~04:20,"Study, invention and the mask",hospital,"Close bandaged face, narrowed eyes and hand at the chin.",reference/previews/0260s.jpg,source_storyboard_still,False
+27,270,~04:30,"Study, invention and the mask",harbor,"Bandaged traveler near a large sailing ship, crates, lamps and dark blue harbor water.",reference/previews/0270s.jpg,source_storyboard_still,False
+28,280,~04:40,"Study, invention and the mask",snow_temple,Three robed figures stand outside a cave in snowy angular mountains.,reference/previews/0280s.jpg,source_storyboard_still,False
+29,290,~04:50,"Study, invention and the mask",snow_temple,Temple entrance with prayer flags; a bandaged figure seen from behind faces robed monks.,reference/previews/0290s.jpg,source_storyboard_still,False
+30,300,~05:00,"Study, invention and the mask",forge,Orange-robed monks stand by a furnace and a brightly heated metal faceplate on an anvil.,reference/previews/0300s.jpg,source_storyboard_still,False
+31,310,~05:10,Return and rule,snow_temple,The green masked character stands in front of the monastery with robed figures beside him.,reference/previews/0310s.jpg,source_storyboard_still,False
+32,320,~05:20,Return and rule,snow_forest,"A gray memorial stone in the foreground, snow-laden firs and muted mountains.",reference/previews/0320s.jpg,source_storyboard_still,False
+33,330,~05:30,Return and rule,old_throne_room,"A small ruler sits on a red and gold throne, flanked by guards and visitors.",reference/previews/0330s.jpg,source_storyboard_still,False
+34,340,~05:40,Return and rule,village,Two happy people at a food-laden outdoor table; a very large roast and grapes act as clear props.,reference/previews/0340s.jpg,source_storyboard_still,False
+35,350,~05:50,Return and rule,village,Wide town square with people and a green armored statue on a plinth.,reference/previews/0350s.jpg,source_storyboard_still,False
+36,360,~06:00,Return and rule,factory,Two large foreground Dooms and rows of smaller green armored figures in an industrial hall.,reference/previews/0360s.jpg,source_storyboard_still,False
+37,370,~06:10,Return and rule,factory,Scattered white and green mechanical parts surround a circular platform in the same hall.,reference/previews/0370s.jpg,source_storyboard_still,False
+38,380,~06:20,Scientific rivalry and stolen power,control_room,Back-facing Doom watches a large news display showing a superhero group.,reference/previews/0380s.jpg,source_storyboard_still,False
+39,390,~06:30,Scientific rivalry and stolen power,village,Four blue/orange costumed figures stand outside colorful storefronts and a news kiosk.,reference/previews/0390s.jpg,source_storyboard_still,False
+40,400,~06:40,Scientific rivalry and stolen power,pastel_stage,Reed and Doom stand together against a pale cloud-and-star background.,reference/previews/0400s.jpg,source_storyboard_still,False
+41,410,~06:50,Scientific rivalry and stolen power,time_lab,"A giant blue and gold clock-like portal, clocks, an hourglass and a small Doom.",reference/previews/0410s.jpg,source_storyboard_still,False
+42,420,~07:00,Scientific rivalry and stolen power,modern_lab,"Reed and Doom share a bright laboratory with windows, a rocket and scientific diagrams.",reference/previews/0420s.jpg,source_storyboard_still,False
+43,430,~07:10,Scientific rivalry and stolen power,balcony,Masked Doom holds a small green light against a purple mountain and castle panorama.,reference/previews/0430s.jpg,source_storyboard_still,False
+44,440,~07:20,Scientific rivalry and stolen power,cosmos,A silver humanoid on a board against a navy star field and large stylized planets.,reference/previews/0440s.jpg,source_storyboard_still,False
+45,450,~07:30,Scientific rivalry and stolen power,cosmos,A tiny silver figure on a board is framed against an enormous angular purple armored figure.,reference/previews/0450s.jpg,source_storyboard_still,False
+46,460,~07:40,Scientific rivalry and stolen power,cosmos,The silver figure appears over a curved blue planet surrounded by small green and white shapes.,reference/previews/0460s.jpg,source_storyboard_still,False
+47,470,~07:50,Scientific rivalry and stolen power,green_throne_room,Doom and the silver figure stand in a dark hall with tall green and gold windows.,reference/previews/0470s.jpg,source_storyboard_still,False
+48,480,~08:00,Scientific rivalry and stolen power,time_lab,Doom stands beside a transparent energy chamber containing the silver figure; bright blue-white arcs.,reference/previews/0480s.jpg,source_storyboard_still,False
+49,490,~08:10,Scientific rivalry and stolen power,rooftop,Doom stands on a silver platform above rooftops; a bright green crescent enters at left.,reference/previews/0490s.jpg,source_storyboard_still,False
+50,500,~08:20,Scientific rivalry and stolen power,rooftop,Doom on a silver platform against hazy blue buildings and soft gray smoke shapes.,reference/previews/0500s.jpg,source_storyboard_still,False
+51,510,~08:30,Scientific rivalry and stolen power,rooftop,"A blue-suited man stands beside a round white device, boxes and rooftop ventilation fans.",reference/previews/0510s.jpg,source_storyboard_still,False
+52,520,~08:40,Scientific rivalry and stolen power,sky,Doom on the silver platform against a bright blue sky and large simple white clouds.,reference/previews/0520s.jpg,source_storyboard_still,False
+53,530,~08:50,Scientific rivalry and stolen power,cosmos,A globe is surrounded by a pale blue hexagonal shell and a sharp white highlight.,reference/previews/0530s.jpg,source_storyboard_still,False
+54,540,~09:00,Scientific rivalry and stolen power,sky,"Doom is tilted in the air against the cloud background, with thin vertical lines visible.",reference/previews/0540s.jpg,source_storyboard_still,False
+55,550,~09:10,Scientific rivalry and stolen power,green_throne_room,Medium throne view of Doom; gold diamond motifs and symmetrical candle stands.,reference/previews/0550s.jpg,source_storyboard_still,False
+56,560,~09:20,Threats to the throne,green_throne_room,A wider view places Doom low at center of the large green throne.,reference/previews/0560s.jpg,source_storyboard_still,False
+57,570,~09:30,Threats to the throne,council_room,Superhero figures gather beneath a large royal portrait in a warm wood room.,reference/previews/0570s.jpg,source_storyboard_still,False
+58,580,~09:40,Threats to the throne,green_throne_room,Two visitors face the throne from the foreground; armored guards flank the seated ruler.,reference/previews/0580s.jpg,source_storyboard_still,False
+59,590,~09:50,Threats to the throne,castle_gate,Back-facing green cloak approaches a gray castle gate with banners and a large place sign.,reference/previews/0590s.jpg,source_storyboard_still,False
+60,600,~10:00,Threats to the throne,village_night,A gray and red masked patrol figure in a dark street below a pale curfew sign.,reference/previews/0600s.jpg,source_storyboard_still,False
+61,610,~10:10,Threats to the throne,green_throne_room,Doom sits at center while a small blond child stands near the throne.,reference/previews/0610s.jpg,source_storyboard_still,False
+62,620,~10:20,Threats to the throne,time_lab,The blond child is held inside a bright green geometric ring next to Doom.,reference/previews/0620s.jpg,source_storyboard_still,False
+63,630,~10:30,Threats to the throne,green_throne_room,A large foreground Doom and a smaller seated Doom appear together in one composition.,reference/previews/0630s.jpg,source_storyboard_still,False
+64,640,~10:40,Cosmic power and its cost,green_throne_room,Centered seated Doom in a nearly symmetrical wide throne-room composition.,reference/previews/0640s.jpg,source_storyboard_still,False
+65,650,~10:50,Cosmic power and its cost,alien_world,Doom and an orange rock figure flank a blue-clad figure lying on the brown ground.,reference/previews/0650s.jpg,source_storyboard_still,False
+66,660,~11:00,Cosmic power and its cost,warm_cosmos,"Golden humanoid, dark circular portal and long gold energy paths in an orange-red cosmic field.",reference/previews/0660s.jpg,source_storyboard_still,False
+67,670,~11:10,Cosmic power and its cost,alien_world,"Four colorful figures stand under a bright sky opening, cyan crystals and drooping lamp-like plants.",reference/previews/0670s.jpg,source_storyboard_still,False
+68,680,~11:20,Cosmic power and its cost,pastel_stage,Doom holds the blue globe against pale clouds and suspended golden stars.,reference/previews/0680s.jpg,source_storyboard_still,False
+69,690,~11:30,Cosmic power and its cost,alien_world,Doom sits low at left while a bright yellow humanoid stands near the radiant opening.,reference/previews/0690s.jpg,source_storyboard_still,False
+70,700,~11:40,Cosmic power and its cost,alien_palace,Close masked face and hood before a simplified gold palace against purple sky.,reference/previews/0700s.jpg,source_storyboard_still,False
+71,710,~11:50,Cosmic power and its cost,alien_palace,The hood contains a smiling unmasked human face; the palace and crystal set recur.,reference/previews/0710s.jpg,source_storyboard_still,False
+72,720,~12:00,Cosmic power and its cost,alien_palace,The same unmasked face has lowered brows and a frown; gold palace behind it.,reference/previews/0720s.jpg,source_storyboard_still,False
+73,730,~12:10,Cosmic power and its cost,pastel_stage,Three worried blue/orange figures in a pale cloud-and-star tableau.,reference/previews/0730s.jpg,source_storyboard_still,False
+74,740,~12:20,Cosmic power and its cost,alien_palace,Wide-eyed unmasked Doom holds up gloved hands with a bright white light nearby.,reference/previews/0740s.jpg,source_storyboard_still,False
+75,750,~12:30,Cosmic power and its cost,alien_world,Unmasked Doom with closed eyes and glove to face beside cyan crystals.,reference/previews/0750s.jpg,source_storyboard_still,False
+76,760,~12:40,Global control,cosmos,Masked Doom holds a small white light above the curved blue planet.,reference/previews/0760s.jpg,source_storyboard_still,False
+77,770,~12:50,Global control,control_room,Back-facing Doom looks at a pale obedience poster in a purple laboratory with circular equipment.,reference/previews/0770s.jpg,source_storyboard_still,False
+78,780,~13:00,Global control,bank,Three figures stand before a bank counter and a large open safe; one figure is purple.,reference/previews/0780s.jpg,source_storyboard_still,False
+79,790,~13:10,Global control,cosmos,The globe is encircled by several large purple concentric rings.,reference/previews/0790s.jpg,source_storyboard_still,False
+80,800,~13:20,Global control,battlefield,"Small soldiers, barbed wire, ruined ground, bare trees and columns of gray smoke.",reference/previews/0800s.jpg,source_storyboard_still,False
+81,810,~13:30,Global control,village,People and Doom stand at a newspaper kiosk with a prominent year sign.,reference/previews/0810s.jpg,source_storyboard_still,False
+82,820,~13:40,Global control,control_room,Two small Dooms flank a captive figure inside a purple chamber beneath a spiral effect.,reference/previews/0820s.jpg,source_storyboard_still,False
+83,830,~13:50,Global control,council_room,Three people at a wood desk beside a cream grain chart and large window.,reference/previews/0830s.jpg,source_storyboard_still,False
+84,840,~14:00,Global control,village,Three costumed people in front of the same newspaper kiosk.,reference/previews/0840s.jpg,source_storyboard_still,False
+85,850,~14:10,Global control,green_throne_room,Close masked Doom holding the blue globe in front of the tall green throne.,reference/previews/0850s.jpg,source_storyboard_still,False
+86,860,~14:20,Global control,modern_lab,A blue-suited man gestures in a bright lab with the red-and-white rocket behind him.,reference/previews/0860s.jpg,source_storyboard_still,False
+87,870,~14:30,A journey to recover his mother,origin_lab,Young Victor and the red demon portal reappear in the original warm laboratory set.,reference/previews/0870s.jpg,source_storyboard_still,False
+88,880,~14:40,A journey to recover his mother,graveyard,"Doom close-up before a dark stone gate with orange runes, bare trees and small skulls.",reference/previews/0880s.jpg,source_storyboard_still,False
+89,890,~14:50,A journey to recover his mother,mystic_hall,Several colorful robed figures stand before purple columns and large radial symbols.,reference/previews/0890s.jpg,source_storyboard_still,False
+90,900,~15:00,A journey to recover his mother,mystic_hall,"Doom, a red-caped sorcerer and other figures share a rune-marked circular floor.",reference/previews/0900s.jpg,source_storyboard_still,False
+91,910,~15:10,A journey to recover his mother,mystic_hall,Close red-caped sorcerer holds a hand near his face; a soft white cloud-like shape beside him.,reference/previews/0910s.jpg,source_storyboard_still,False
+92,920,~15:20,A journey to recover his mother,hell,Doom and the sorcerer stand before a giant horned silhouette and orange-red flames.,reference/previews/0920s.jpg,source_storyboard_still,False
+93,930,~15:30,A journey to recover his mother,hell,"Closer two-character composition; dark braziers, candles and red mountains frame the pair.",reference/previews/0930s.jpg,source_storyboard_still,False
+94,940,~15:40,A journey to recover his mother,tent_interior,A smiling woman holds a swaddled infant in the warm fabric-lined tent.,reference/previews/0940s.jpg,source_storyboard_still,False
+95,950,~15:50,A journey to recover his mother,hell,An angry woman holds a red chain; bright flames and angular dark structures behind her.,reference/previews/0950s.jpg,source_storyboard_still,False
+96,960,~16:00,A journey to recover his mother,hell,An enormous horned black figure framed by a crown-like red flame shape and rows of small fires.,reference/previews/0960s.jpg,source_storyboard_still,False
+97,970,~16:10,A journey to recover his mother,hell,A woman stands in a vertical gold beam beside Doom on a dark cracked floor.,reference/previews/0970s.jpg,source_storyboard_still,False
+98,980,~16:20,A journey to recover his mother,hell,Back-facing Doom and the red-caped sorcerer beside the same vertical gold beam.,reference/previews/0980s.jpg,source_storyboard_still,False
+99,990,~16:30,A journey to recover his mother,green_throne_room,Extreme close view of the tilted silver mask against green and gold shapes.,reference/previews/0990s.jpg,source_storyboard_still,False
+100,1000,~16:40,Consequences and difficult choices,modern_hospital,"A small blond figure, a blue-suited adult and a bedded patient in a bright clinical lab.",reference/previews/1000s.jpg,source_storyboard_still,False
+101,1010,~16:50,Consequences and difficult choices,modern_hospital,Doom joins the blue-suited adult beside the patient; large machines and windows recur.,reference/previews/1010s.jpg,source_storyboard_still,False
+102,1020,~17:00,Consequences and difficult choices,snow_camp,A woman in blue faces a back-facing green hood among tents and snowy mountains.,reference/previews/1020s.jpg,source_storyboard_still,False
+103,1030,~17:10,Consequences and difficult choices,ritual_camp,Doom holds a green light in front of a horned fiery structure and decorative wagon.,reference/previews/1030s.jpg,source_storyboard_still,False
+104,1040,~17:20,Consequences and difficult choices,dark_magic_room,A blue-suited figure seen from behind faces a large green ring of angular rune marks.,reference/previews/1040s.jpg,source_storyboard_still,False
+105,1050,~17:30,Consequences and difficult choices,rooftop,Close blue-suited man holds a yellow-white light above his black glove; smoke-filled city behind.,reference/previews/1050s.jpg,source_storyboard_still,False
+106,1060,~17:40,Consequences and difficult choices,graveyard,A small Doom stands far below a tall red-orange flaming gate in a dark cemetery.,reference/previews/1060s.jpg,source_storyboard_still,False
+107,1070,~17:50,Consequences and difficult choices,control_room,Back-facing Doom studies a large blue diagram screen with pale figures and check marks.,reference/previews/1070s.jpg,source_storyboard_still,False
+108,1080,~18:00,Consequences and difficult choices,control_room,"A monitor fills the image with a head/brain diagram, green bars and pale wave traces.",reference/previews/1080s.jpg,source_storyboard_still,False
+109,1090,~18:10,Unstable partnerships,modern_lab,A small blond child stands beside a much taller blue-suited man in the bright rocket laboratory.,reference/previews/1090s.jpg,source_storyboard_still,False
+110,1100,~18:20,Unstable partnerships,modern_lab,"Blue-suited man, Doom and child across a wide laboratory frame.",reference/previews/1100s.jpg,source_storyboard_still,False
+111,1110,~18:30,Unstable partnerships,village,Red-costumed woman and red light; white name label with curved identification arrow.,reference/previews/1110s.jpg,source_storyboard_still,False
+112,1120,~18:40,Unstable partnerships,cathedral,"Doom and the red-costumed woman beneath diamond-patterned stained glass, flowers and green steps.",reference/previews/1120s.jpg,source_storyboard_still,False
+113,1130,~18:50,Unstable partnerships,cathedral,"Close scarred unmasked face under green hood, with two gloved palms turned outward.",reference/previews/1130s.jpg,source_storyboard_still,False
+114,1140,~19:00,Unstable partnerships,cathedral,Doom and red-costumed woman framed closer against the same stained-glass altar.,reference/previews/1140s.jpg,source_storyboard_still,False
+115,1150,~19:10,Reshaping the world,warm_cosmos,Orange-red cosmic field with floating dark dots and broad horizontal cloud shapes.,reference/previews/1150s.jpg,source_storyboard_still,False
+116,1160,~19:20,Reshaping the world,warm_cosmos,Yellow humanoid beside a black circular portal and looping gold energy lines.,reference/previews/1160s.jpg,source_storyboard_still,False
+117,1170,~19:30,Reshaping the world,green_throne_room,Close masked Doom raises a brightly glowing green hand.,reference/previews/1170s.jpg,source_storyboard_still,False
+118,1180,~19:40,Reshaping the world,cosmos,Red-caped sorcerer and back-facing Doom stand together against a very dark star field.,reference/previews/1180s.jpg,source_storyboard_still,False
+119,1190,~19:50,Reshaping the world,celestial_palace,Long central aisle leads between tall cream columns toward a small distant green throne.,reference/previews/1190s.jpg,source_storyboard_still,False
+120,1200,~20:00,Reshaping the world,modern_lab,"Empty bright lab with windowed skyline, scientific whiteboard and red-and-white rocket.",reference/previews/1200s.jpg,source_storyboard_still,False
+121,1210,~20:10,Reshaping the world,celestial_palace,"Close silver mask and raised glove, with green throne diamonds behind.",reference/previews/1210s.jpg,source_storyboard_still,False
+122,1220,~20:20,Reshaping the world,farmland,"A large spacecraft above green fields, rows of crops, stylized round trees and pale hills.",reference/previews/1220s.jpg,source_storyboard_still,False
+123,1230,~20:30,Reshaping the world,celestial_palace,Red-caped sorcerer foreground left; two distant seated figures above a gold stairway.,reference/previews/1230s.jpg,source_storyboard_still,False
+124,1240,~20:40,Reshaping the world,celestial_palace,A large luminous gold sphere and geometric support structure between cream columns.,reference/previews/1240s.jpg,source_storyboard_still,False
+125,1250,~20:50,Reshaping the world,celestial_palace,Scarred blue-suited man with both palms raised before the gold sphere.,reference/previews/1250s.jpg,source_storyboard_still,False
+126,1260,~21:00,Reshaping the world,celestial_palace,"Scarred unmasked Doom close-up, half-lidded eyes and downturned mouth.",reference/previews/1260s.jpg,source_storyboard_still,False
+127,1270,~21:10,Identity and vulnerability,celestial_palace,A small green-and-purple figure stands within the gold geometric apparatus.,reference/previews/1270s.jpg,source_storyboard_still,False
+128,1280,~21:20,Identity and vulnerability,cosmos,A small globe centered in the recurring wide navy space background.,reference/previews/1280s.jpg,source_storyboard_still,False
+129,1290,~21:30,Identity and vulnerability,green_throne_room,Unmasked Doom looks sad in front of the dark green throne.,reference/previews/1290s.jpg,source_storyboard_still,False
+130,1300,~21:40,Identity and vulnerability,balcony,Unmasked Doom gestures with one silver hand against a warm orange mountain panorama.,reference/previews/1300s.jpg,source_storyboard_still,False
+131,1310,~21:50,Identity and vulnerability,hospital,A clinician beside a bedded patient in the mint hospital with tall windows.,reference/previews/1310s.jpg,source_storyboard_still,False
+132,1320,~22:00,Identity and vulnerability,green_throne_room,Masked Doom wears a simple gold crown while sitting on the green throne.,reference/previews/1320s.jpg,source_storyboard_still,False
+133,1330,~22:10,Identity and vulnerability,city,"Empty pale blue city skyline, rounded clouds and small dark aircraft silhouettes.",reference/previews/1330s.jpg,source_storyboard_still,False
+134,1340,~22:20,Identity and vulnerability,rooftop_night,Doom and the red-caped sorcerer on a dark rooftop below a glowing gold radial symbol.,reference/previews/1340s.jpg,source_storyboard_still,False
+135,1350,~22:30,A decisive sacrifice,classroom,A teacher gestures before the green chalkboard while students stand facing away.,reference/previews/1350s.jpg,source_storyboard_still,False
+136,1360,~22:40,A decisive sacrifice,modern_lab,A blond white-clad woman faces the scarred blue-suited man in the bright rocket laboratory.,reference/previews/1360s.jpg,source_storyboard_still,False
+137,1370,~22:50,A decisive sacrifice,battlefield,"Doom stands inside a bright gold oval aura amid ruins, smoke, barbed wire and crates.",reference/previews/1370s.jpg,source_storyboard_still,False
+138,1380,~23:00,A decisive sacrifice,celestial_palace,Doom holds a small pale faceplate in front of a radiant gold background and cream column.,reference/previews/1380s.jpg,source_storyboard_still,False
+139,1390,~23:10,What the mask represents,snow_forest,A sad child stands beside the memorial stone in the recurring snowy forest.,reference/previews/1390s.jpg,source_storyboard_still,False
+140,1400,~23:20,What the mask represents,alien_palace,Wide-eyed unmasked Doom raises his arms before the gold palace and cyan crystals.,reference/previews/1400s.jpg,source_storyboard_still,False
+141,1410,~23:30,What the mask represents,celestial_palace,"Doom beside a faceplate resting on a low pedestal, surrounded by gold light and columns.",reference/previews/1410s.jpg,source_storyboard_still,False
+142,1420,~23:40,What the mask represents,origin_lab,"Young Victor beside the original copper-coil portal; green center, books and colored bottles.",reference/previews/1420s.jpg,source_storyboard_still,False
+143,1430,~23:50,What the mask represents,balcony,Smiling unmasked Doom holds a hand to his chest against the warm orange distant city and mountains.,reference/previews/1430s.jpg,source_storyboard_still,False

@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "technical_test": true,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "shots": [
+    {
+      "id": "test_1",
+      "image": "assets/technical_test/card_1.png",
+      "duration": 5,
+      "caption": "A working local timeline",
+      "motion": "zoom_in"
+    },
+    {
+      "id": "test_2",
+      "image": "assets/technical_test/card_2.png",
+      "duration": 5,
+      "caption": "Captions and camera motion",
+      "motion": "pan_right"
+    },
+    {
+      "id": "test_3",
+      "image": "assets/technical_test/card_3.png",
+      "duration": 5,
+      "caption": "Ready for real illustrations",
+      "motion": "zoom_out"
+    }
+  ]
+}
