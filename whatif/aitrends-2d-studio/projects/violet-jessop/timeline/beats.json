@@ -1,0 +1,90 @@
+[
+ {
+  "i": 0,
+  "start": 0.0,
+  "speechStart": 0.0,
+  "speechEnd": 2.4,
+  "text": "This woman was aboard three ship disasters.",
+  "end": 2.89
+ },
+ {
+  "i": 1,
+  "start": 2.89,
+  "speechStart": 3.04,
+  "speechEnd": 4.7,
+  "text": "She walked away from all of them.",
+  "end": 5.39
+ },
+ {
+  "i": 2,
+  "start": 5.39,
+  "speechStart": 5.54,
+  "speechEnd": 7.66,
+  "text": "Violet Jessop worked at sea as a stewardess.",
+  "end": 7.51
+ },
+ {
+  "i": 3,
+  "start": 7.51,
+  "speechStart": 7.66,
+  "speechEnd": 9.42,
+  "text": "1911.",
+  "end": 9.27
+ },
+ {
+  "i": 4,
+  "start": 9.27,
+  "speechStart": 9.42,
+  "speechEnd": 14.0,
+  "text": "Her ship, the Olympic, collides with a warship. She's fine. 1912.",
+  "end": 14.61
+ },
+ {
+  "i": 5,
+  "start": 14.61,
+  "speechStart": 14.76,
+  "speechEnd": 19.0,
+  "text": "She moves to the Olympic's brand-new sister ship. The Titanic. It sinks.",
+  "end": 19.49
+ },
+ {
+  "i": 6,
+  "start": 19.49,
+  "speechStart": 19.64,
+  "speechEnd": 24.16,
+  "text": "She survives in a lifeboat. 1916. World War One.",
+  "end": 24.01
+ },
+ {
+  "i": 7,
+  "start": 24.01,
+  "speechStart": 24.16,
+  "speechEnd": 27.72,
+  "text": "She's a nurse on the third sister, the Britannic. It hits a mine.",
+  "end": 27.57
+ },
+ {
+  "i": 8,
+  "start": 27.57,
+  "speechStart": 27.72,
+  "speechEnd": 32.36,
+  "text": "Her lifeboat drifts toward the propellers, so she jumps. She hits her head...",
+  "end": 32.21
+ },
+ {
+  "i": 9,
+  "start": 32.21,
+  "speechStart": 32.36,
+  "speechEnd": 37.58,
+  "text": "and survives. Again. Her nickname? Miss Unsinkable.",
+  "end": 37.89
+ },
+ {
+  "i": 10,
+  "start": 37.89,
+  "speechStart": 38.04,
+  "speechEnd": 40.16,
+  "text": "And she went back to sea. For decades.",
+  "end": 41.66
+ }
+]

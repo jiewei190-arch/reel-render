@@ -1,0 +1,420 @@
+{
+ "title": "She Survived the Titanic and Both Its Sister Ships",
+ "duration": 41.45,
+ "shots": [
+  {
+   "id": "s01",
+   "start": 0.0,
+   "end": 2.9,
+   "line": "This woman was aboard three ship disasters.",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "toon3d:horn",
+     "gain": -12
+    },
+    {
+     "at": 0.9,
+     "name": "toon3d:riser",
+     "gain": -15
+    },
+    {
+     "word": "three",
+     "name": "toon3d:pop",
+     "gain": -14
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "start": 2.9,
+   "end": 4.66,
+   "line": "She walked away from all of them.",
+   "in": {
+    "type": "fade",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "toon3d:wind",
+     "gain": -22
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "start": 4.66,
+   "end": 5.3,
+   "line": "(beat)",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "toon3d:click",
+     "gain": -18
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "start": 5.3,
+   "end": 7.95,
+   "line": "Violet Jessop worked at sea as a stewardess.",
+   "in": {
+    "type": "whipBlur",
+    "dir": 1
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "toon3d:whoosh",
+     "gain": -14
+    },
+    {
+     "at": 0.25,
+     "name": "toon3d:footsteps",
+     "gain": -16
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "start": 7.95,
+   "end": 9.3,
+   "line": "1911.",
+   "in": {
+    "type": "fade",
+    "dur": 0.25
+   },
+   "sfx": [
+    {
+     "word": "1911",
+     "name": "toon3d:whoosh",
+     "gain": -12
+    },
+    {
+     "word": "1911",
+     "offset": 0.15,
+     "name": "toon3d:impact",
+     "gain": -12
+    }
+   ],
+   "captions": false
+  },
+  {
+   "id": "s06",
+   "start": 9.3,
+   "end": 11.95,
+   "line": "Her ship, the Olympic, collides with a warship.",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "word": "collides",
+     "name": "toon3d:crash",
+     "gain": -8
+    },
+    {
+     "word": "collides",
+     "offset": 0.05,
+     "name": "toon3d:metal",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "start": 11.95,
+   "end": 13.35,
+   "line": "She's fine.",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "toon3d:rumble",
+     "gain": -16
+    },
+    {
+     "word": "fine",
+     "name": "toon3d:ding",
+     "gain": -16
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "start": 13.35,
+   "end": 17.3,
+   "line": "1912. She moves to the Olympic's brand-new sister ship.",
+   "in": {
+    "type": "fade",
+    "dur": 0.35
+   },
+   "sfx": [
+    {
+     "word": "1912",
+     "name": "toon3d:whoosh",
+     "gain": -12
+    },
+    {
+     "at": 0.4,
+     "name": "toon3d:footsteps",
+     "gain": -17
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "start": 17.3,
+   "end": 18.45,
+   "line": "The Titanic.",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "word": "Titanic",
+     "name": "toon3d:impact",
+     "gain": -11
+    },
+    {
+     "word": "Titanic",
+     "offset": 0.05,
+     "name": "toon3d:bell",
+     "gain": -14
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "start": 18.45,
+   "end": 19.55,
+   "line": "It sinks.",
+   "in": {
+    "type": "dip",
+    "dur": 0.35
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "toon3d:rumble",
+     "gain": -10
+    },
+    {
+     "at": 0.1,
+     "name": "toon3d:water",
+     "gain": -14
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "start": 19.55,
+   "end": 21.5,
+   "line": "She survives in a lifeboat.",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "toon3d:wind",
+     "gain": -18
+    },
+    {
+     "word": "lifeboat",
+     "name": "toon3d:water",
+     "gain": -18
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "start": 21.5,
+   "end": 24.12,
+   "line": "1916. World War One.",
+   "in": {
+    "type": "fade",
+    "dur": 0.35
+   },
+   "sfx": [
+    {
+     "word": "1916",
+     "name": "toon3d:whoosh",
+     "gain": -12
+    },
+    {
+     "word": "World",
+     "name": "toon3d:impact",
+     "gain": -14
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "start": 24.12,
+   "end": 25.88,
+   "line": "She's a nurse on the third sister,",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "toon3d:paper",
+     "gain": -16
+    }
+   ]
+  },
+  {
+   "id": "s14",
+   "start": 25.88,
+   "end": 26.9,
+   "line": "the Britannic.",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "word": "Britannic",
+     "name": "toon3d:whoosh",
+     "gain": -12
+    },
+    {
+     "word": "Britannic",
+     "offset": 0.08,
+     "name": "toon3d:impact",
+     "gain": -11
+    }
+   ]
+  },
+  {
+   "id": "s15",
+   "start": 26.9,
+   "end": 27.95,
+   "line": "It hits a mine.",
+   "in": {
+    "type": "flash",
+    "dur": 0.2
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "toon3d:water",
+     "gain": -16
+    },
+    {
+     "word": "mine",
+     "name": "toon3d:boom",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "id": "s16",
+   "start": 27.95,
+   "end": 31.2,
+   "line": "Her lifeboat drifts toward the propellers, so she jumps.",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "toon3d:engine",
+     "gain": -20
+    },
+    {
+     "word": "propellers",
+     "name": "toon3d:gasp",
+     "gain": -14
+    },
+    {
+     "word": "jumps",
+     "offset": 0.35,
+     "name": "toon3d:splash",
+     "gain": -9
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "start": 31.2,
+   "end": 35.4,
+   "line": "She hits her head... and survives. Again.",
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "toon3d:water",
+     "gain": -16
+    },
+    {
+     "word": "head",
+     "name": "toon3d:boing",
+     "gain": -16
+    },
+    {
+     "word": "survives",
+     "name": "toon3d:pop",
+     "gain": -15
+    }
+   ]
+  },
+  {
+   "id": "s18",
+   "start": 35.4,
+   "end": 37.92,
+   "line": "Her nickname? Miss Unsinkable.",
+   "in": {
+    "type": "iris"
+   },
+   "sfx": [
+    {
+     "word": "Miss",
+     "name": "toon3d:stamp",
+     "gain": -9
+    },
+    {
+     "word": "Unsinkable",
+     "offset": 0.2,
+     "name": "toon3d:success",
+     "gain": -13
+    }
+   ]
+  },
+  {
+   "id": "s19",
+   "start": 37.92,
+   "end": 41.45,
+   "line": "And she went back to sea. For decades.",
+   "in": {
+    "type": "fade",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "toon3d:horn",
+     "gain": -14
+    },
+    {
+     "word": "decades",
+     "name": "toon3d:chime",
+     "gain": -16
+    }
+   ]
+  }
+ ]
+}

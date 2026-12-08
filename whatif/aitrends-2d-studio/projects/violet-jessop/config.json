@@ -1,0 +1,39 @@
+{
+ "title": "She Survived the Titanic and Both Its Sister Ships",
+ "aspect": "9:16",
+ "resolution": "1080p",
+ "fps": 30,
+ "style": "toon",
+ "voiceover": "input/voiceover.mp3",
+ "script": "input/script.txt",
+ "duration": 41.45,
+ "captions": true,
+ "bars": "none",
+ "fadeIn": 0,
+ "fadeOut": 0.6,
+ "music": {
+  "enabled": true,
+  "file": "build/music_bed.wav",
+  "gainDb": -18
+ },
+ "sfx": {
+  "enabled": true,
+  "gainDb": -6
+ },
+ "loudness": -14,
+ "captionStyle": {
+  "y": 0.7,
+  "gold": [
+   "three",
+   "1911",
+   "1912",
+   "1916",
+   "olympic",
+   "titanic",
+   "britannic",
+   "unsinkable",
+   "again",
+   "decades"
+  ]
+ }
+}
