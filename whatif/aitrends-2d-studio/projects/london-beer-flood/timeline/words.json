@@ -1,0 +1,450 @@
+{
+ "source": "whisper:small.en+script",
+ "words": [
+  {
+   "word": "In",
+   "start": 0.0,
+   "end": 0.16
+  },
+  {
+   "word": "1814,",
+   "start": 0.16,
+   "end": 1.16
+  },
+  {
+   "word": "London",
+   "start": 1.6,
+   "end": 1.72
+  },
+  {
+   "word": "was",
+   "start": 1.72,
+   "end": 2.04
+  },
+  {
+   "word": "hit",
+   "start": 2.04,
+   "end": 2.26
+  },
+  {
+   "word": "by",
+   "start": 2.26,
+   "end": 2.5
+  },
+  {
+   "word": "a",
+   "start": 2.5,
+   "end": 2.64
+  },
+  {
+   "word": "tsunami.",
+   "start": 2.64,
+   "end": 2.98
+  },
+  {
+   "word": "Of",
+   "start": 2.98,
+   "end": 3.94
+  },
+  {
+   "word": "beer.",
+   "start": 3.94,
+   "end": 4.34
+  },
+  {
+   "word": "October.",
+   "start": 5.1,
+   "end": 5.44
+  },
+  {
+   "word": "The",
+   "start": 5.98,
+   "end": 6.1
+  },
+  {
+   "word": "Horse",
+   "start": 6.1,
+   "end": 6.36
+  },
+  {
+   "word": "Shoe",
+   "start": 6.36,
+   "end": 6.62
+  },
+  {
+   "word": "Brewery.",
+   "start": 6.62,
+   "end": 6.94
+  },
+  {
+   "word": "A",
+   "start": 7.48,
+   "end": 7.64
+  },
+  {
+   "word": "giant",
+   "start": 7.64,
+   "end": 8.04
+  },
+  {
+   "word": "wooden",
+   "start": 8.04,
+   "end": 8.44
+  },
+  {
+   "word": "vat",
+   "start": 8.44,
+   "end": 8.68
+  },
+  {
+   "word": "of",
+   "start": 8.68,
+   "end": 8.86
+  },
+  {
+   "word": "porter,",
+   "start": 8.86,
+   "end": 9.18
+  },
+  {
+   "word": "over",
+   "start": 9.18,
+   "end": 9.6
+  },
+  {
+   "word": "twenty",
+   "start": 9.6,
+   "end": 10.16
+  },
+  {
+   "word": "feet",
+   "start": 10.16,
+   "end": 10.42
+  },
+  {
+   "word": "tall,",
+   "start": 10.42,
+   "end": 10.84
+  },
+  {
+   "word": "bursts.",
+   "start": 10.84,
+   "end": 11.38
+  },
+  {
+   "word": "It",
+   "start": 11.92,
+   "end": 12.12
+  },
+  {
+   "word": "smashes",
+   "start": 12.12,
+   "end": 12.68
+  },
+  {
+   "word": "the",
+   "start": 12.68,
+   "end": 12.88
+  },
+  {
+   "word": "vats",
+   "start": 12.88,
+   "end": 13.12
+  },
+  {
+   "word": "around",
+   "start": 13.12,
+   "end": 13.38
+  },
+  {
+   "word": "it.",
+   "start": 13.38,
+   "end": 13.74
+  },
+  {
+   "word": "More",
+   "start": 14.0,
+   "end": 14.14
+  },
+  {
+   "word": "than",
+   "start": 14.14,
+   "end": 14.3
+  },
+  {
+   "word": "a",
+   "start": 14.3,
+   "end": 14.48
+  },
+  {
+   "word": "million",
+   "start": 14.48,
+   "end": 14.84
+  },
+  {
+   "word": "pints",
+   "start": 14.84,
+   "end": 15.26
+  },
+  {
+   "word": "pour",
+   "start": 15.26,
+   "end": 15.56
+  },
+  {
+   "word": "out",
+   "start": 15.56,
+   "end": 15.74
+  },
+  {
+   "word": "at",
+   "start": 15.74,
+   "end": 15.9
+  },
+  {
+   "word": "once.",
+   "start": 15.9,
+   "end": 16.24
+  },
+  {
+   "word": "The",
+   "start": 16.8,
+   "end": 16.9
+  },
+  {
+   "word": "wave",
+   "start": 16.9,
+   "end": 17.14
+  },
+  {
+   "word": "breaks",
+   "start": 17.14,
+   "end": 17.52
+  },
+  {
+   "word": "through",
+   "start": 17.52,
+   "end": 17.76
+  },
+  {
+   "word": "the",
+   "start": 17.76,
+   "end": 17.92
+  },
+  {
+   "word": "brewery",
+   "start": 17.92,
+   "end": 18.16
+  },
+  {
+   "word": "wall",
+   "start": 18.16,
+   "end": 18.52
+  },
+  {
+   "word": "and",
+   "start": 18.52,
+   "end": 18.7
+  },
+  {
+   "word": "floods",
+   "start": 18.7,
+   "end": 19.08
+  },
+  {
+   "word": "St",
+   "start": 19.08,
+   "end": 19.4
+  },
+  {
+   "word": "Giles,",
+   "start": 19.74,
+   "end": 19.74
+  },
+  {
+   "word": "one",
+   "start": 20.06,
+   "end": 20.18
+  },
+  {
+   "word": "of",
+   "start": 20.18,
+   "end": 20.28
+  },
+  {
+   "word": "the",
+   "start": 20.28,
+   "end": 20.4
+  },
+  {
+   "word": "poorest",
+   "start": 20.4,
+   "end": 20.74
+  },
+  {
+   "word": "streets",
+   "start": 20.74,
+   "end": 21.06
+  },
+  {
+   "word": "in",
+   "start": 21.06,
+   "end": 21.28
+  },
+  {
+   "word": "town.",
+   "start": 21.28,
+   "end": 21.56
+  },
+  {
+   "word": "Houses",
+   "start": 22.42,
+   "end": 22.42
+  },
+  {
+   "word": "collapse.",
+   "start": 22.42,
+   "end": 22.84
+  },
+  {
+   "word": "Basements",
+   "start": 23.28,
+   "end": 23.62
+  },
+  {
+   "word": "fill.",
+   "start": 23.62,
+   "end": 23.94
+  },
+  {
+   "word": "Eight",
+   "start": 24.62,
+   "end": 24.72
+  },
+  {
+   "word": "people",
+   "start": 24.72,
+   "end": 25.04
+  },
+  {
+   "word": "died,",
+   "start": 25.04,
+   "end": 25.38
+  },
+  {
+   "word": "by",
+   "start": 25.38,
+   "end": 25.62
+  },
+  {
+   "word": "most",
+   "start": 25.62,
+   "end": 25.88
+  },
+  {
+   "word": "counts.",
+   "start": 25.88,
+   "end": 26.22
+  },
+  {
+   "word": "The",
+   "start": 26.74,
+   "end": 26.88
+  },
+  {
+   "word": "inquest",
+   "start": 26.88,
+   "end": 27.24
+  },
+  {
+   "word": "called",
+   "start": 27.24,
+   "end": 27.58
+  },
+  {
+   "word": "it",
+   "start": 27.58,
+   "end": 27.76
+  },
+  {
+   "word": "an",
+   "start": 27.76,
+   "end": 27.92
+  },
+  {
+   "word": "act",
+   "start": 27.92,
+   "end": 28.16
+  },
+  {
+   "word": "of",
+   "start": 28.16,
+   "end": 28.38
+  },
+  {
+   "word": "God.",
+   "start": 28.38,
+   "end": 28.68
+  },
+  {
+   "word": "Nobody",
+   "start": 29.18,
+   "end": 29.42
+  },
+  {
+   "word": "was",
+   "start": 29.42,
+   "end": 29.66
+  },
+  {
+   "word": "blamed.",
+   "start": 29.66,
+   "end": 29.98
+  },
+  {
+   "word": "And",
+   "start": 30.62,
+   "end": 30.68
+  },
+  {
+   "word": "the",
+   "start": 30.68,
+   "end": 30.76
+  },
+  {
+   "word": "brewery?",
+   "start": 30.76,
+   "end": 31.08
+  },
+  {
+   "word": "It",
+   "start": 31.46,
+   "end": 31.68
+  },
+  {
+   "word": "got",
+   "start": 31.68,
+   "end": 31.82
+  },
+  {
+   "word": "its",
+   "start": 31.82,
+   "end": 31.98
+  },
+  {
+   "word": "beer",
+   "start": 31.98,
+   "end": 32.18
+  },
+  {
+   "word": "tax",
+   "start": 32.18,
+   "end": 32.44
+  },
+  {
+   "word": "refunded.",
+   "start": 32.44,
+   "end": 33.0
+  }
+ ]
+}

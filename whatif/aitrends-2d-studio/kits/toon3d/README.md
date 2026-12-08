@@ -25,6 +25,8 @@ Runs inside the aiTrends 2D Studio engine as `kind: '3d'` shots (Three.js 0.169,
 | `react.js` | reaction FX pinned over a character's head: `reactions`, `shakeCam`, `anchor`, `drawFx`, `godRays` (BEANMEN port) |
 | `insert.js` | full-screen INSERT cards (`bigtext counter versus list timeline map chart document phone`): `insertShot`, `drawInsert`, `dimScene` |
 | `transitions.js` | `useToonTransitions()` adds `iris` and `whipBlur` shot transitions |
+| `liquid.js` | toon liquids (London Beer Flood): `beerWave` (curling wave + foam crest + spray), `beerPool` (rising flood surface), `torrent` (gushing stream, `setFlow`), `splash` |
+| `london.js` | Georgian London pack: sets `georgianStreet`, `brewery`, `breweryYard`, `woodRoom` (court/office) registered into `SETS`; props `terrace`, `vat` (`setBurst`), `brickPanel` (`setBulge`/`burst`), `horseshoeSign`, `lantern`, `laundryLine`, `railing`, `topHat`, `bowler`, `wearHat`, `coinPouch`, `ledger`, `ladder`, `catwalk`. Proof: `projects/london-beer-flood/` |
 | `sky.js` | the sunny look: `sunnySky` (sky dome + sun glow + soft clouds), `sunnyLook` (god rays + soft-light tint), `applySunny`; `LIGHT.sunny` in toon.js |
 | `audio/sfx/` (54) + `audio/music/` (6) | the owner's BEANMEN sound library (procedurally generated, royalty-free; generator: `audio/gen_audio_assets.py`), used as `toon3d:<name>` |
 | `demo/` + `tools/make_fx_sheet.py` | `fx_sheet.png` (every FX/insert/transition + old vs new light), `fx_demo.mp4` (16.6 s proof clip), their projects |

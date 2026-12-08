@@ -1,0 +1,38 @@
+{
+ "title": "The Day a Wave of Beer Hit London",
+ "aspect": "9:16",
+ "resolution": "1080p",
+ "fps": 30,
+ "style": "toon",
+ "voiceover": "input/voiceover.mp3",
+ "script": "input/script.txt",
+ "duration": 34.3,
+ "captions": true,
+ "bars": "none",
+ "fadeIn": 0,
+ "fadeOut": 0.6,
+ "music": {
+  "enabled": true,
+  "file": "audio/music_bed.wav",
+  "gainDb": -18
+ },
+ "sfx": {
+  "enabled": true,
+  "gainDb": -8
+ },
+ "loudness": -14,
+ "captionStyle": {
+  "y": 0.7,
+  "gold": [
+   "1814",
+   "tsunami",
+   "beer",
+   "twenty",
+   "million",
+   "eight",
+   "god",
+   "nobody",
+   "refunded"
+  ]
+ }
+}

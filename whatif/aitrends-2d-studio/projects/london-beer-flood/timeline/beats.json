@@ -1,0 +1,82 @@
+[
+ {
+  "i": 0,
+  "start": 0.0,
+  "speechStart": 0.0,
+  "speechEnd": 2.98,
+  "text": "In 1814, London was hit by a tsunami.",
+  "end": 2.83
+ },
+ {
+  "i": 1,
+  "start": 2.83,
+  "speechStart": 2.98,
+  "speechEnd": 6.94,
+  "text": "Of beer. October. The Horse Shoe Brewery.",
+  "end": 7.33
+ },
+ {
+  "i": 2,
+  "start": 7.33,
+  "speechStart": 7.48,
+  "speechEnd": 11.38,
+  "text": "A giant wooden vat of porter, over twenty feet tall, bursts.",
+  "end": 11.77
+ },
+ {
+  "i": 3,
+  "start": 11.77,
+  "speechStart": 11.92,
+  "speechEnd": 13.74,
+  "text": "It smashes the vats around it.",
+  "end": 13.85
+ },
+ {
+  "i": 4,
+  "start": 13.85,
+  "speechStart": 14.0,
+  "speechEnd": 16.24,
+  "text": "More than a million pints pour out at once.",
+  "end": 16.65
+ },
+ {
+  "i": 5,
+  "start": 16.65,
+  "speechStart": 16.8,
+  "speechEnd": 22.84,
+  "text": "The wave breaks through the brewery wall and floods St Giles, one of the poorest streets in town. Houses collapse.",
+  "end": 23.13
+ },
+ {
+  "i": 6,
+  "start": 23.13,
+  "speechStart": 23.28,
+  "speechEnd": 23.94,
+  "text": "Basements fill.",
+  "end": 24.47
+ },
+ {
+  "i": 7,
+  "start": 24.47,
+  "speechStart": 24.62,
+  "speechEnd": 26.22,
+  "text": "Eight people died, by most counts.",
+  "end": 26.59
+ },
+ {
+  "i": 8,
+  "start": 26.59,
+  "speechStart": 26.74,
+  "speechEnd": 31.08,
+  "text": "The inquest called it an act of God. Nobody was blamed. And the brewery?",
+  "end": 31.31
+ },
+ {
+  "i": 9,
+  "start": 31.31,
+  "speechStart": 31.46,
+  "speechEnd": 33.0,
+  "text": "It got its beer tax refunded.",
+  "end": 34.5
+ }
+]

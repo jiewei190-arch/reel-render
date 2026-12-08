@@ -1,0 +1,389 @@
+{
+ "title": "The Day a Wave of Beer Hit London",
+ "duration": 34.3,
+ "shots": [
+  {
+   "id": "s01",
+   "start": 0,
+   "end": 2.98,
+   "line": "In 1814, London was hit by a tsunami.",
+   "scene": "georgianStreet low angle: neighbours chat, beer wave rears over the rooftops; hook title",
+   "set": null,
+   "sfx": [
+    {
+     "at": 0,
+     "name": "toon3d:rumble",
+     "gain": -10
+    },
+    {
+     "at": 0.6,
+     "name": "toon3d:riser",
+     "gain": -12
+    },
+    {
+     "word": "tsunami",
+     "name": "toon3d:water",
+     "gain": -10
+    },
+    {
+     "word": "tsunami",
+     "name": "toon3d:impact",
+     "gain": -10,
+     "offset": 0.05
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "start": 2.98,
+   "end": 5.0,
+   "line": "Of beer.",
+   "scene": "close on Molly: sniff, suspicious, ???",
+   "set": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "toon3d:swoosh",
+     "gain": -16
+    },
+    {
+     "at": 0.75,
+     "name": "toon3d:boing",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "start": 5.0,
+   "end": 7.4,
+   "line": "October. The Horse Shoe Brewery.",
+   "scene": "breweryYard: horseshoe sign, worker rolls a barrel; bigtext LONDON / OCTOBER 1814",
+   "set": null,
+   "in": {
+    "type": "whipBlur",
+    "dir": 1
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "toon3d:whoosh",
+     "gain": -8
+    },
+    {
+     "at": 0.05,
+     "name": "toon3d:impact",
+     "gain": -12
+    },
+    {
+     "at": 0.4,
+     "name": "toon3d:footsteps",
+     "gain": -18
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "start": 7.4,
+   "end": 11.85,
+   "line": "A giant wooden vat of porter, over twenty feet tall, bursts.",
+   "scene": "brewery vat hall: crane up the giant vat; leaks, a hoop snaps; flash + exclaim",
+   "set": null,
+   "in": {
+    "type": "fade",
+    "dur": 0.25
+   },
+   "sfx": [
+    {
+     "word": "twenty",
+     "name": "toon3d:creak",
+     "gain": -8,
+     "offset": 0.3
+    },
+    {
+     "word": "bursts",
+     "name": "toon3d:metal",
+     "gain": -6
+    },
+    {
+     "word": "bursts",
+     "name": "toon3d:crash",
+     "gain": -6,
+     "offset": 0.12
+    },
+    {
+     "word": "bursts",
+     "name": "toon3d:splash",
+     "gain": -8,
+     "offset": 0.3
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "start": 11.85,
+   "end": 13.95,
+   "line": "It smashes the vats around it.",
+   "scene": "wide vat hall: the burst vat knocks the next vats open; wave + foam",
+   "set": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "toon3d:crash",
+     "gain": -6
+    },
+    {
+     "at": 0.5,
+     "name": "toon3d:crash",
+     "gain": -7
+    },
+    {
+     "word": "vats",
+     "name": "toon3d:crash",
+     "gain": -7
+    },
+    {
+     "at": 0.2,
+     "name": "toon3d:water",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "start": 13.95,
+   "end": 16.7,
+   "line": "More than a million pints pour out at once.",
+   "scene": "insert counter: PINTS RELEASED 1,000,000+ / over 128,000 gallons",
+   "set": null,
+   "in": {
+    "type": "flash",
+    "dur": 0.25
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "toon3d:impact",
+     "gain": -6
+    },
+    {
+     "at": 0.05,
+     "name": "toon3d:whoosh",
+     "gain": -10
+    },
+    {
+     "at": 0.15,
+     "name": "toon3d:tick",
+     "gain": -16
+    },
+    {
+     "at": 0,
+     "name": "toon3d:water",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "start": 16.7,
+   "end": 18.6,
+   "line": "The wave breaks through the brewery wall and",
+   "scene": "breweryYard wall panel: bricks bulge then burst outward, porter pours out",
+   "set": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "toon3d:rumble",
+     "gain": -12
+    },
+    {
+     "word": "through",
+     "name": "toon3d:boom",
+     "gain": -5,
+     "offset": -0.05
+    },
+    {
+     "word": "through",
+     "name": "toon3d:splash",
+     "gain": -8,
+     "offset": 0.15
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "start": 18.6,
+   "end": 22.2,
+   "line": "floods St Giles, one of the poorest streets in town.",
+   "scene": "georgianStreet tracking: wave pours down the street, silhouettes run; speedlines",
+   "set": null,
+   "in": {
+    "type": "whipBlur",
+    "dir": -1
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "toon3d:whoosh",
+     "gain": -9
+    },
+    {
+     "at": 0.1,
+     "name": "toon3d:splash",
+     "gain": -9
+    },
+    {
+     "at": 0.3,
+     "name": "toon3d:crowd",
+     "gain": -14
+    },
+    {
+     "at": 0.2,
+     "name": "toon3d:water",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "start": 22.2,
+   "end": 24.45,
+   "line": "Houses collapse. Basements fill.",
+   "scene": "street: a house front sags in dust; beer cascades into the basement area",
+   "set": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "word": "collapse",
+     "name": "toon3d:thud",
+     "gain": -6,
+     "offset": -0.05
+    },
+    {
+     "word": "collapse",
+     "name": "toon3d:crash",
+     "gain": -10,
+     "offset": 0.1
+    },
+    {
+     "word": "basements",
+     "name": "toon3d:water",
+     "gain": -9
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "start": 24.45,
+   "end": 26.6,
+   "line": "Eight people died, by most counts.",
+   "scene": "dusk aftermath: knee-deep beer, floating hat, cart; neighbours with lanterns; bigtext 8 DEAD",
+   "set": null,
+   "in": {
+    "type": "dip",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "toon3d:bell",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "start": 26.6,
+   "end": 29.1,
+   "line": "The inquest called it an act of God.",
+   "scene": "courtroom (wood-panelled woodRoom): coroner; document VERDICT an act of God + stamp",
+   "set": null,
+   "in": {
+    "type": "fade",
+    "dur": 0.3
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "toon3d:paper",
+     "gain": -12
+    },
+    {
+     "word": "god",
+     "name": "toon3d:stamp",
+     "gain": -6,
+     "offset": 0.35
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "start": 29.1,
+   "end": 30.5,
+   "line": "Nobody was blamed.",
+   "scene": "jury box: everyone shrugs",
+   "set": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "toon3d:boing",
+     "gain": -16
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "start": 30.5,
+   "end": 34.3,
+   "line": "And the brewery? It got its beer tax refunded.",
+   "scene": "brewery office: clerk hands the brewer a purse; smug; sparkle; bigtext TAX REFUNDED; end tag",
+   "set": null,
+   "in": {
+    "type": "whipBlur",
+    "dir": 1
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "toon3d:whoosh",
+     "gain": -10
+    },
+    {
+     "at": 1.1,
+     "name": "toon3d:coins",
+     "gain": -8
+    },
+    {
+     "at": 1.4,
+     "name": "toon3d:sparkle",
+     "gain": -12
+    },
+    {
+     "word": "refunded",
+     "name": "toon3d:cash",
+     "gain": -6
+    },
+    {
+     "word": "refunded",
+     "name": "toon3d:impact",
+     "gain": -12,
+     "offset": 0.02
+    }
+   ]
+  }
+ ]
+}
