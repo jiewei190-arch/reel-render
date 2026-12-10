@@ -48,6 +48,12 @@ export const STYLES = {
     grade: { contrast: 1.02, sat: 1.05, lift: [0, 0, 0], gamma: [1, 1, 1], gain: [1, 1, 1], vignette: 0.22, grain: 0, bloom: 0.2 },
     moods: {},
   },
+  explainer: {
+    name: '3D Explainer', desc: 'Bright clean 3D (kits/explainer3d): identity grade (no per-pixel work), faint vignette, no grain.',
+    ink: '#20161a', inkFar: '#3a2a30', feature: '#fbf8f2', rimWidth: 4, ui: { ...UI, gold: '#ffd25a' },
+    grade: { contrast: 1, sat: 1, lift: [0, 0, 0], gamma: [1, 1, 1], gain: [1, 1, 1], vignette: 0.12, grain: 0, bloom: 0 },
+    moods: {},
+  },
   storybook: {
     name: 'Soft Storybook', desc: 'Lighter pastel palette, lower contrast, lavender shadows, gentle paper grain — friendlier, family tone.',
     ink: '#1a1622', inkFar: '#4a4258', feature: '#fffaf0', rimWidth: 5, ui: { ...UI, card: 'rgba(40,36,60,.9)', accent: '#ff8a7a', gold: '#ffd98a' },

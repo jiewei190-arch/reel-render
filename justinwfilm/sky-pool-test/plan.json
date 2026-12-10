@@ -1,0 +1,246 @@
+{
+ "title": "Sky pool",
+ "voice": {
+  "dir": "vo",
+  "tempo": 1.0,
+  "tts": "Kokoro-82M am_michael, speed 1.05 (local, CPU)"
+ },
+ "render": "three.js (kits/explainer3d) per-shot clips, no image or video model",
+ "cast": {
+  "HERO": "adult man, 30s, short dark-brown hair, orange t-shirt, navy shorts, white sneakers",
+  "NEIGHBOR": "stocky older man, grey hair, thick black glasses, grey mustache, mint polo, tan shorts, sandals",
+  "HOUSE": "one-story flat-roof house, cream walls, the cutaway shows a living room and kitchen; ground in layers below"
+ },
+ "people": [
+  "HERO",
+  "NEIGHBOR"
+ ],
+ "shots": [
+  {
+   "id": "s01",
+   "say": "If you put a pool on your roof,",
+   "cut": true,
+   "image": "CUTAWAY: the house sliced open like a cake: living room below, thin ceiling, a blue pool on the flat roof with the hero floating in it; ground cut in layers below.",
+   "motion": "Water ripples, hero bobs on his float, slow push in.",
+   "cast": [
+    "HERO",
+    "HOUSE"
+   ]
+  },
+  {
+   "id": "s02",
+   "say": "you get a sky pool.",
+   "cut": true,
+   "image": "Close: hero on a ring float in the rooftop pool, sunglasses up, smiling, blue sky.",
+   "motion": "Water ripples, float bobs, camera drifts around.",
+   "cast": [
+    "HERO",
+    "HOUSE"
+   ]
+  },
+  {
+   "id": "s03",
+   "say": "You build a big box on your flat roof",
+   "cut": true,
+   "image": "CUTAWAY: empty flat roof, the pool walls rise up out of the roof deck panel by panel; hero beside them.",
+   "motion": "The four pool walls lift in and lock.",
+   "cast": [
+    "HERO",
+    "HOUSE"
+   ]
+  },
+  {
+   "id": "s04",
+   "say": "and fill it with the garden hose.",
+   "cut": true,
+   "image": "CUTAWAY of the pool box: a green garden hose over the edge, the water level rising inside the cross-section.",
+   "motion": "Water rises, surface ripples, camera slow pull.",
+   "cast": [
+    "HERO",
+    "HOUSE"
+   ]
+  },
+  {
+   "id": "s05",
+   "say": "Your neighbor laughs from his lawn chair.",
+   "cut": true,
+   "image": "Neighbor's yard: neighbor in a striped lawn chair laughing, holding lemonade, the hero's house with the pool behind.",
+   "motion": "Neighbor rocks with laughter.",
+   "cast": [
+    "NEIGHBOR",
+    "HOUSE"
+   ]
+  },
+  {
+   "id": "s06",
+   "say": "\"Careful, pal. Don't swim into your kitchen.\"",
+   "cut": true,
+   "image": "Medium close on the neighbor pointing up at the roof, grinning.",
+   "motion": "Neighbor points and talks; gentle push in.",
+   "cast": [
+    "NEIGHBOR"
+   ]
+  },
+  {
+   "id": "s07",
+   "say": "But the next morning, your living room ceiling has a crack,",
+   "cut": true,
+   "image": "CUTAWAY living room: hero with coffee looks up at the ceiling, a crack runs across it.",
+   "motion": "The crack grows across the ceiling, dust falls.",
+   "cast": [
+    "HERO",
+    "HOUSE"
+   ]
+  },
+  {
+   "id": "s08",
+   "say": "and it's sagging down.",
+   "cut": true,
+   "image": "CUTAWAY whole house: the ceiling bows down under the pool's weight.",
+   "motion": "The ceiling and roof slowly bend down in the middle, water sloshes.",
+   "cast": [
+    "HOUSE"
+   ]
+  },
+  {
+   "id": "s09",
+   "say": "You see, water is heavy.",
+   "cut": true,
+   "image": "Analogy: one big clear cube of water drops onto a plank bridge on two blocks, the plank bends.",
+   "motion": "Cube lands, plank bends and wobbles.",
+   "cast": []
+  },
+  {
+   "id": "s10",
+   "say": "Your little pool weighs as much as ten cars.",
+   "cut": true,
+   "image": "CUTAWAY: ten cars stacked on the flat roof instead of the pool, the ceiling bends under them.",
+   "motion": "Cars drop in one by one, the roof dips.",
+   "cast": [
+    "HOUSE"
+   ]
+  },
+  {
+   "id": "s11",
+   "say": "And your roof was built to hold some snow and a guy with a ladder.",
+   "cut": true,
+   "image": "CUTAWAY: the roof with thin joists, a little snow on top and the hero on a ladder at the edge.",
+   "motion": "Snow falls softly, hero climbs a rung.",
+   "cast": [
+    "HERO",
+    "HOUSE"
+   ]
+  },
+  {
+   "id": "s12",
+   "say": "So, you drain it and slide steel beams under the pool, wall to wall.",
+   "cut": true,
+   "image": "CUTAWAY: water drains out, red-orange steel beams slide in across the attic from wall to wall.",
+   "motion": "Water level drops, beams slide in.",
+   "cast": [
+    "HOUSE"
+   ]
+  },
+  {
+   "id": "s13",
+   "say": "But a week later, your walls are leaning out,",
+   "cut": true,
+   "image": "CUTAWAY front: the side walls of the house tilt outward under the beams.",
+   "motion": "Walls lean out slowly, hero steps back.",
+   "cast": [
+    "HERO",
+    "HOUSE"
+   ]
+  },
+  {
+   "id": "s14",
+   "say": "and the doors won't close.",
+   "cut": true,
+   "image": "Interior: hero pushes a door that jams against a crooked frame.",
+   "motion": "Hero pushes, door bumps and bounces back.",
+   "cast": [
+    "HERO",
+    "HOUSE"
+   ]
+  },
+  {
+   "id": "s15",
+   "say": "The beams just push all that weight onto the walls,",
+   "cut": true,
+   "image": "CUTAWAY diagram view: pool presses on beams, beams press down on the tops of the walls, walls bulge.",
+   "motion": "Pulses of pressure down the walls, walls bulge.",
+   "cast": [
+    "HOUSE"
+   ]
+  },
+  {
+   "id": "s16",
+   "say": "like books on a cardboard box.",
+   "cut": true,
+   "image": "Analogy: big books drop onto a cardboard box, its sides bulge and it squashes.",
+   "motion": "Books stack, box squashes.",
+   "cast": []
+  },
+  {
+   "id": "s17",
+   "say": "So, you add thick steel columns that go straight down through the house to the ground.",
+   "cut": true,
+   "image": "CUTAWAY house and ground layers: thick steel columns lower down through the rooms into the ground to footings.",
+   "motion": "Columns slide down through the house into the soil layers.",
+   "cast": [
+    "HOUSE"
+   ]
+  },
+  {
+   "id": "s18",
+   "say": "That's why hotels with rooftop pools have extra-strong columns",
+   "cut": true,
+   "image": "Hotel tower cut open showing a grid of columns, a rooftop pool on top.",
+   "motion": "Slow tilt up the cut-open hotel.",
+   "cast": []
+  },
+  {
+   "id": "s19",
+   "say": "that carry the water all the way down to the ground.",
+   "cut": true,
+   "image": "CUTAWAY: light pulses running down the hotel columns into the foundation in the ground layers.",
+   "motion": "Glow runs down the columns, camera tilts down.",
+   "cast": []
+  },
+  {
+   "id": "s20",
+   "say": "Now you finally float in your sky pool.",
+   "cut": true,
+   "image": "Hero floating on a ring in the finished pool, columns visible in the cutaway below.",
+   "motion": "Float drifts, water ripples, slow orbit.",
+   "cast": [
+    "HERO",
+    "HOUSE"
+   ]
+  },
+  {
+   "id": "s21",
+   "say": "Then you hear a crash next door.",
+   "cut": true,
+   "image": "Hero in the pool turns his head toward the neighbor's house; dust puffs up behind the fence.",
+   "motion": "Hero turns, dust cloud rises.",
+   "cast": [
+    "HERO",
+    "HOUSE"
+   ]
+  },
+  {
+   "id": "s22",
+   "say": "Your neighbor built one too. He's in his kitchen.",
+   "cut": true,
+   "image": "CUTAWAY neighbor's house: his pool has dropped through the roof into the kitchen, neighbor sits in the water among the kitchen counters with his float.",
+   "motion": "Water sloshes, a last drip, neighbor blinks.",
+   "cast": [
+    "NEIGHBOR"
+   ]
+  }
+ ],
+ "cover_image": "stills/cover_src.png",
+ "loudness": -14,
+ "cover_text": "If you put a pool on your roof, you get a sky pool."
+}

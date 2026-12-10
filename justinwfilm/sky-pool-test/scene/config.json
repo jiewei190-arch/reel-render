@@ -1,0 +1,11 @@
+{
+ "title": "Sky pool (per-shot clips)",
+ "aspect": "9:16",
+ "resolution": "720p",
+ "fps": 30,
+ "style": "explainer",
+ "captions": false,
+ "bars": "none",
+ "fadeIn": 0,
+ "fadeOut": 0
+}
