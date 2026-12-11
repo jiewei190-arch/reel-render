@@ -1,0 +1,148 @@
+{
+  "name": "Claude Free Video Studio",
+  "created": "2026-11-29",
+  "new_paid_api_budget_usd": 0,
+  "models_included": false,
+  "files": [
+    {
+      "path": "CLAUDE.md",
+      "sha256": "2e8864d9ada0c33f267fec166ae568043376129a70b5a1585861d9b84471ebdb",
+      "bytes": 5085
+    },
+    {
+      "path": "START_HERE.md",
+      "sha256": "5a32778ddd9443adffe329e442ceb12f3dabc2de0b45b7d33539402604b63dce",
+      "bytes": 2062
+    },
+    {
+      "path": "assets/technical_test/card_1.png",
+      "sha256": "4dee844d7d414ef301c260e249ecb5381d7578f5716c1cf7b965b13809c11500",
+      "bytes": 16022
+    },
+    {
+      "path": "assets/technical_test/card_2.png",
+      "sha256": "c82daaedd15ac6fb1231de371211f94859d5e7d821bded141d40ecd996894a7e",
+      "bytes": 18349
+    },
+    {
+      "path": "assets/technical_test/card_3.png",
+      "sha256": "7fb60b415fa9295db448d7da26a5b3f1822c99463b6735218319bbad7a1f9416",
+      "bytes": 18796
+    },
+    {
+      "path": "docs/FRAMEPACK.md",
+      "sha256": "03750ea8160ab2c46c99411da57310943b236af4d6c64c03b95c8d7705ec766f",
+      "bytes": 1630
+    },
+    {
+      "path": "docs/INSTALL_WINDOWS.md",
+      "sha256": "705d7f3231d6065dc63e2679d4a057e04a4a562b54b234e75dba7db16e30b3ea",
+      "bytes": 5911
+    },
+    {
+      "path": "docs/SOURCES.md",
+      "sha256": "2cc3baef2b053717a1262cb25515d16fa66699bfe3f2ea2e17ec117b2a458dec",
+      "bytes": 1364
+    },
+    {
+      "path": "docs/TROUBLESHOOTING.md",
+      "sha256": "27f7886cebae0a37be49da4062723fdf8808374f349241d71c0b8c7673f00193",
+      "bytes": 2069
+    },
+    {
+      "path": "docs/VALIDATION.md",
+      "sha256": "725ca5208041e5d0e1334590f5c01b3d9922e206fceffdd5d34ac5f0faae1fad",
+      "bytes": 1893
+    },
+    {
+      "path": "output/technical_test.json",
+      "sha256": "6b4aae0b3a01c675267b1bc18ef09dea36389ae1840b0d7a3c69647028ab5d86",
+      "bytes": 652
+    },
+    {
+      "path": "output/technical_test.mp4",
+      "sha256": "9008a15aa3f610010ce32dd87e475af11bf0002c2e5703f2b7d2cc533e7f9f4b",
+      "bytes": 296026
+    },
+    {
+      "path": "output/technical_test.render.json",
+      "sha256": "24d052b2b87adae96bc02a6baab76375be5c594c75540359cc5628281cdc17a1",
+      "bytes": 573
+    },
+    {
+      "path": "projects/first_test/STORY.md",
+      "sha256": "609f0f3f8e7da6d860f5d9293f806a50d42d2b82b401c94a695766aa0ec12767",
+      "bytes": 1283
+    },
+    {
+      "path": "projects/first_test/project.json",
+      "sha256": "32a4e55cf3b4a073de53ec1181118f92ffdeea7d3d9de313393a01e27932d8ca",
+      "bytes": 2863
+    },
+    {
+      "path": "requirements-download.txt",
+      "sha256": "f891c4ec7f3e6867f4c03d242931d8994bc65fde425946314408384bb48ac758",
+      "bytes": 25
+    },
+    {
+      "path": "requirements-voice.txt",
+      "sha256": "04672c5b11a4ce2925656669645bc02775816d3b8e5bc4b89eb646b0185fe3b5",
+      "bytes": 36
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "1c803ca04270f3acd340ace239b1e86931871344e0070b4f6db9a59ae56336cb",
+      "bytes": 17
+    },
+    {
+      "path": "setup.ps1",
+      "sha256": "9da1acdd513b94aa5784a59d32cf77215f1791e5e709b53d17b9c558be57575c",
+      "bytes": 3733
+    },
+    {
+      "path": "tests/test_studio.py",
+      "sha256": "944402b44551cb1d988a70e7cf78705de21f7d264d5adb666be7206ba512d38c",
+      "bytes": 5191
+    },
+    {
+      "path": "tools/common.py",
+      "sha256": "fd63df21a4508b402d7ef7c2ec5fee787542c6557808e24fdd63e376c63ae138",
+      "bytes": 3292
+    },
+    {
+      "path": "tools/doctor.py",
+      "sha256": "57c718c7b76cd1f5742b209caf4528df27e4cc2210933e079fb8f7ea390ce025",
+      "bytes": 1541
+    },
+    {
+      "path": "tools/download_sdxl.py",
+      "sha256": "97986441ee4316476f2f9e26f7312b2671c8dfd38b48138853718e3c229e9ae1",
+      "bytes": 1486
+    },
+    {
+      "path": "tools/generate_stills.py",
+      "sha256": "ac9210695b936728b6da1460252aedd499ca66a1c358b097fbbf68a442efb8e8",
+      "bytes": 6331
+    },
+    {
+      "path": "tools/make_voice.py",
+      "sha256": "520dfe9e5fed5eaab8712cb32f7004501f0df8d25e8e98eac2c4d6ac9568b33f",
+      "bytes": 3429
+    },
+    {
+      "path": "tools/render.py",
+      "sha256": "c87366c43555132fe3d1409eb53e3e6350e9ceedc49aed7eb880e422d668a3d3",
+      "bytes": 9572
+    },
+    {
+      "path": "tools/smoke_test.py",
+      "sha256": "ce2d93319027d1e45669a2a630271562c1c4907f726e8854b3b2e81b1e4ef51c",
+      "bytes": 1700
+    },
+    {
+      "path": "workflows/sdxl_local_api.json",
+      "sha256": "36da8fe76237575e02152aebf6c76882078bd8bd06fe98c4d45b4ce97f00143e",
+      "bytes": 1325
+    }
+  ]
+}

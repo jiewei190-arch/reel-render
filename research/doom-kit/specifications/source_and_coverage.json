@@ -1,0 +1,112 @@
+{
+  "title": "The ENTIRE History Of DOCTOR DOOM",
+  "creator": "Rover Explains",
+  "url": "https://www.youtube.com/watch?v=ZfffqOOlLAY",
+  "duration_seconds": 1435,
+  "duration": "23:55",
+  "upload_date": "2026-11-16",
+  "selected_stream_metadata": {
+    "width": 1280,
+    "height": 720,
+    "fps": 24
+  },
+  "metadata_note": "Dimensions and fps describe the selected format listed by the extractor, not a decoded full video. Higher-resolution formats were listed.",
+  "inspection_date": "2026-12-02",
+  "coverage": {
+    "type": "YouTube-generated storyboard previews",
+    "count": 144,
+    "preview_width": 320,
+    "preview_height": 180,
+    "nominal_spacing_seconds": 10,
+    "first_nominal_time": 0,
+    "last_nominal_time": 1430,
+    "sampling_note": "Approximate storyboard positions; not exact source frame PTS and not a shot boundary list. Intervening footage and final 5 seconds are not directly inspected.",
+    "full_video_decoded": false,
+    "frame_by_frame_motion_review": false,
+    "audio_reviewed": false,
+    "transcript_reviewed": false
+  },
+  "chapter_boundaries": [
+    {
+      "start_time": 0,
+      "end_time": 33,
+      "phase": "Cosmic authority and contrast"
+    },
+    {
+      "start_time": 33,
+      "end_time": 166,
+      "phase": "Childhood, family and loss"
+    },
+    {
+      "start_time": 166,
+      "end_time": 309,
+      "phase": "Study, invention and the mask"
+    },
+    {
+      "start_time": 309,
+      "end_time": 378,
+      "phase": "Return and rule"
+    },
+    {
+      "start_time": 378,
+      "end_time": 559,
+      "phase": "Scientific rivalry and stolen power"
+    },
+    {
+      "start_time": 559,
+      "end_time": 640,
+      "phase": "Threats to the throne"
+    },
+    {
+      "start_time": 640,
+      "end_time": 756,
+      "phase": "Cosmic power and its cost"
+    },
+    {
+      "start_time": 756,
+      "end_time": 861,
+      "phase": "Global control"
+    },
+    {
+      "start_time": 861,
+      "end_time": 992,
+      "phase": "A journey to recover his mother"
+    },
+    {
+      "start_time": 992,
+      "end_time": 1082,
+      "phase": "Consequences and difficult choices"
+    },
+    {
+      "start_time": 1082,
+      "end_time": 1144,
+      "phase": "Unstable partnerships"
+    },
+    {
+      "start_time": 1144,
+      "end_time": 1267,
+      "phase": "Reshaping the world"
+    },
+    {
+      "start_time": 1267,
+      "end_time": 1341,
+      "phase": "Identity and vulnerability"
+    },
+    {
+      "start_time": 1341,
+      "end_time": 1387,
+      "phase": "A decisive sacrifice"
+    },
+    {
+      "start_time": 1387,
+      "end_time": 1435,
+      "phase": "What the mask represents"
+    }
+  ],
+  "access_notes": [
+    "Browser player stalled; direct full-video media retrieval returned HTTP 403.",
+    "Caption retrieval returned HTTP 429; no transcript was reviewed.",
+    "Connected scene analysis did not start because no credits were available; no analysis result was used.",
+    "No original production files or creator workflow disclosure were available."
+  ]
+}

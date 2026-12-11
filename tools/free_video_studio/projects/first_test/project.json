@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "title": "The Missing Syrup — first local test",
+  "technical_test": false,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "style_prompt": "Original cinematic editorial illustration, ink contour drawing with restrained painted shading and subtle paper texture, midnight navy shadows, warm amber overhead light, muted brick red accents, ivory highlights, strong silhouette, clear foreground middle ground and background, one legible action, vertical composition, adult visual storytelling, unbranded industrial props, no text",
+  "negative_prompt": "photorealistic, 3d render, glossy plastic, anime, childish, extra fingers, malformed hands, warped barrels, illegible writing, letters, typography, logos, signatures, watermarks, collage, multiple panels",
+  "shots": [
+    {
+      "id": "shot_01",
+      "image": "assets/images/shot_01.png",
+      "audio": "assets/audio/shot_01.wav",
+      "duration": "auto",
+      "motion": "zoom_in",
+      "caption": "Millions were missing.",
+      "narration": "A warehouse check in Quebec uncovered a theft worth millions.",
+      "seed": 2026112901,
+      "image_prompt": "An industrial warehouse aisle in Quebec with rows of plain metal storage drums, one anonymous inventory worker in a navy jacket holding a clipboard, seen from behind, looking toward one open drum. Dramatic low three-quarter view. Clear composition with space below the key subject. Illustrative reconstruction of an inventory check, not a photograph. No readable writing."
+    },
+    {
+      "id": "shot_02",
+      "image": "assets/images/shot_02.png",
+      "audio": "assets/audio/shot_02.wav",
+      "duration": "auto",
+      "motion": "pan_right",
+      "caption": "The treasure was maple syrup.",
+      "narration": "The missing treasure was maple syrup. Some barrels held water instead.",
+      "seed": 2026112902,
+      "image_prompt": "Close-up insert of thick amber maple syrup in a plain metal scoop above an unbranded open metal drum, a single glossy amber strand catching warm light, dark blue warehouse background, textured ink drawing, a clear material and clean drum geometry, leave lower quarter calm for captions. No hands visible, no words."
+    },
+    {
+      "id": "shot_03",
+      "image": "assets/images/shot_03.png",
+      "audio": "assets/audio/shot_03.wav",
+      "duration": "auto",
+      "motion": "zoom_out",
+      "caption": "Over C$18 million.",
+      "narration": "The stolen syrup was worth over eighteen million Canadian dollars.",
+      "seed": 2026112903,
+      "image_prompt": "Top three-quarter view into a plain open metal storage drum containing clear water instead of amber syrup, a rippling cool blue reflection of overhead warehouse lights, rows of barrels fading into darkness behind it, simple strong geometry, editorial illustration. No money, no numbers, no letters."
+    }
+  ]
+}

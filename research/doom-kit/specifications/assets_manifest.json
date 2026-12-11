@@ -1,0 +1,128 @@
+{
+  "purpose": "Build list, not a claim that original files were recovered",
+  "sets": [
+    {
+      "id": "village_square",
+      "name": "Village square",
+      "example_times": "00:10, 05:50, 13:30",
+      "design": "Muted cream plaster, dark timber, brick-red roofs, green vines, colored striped awnings, gray cobbles.",
+      "layers": "Sky; distant roof line; facade modules; stalls/signs; ground; people; foreground prop."
+    },
+    {
+      "id": "mountain_camp",
+      "name": "Mountain camp",
+      "example_times": "01:30, 02:40",
+      "design": "Four faceted mountain layers, pine silhouettes, warm canvas tents with dark entrances, pennants, barrels, bench and stacked logs.",
+      "layers": "Sky; mountains; trees; tent bodies; flags; ground props; actors."
+    },
+    {
+      "id": "warm_tent_study",
+      "name": "Warm tent / study",
+      "example_times": "01:00, 02:20, 15:40",
+      "design": "Ochre fabric panels, triangular navy opening, red geometric rug, shelf silhouettes, oversized glass bottles, lamp and books.",
+      "layers": "Canvas back wall; fabric entrance; shelves; bench; actors; front-edge props."
+    },
+    {
+      "id": "snow_memorial_monastery",
+      "name": "Snow / memorial / monastery",
+      "example_times": "01:50, 04:40, 05:20, 23:10",
+      "design": "Blue-gray jagged cliffs, dark fir triangles with broad white snow shelves, smooth boulders, occasional lanterns or stone marker.",
+      "layers": "Sky; rock planes; fir layers; architecture or memorial; ground; falling flecks."
+    },
+    {
+      "id": "classroom_campus",
+      "name": "Classroom / campus",
+      "example_times": "02:50, 03:10, 22:30",
+      "design": "Large green chalkboard, pale formulas, wood lower wall, paper charts, simple desks and noticeboards.",
+      "layers": "Wall and board; papers; desks; actors; selected foreground heads."
+    },
+    {
+      "id": "origin_laboratory",
+      "name": "Origin laboratory",
+      "example_times": "03:20, 03:50, 23:40",
+      "design": "Brown-green room, circular steel portal, copper coil stacks, wires, bolts, books and bright green center.",
+      "layers": "Room; shelves; rear machine cables; portal ring; portal contents; actors; foreground machine."
+    },
+    {
+      "id": "modern_lab_hospital",
+      "name": "Modern lab / hospital",
+      "example_times": "04:00, 14:20, 16:50",
+      "design": "Mint or pale blue walls, large windows and skyline; hospital bed, carts, monitor blocks; red-white rocket in science lab variant.",
+      "layers": "Exterior through window; walls; counters and machines; bed/cart; actors; effect."
+    },
+    {
+      "id": "green_throne_hall",
+      "name": "Green throne hall",
+      "example_times": "07:50, 09:20, 10:40",
+      "design": "Dark green interior, tall green-gold diamond windows, symmetrical columns and candles, broad throne and central green aisle.",
+      "layers": "Rear wall; windows; columns; throne; ruler; visitors; foreground lamps."
+    },
+    {
+      "id": "industrial_control_rooms",
+      "name": "Industrial / control rooms",
+      "example_times": "06:00, 12:50, 17:50",
+      "design": "Blue-gray beams and panels, large flat monitors, safety stripes, repeated small indicator screens and circular machinery.",
+      "layers": "Structural room; screen grid; equipment; robot instances; actors; screen overlays."
+    },
+    {
+      "id": "space_alien_ground",
+      "name": "Space / alien ground",
+      "example_times": "00:00, 07:30, 11:10",
+      "design": "Navy star field and simple faceted planets; alien variant adds purple sky, rust soil, cyan crystal fans and drooping light plants.",
+      "layers": "Far stars; nebula shapes; planets; ground; crystals and plants; actors; bright effect."
+    },
+    {
+      "id": "mystic_infernal_halls",
+      "name": "Mystic / infernal halls",
+      "example_times": "15:00, 15:20, 16:10",
+      "design": "Mystic purple columns and rune discs; infernal variant uses orange-red angular peaks, black demon silhouette, braziers and cracked floor.",
+      "layers": "Backdrop disk; architecture; demon silhouette; side fires; floor marks; actors; energy."
+    },
+    {
+      "id": "celestial_palace_balcony",
+      "name": "Celestial palace / balcony",
+      "example_times": "00:20, 19:50, 23:50",
+      "design": "Cream columns, gold ribs and stairway, distant green throne, navy star sky; balcony variant reuses a rail against purple or warm mountains.",
+      "layers": "Sky; distant architecture; columns; stairs; throne/platform; actors; foreground railing."
+    }
+  ],
+  "character_families": [
+    "Victor/Doom age and mask variants",
+    "family and camp people",
+    "Reed and superhero group",
+    "monks and scientists",
+    "guards and robot variants",
+    "silver cosmic figure and enormous armored figure",
+    "red-caped sorcerer and mystics",
+    "red-costumed magic user",
+    "villagers, children and clinicians"
+  ],
+  "reusable_props": [
+    "blue globe",
+    "silver mask",
+    "green throne",
+    "copper-coil portal",
+    "gold sphere apparatus",
+    "rocket",
+    "hospital bed",
+    "bottles and books",
+    "candles and braziers",
+    "snow pines and gravestone",
+    "kiosk and year plate",
+    "screen and chart panels",
+    "cyan crystal fans",
+    "gold rune discs"
+  ],
+  "effects": [
+    "green hand glow",
+    "portal rings",
+    "white-blue arcs",
+    "gold beams",
+    "star sparkle",
+    "simple flame shapes",
+    "smoke puffs",
+    "falling snow/flecks",
+    "hexagonal globe shell",
+    "concentric purple globe rings"
+  ]
+}
