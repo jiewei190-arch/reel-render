@@ -16,7 +16,7 @@ Eight researched scripts for everyday Shorts. Each file has verdict, facts with 
 ## Strongest two
 
 1. **You're loading the dishwasher wrong** (06): it settles a household argument everyone already has, and the punchline is a flat government statement, so the comments fight each other rather than the facts.
-2. **Why the other queue always moves faster** (08): everyone has felt it, the two-in-three answer fits in one line, and baskets on belts are easy to animate with no people and no liquid.
+2. **Why the other queue moves faster** (08): everyone has felt it, the two-in-three answer fits in one line, and baskets on belts are easy to animate with no people and no liquid.
 
 ## Notes
 
